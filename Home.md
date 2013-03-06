@@ -10,14 +10,11 @@
 ### Properties
 ### Configuration schema
 ## Workload
-###
 ## Monitoring
-###
 ## Reporting
 ### Generated reports
 ### Web UI
 ## Profiling
-###
 ## Database
 ### DB schema
 ### HDFS
