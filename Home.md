@@ -1,28 +1,45 @@
 # Documentation 
 
+## Common Information
+* Jagger presentation
+* Jagger Mission
+* RoadMap
+* License
+* Thanks to
+
 ## Quick Start
-Getting Started
-Samples
+* Getting Started
+* Samples
+
 ## Jagger Deployment
-Jenkins plug-in
-Detailed deployment
-## Configuration
-Properties
-Configuration schema
-## Workload
-## Monitoring
-## Reporting
-Generated reports
-Web UI
-## Profiling
-## Database
-DB schema
-HDFS
-## Extensibility
+* Jenkins plug-in
+* Detailed deployment
+
+## User Documentation
+### Configuration
+* Properties
+* Configuration schema
+
+### Workload
+
+### Monitoring
+
+### Reporting
+* Generated reports
+* Web UI
+
+### Profiling
+
+## Jagger Developers
+### Database
+* DB schema
+* HDFS
+
+### Extensibility
 
 
 
-
+***
 * [[Obtaining Jagger]]
 * [[Getting Started]]
 * [[Jagger Deployment]]
