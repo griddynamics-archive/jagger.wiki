@@ -1,4 +1,4 @@
-# Creating jagger test-suite with **Maven**
+#Creating jagger test-suite with **Maven**
 
 Go to the folder, where you would like to save your jagger test-suite, and launch next command -
 
