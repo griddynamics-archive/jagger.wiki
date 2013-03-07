@@ -12,11 +12,11 @@ Deploy Jagger via ssh to specified servers. Allows to deploy Jagger without scri
 
 Starting of Jagger goes via 'start.sh' / 'start_agent.sh' scripts.
 
-more details
-
 requirements for jagger-servers:
 * linux
 * ssh server
 * java
+
+more details
 
 ### Jagger Session Comparison
