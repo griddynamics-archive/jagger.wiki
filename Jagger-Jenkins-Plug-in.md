@@ -1,8 +1,5 @@
 # jagger-jenkins-plugin
 
-##### How to get plug-in
- ...
-
 Plugin gives ability to add two build steps to jenkins job:
 * Jagger Easy Deploy
 * Jagger Session Comparison
@@ -21,3 +18,6 @@ requirements for jagger-servers:
 [more details](https://github.com/griddynamics/jagger/wiki/Jenkins-Jagger-Easy-Deploy)
 
 ### Jagger Session Comparison
+
+##### How to get plug-in
+ ...
