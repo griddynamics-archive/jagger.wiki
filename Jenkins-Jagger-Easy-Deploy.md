@@ -19,7 +19,7 @@ Not filled field means that default properties will be used.
 
 ##### Additional Environment Properties
 
-You can determine `Additional Environment Properties`. 
+`Additional Environment Properties` can be determined. Some properties could be overwritten here.
 
 > KEY=VALUE structure 
 
@@ -106,5 +106,4 @@ User Name - ${USER_NAME_ANNA}
 ```
 
 It could be employed to every field.
-
 
