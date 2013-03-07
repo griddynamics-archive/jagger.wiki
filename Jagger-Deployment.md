@@ -90,8 +90,7 @@ Typical `environment.properties` file for **KERNEL** role:
     chassis.storage.rdb.username=******
     chassis.storage.rdb.password=******
     chassis.storage.hibernate.dialect=org.hibernate.dialect.MySQL5Dialect
-    jagger.default.environment.properties=./configuration/basic/default.environment.properties
-
+    
 ###**MASTER** Configuration
 
 Typical `environment.properties` file for **MASTER** role:
@@ -109,8 +108,7 @@ Typical `environment.properties` file for **MASTER** role:
     chassis.conditions.monitoring.enable=true
     chassis.conditions.min.agents.count=2
     chassis.conditions.min.kernels.count=2
-    jagger.default.environment.properties=./configuration/basic/default.environment.properties
-
+    
 Make your own profiles, and launch Jagger with it.
 > [more about configuration properties](https://github.com/griddynamics/jagger/wiki/Configuration-properties)
 
