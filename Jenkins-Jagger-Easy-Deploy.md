@@ -106,3 +106,20 @@ User Name - ${USER_NAME_ANNA}
 ```
 
 It could be employed to every field.
+
+
+-----
+
+To use not default ports for
+- H2 database
+- Coordination Server port
+- Http Server on Master
+
+Do not forget to point appropriate properties in `Additional Properties`
+
+For instance default http port - 8089. We want to use another 8099. Shoulf be defined
+* chassis.coordination.http.port=8099 in `Additional Properties` or in Environment Properties file
+* chassis.coordination.http.url=http://{master-server-address}:8099 in additional properties 
+
+> more about [[Configuration properties]]
+
