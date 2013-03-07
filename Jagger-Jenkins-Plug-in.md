@@ -1,6 +1,7 @@
 # jagger-jenkins-plugin
 
-This section describes jagger-jenkins-plugin.
+##### How to get plug-in
+ ...
 
 Plugin gives ability to add two build steps to jenkins job:
 * Jagger Easy Deploy
