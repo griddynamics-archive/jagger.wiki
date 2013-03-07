@@ -1,0 +1,82 @@
+# jagger easy deploy
+
+This section describes how to use `Jagger Easy Deploy` build step
+
+## Deployment Jagger steps
+
+### Choose 'Jagger Easy Deploy' build step.
+### Specify Jagger Test Suite 
+
+Point path to zip file of Jagger Test Suite.
+
+### Specify Environment Properties 
+
+Jagger Nodes (MASTER, KERNEL, COORDINATION_SERVER) will start with that properties file. 
+> ./start.sh environment.properties
+
+Not filled field means that default properties will be used.
+> ./start.sh ./configuration/basic/default.environment.properties
+
+##### Additional Environment Properties
+
+You can determine `Additional Environment Properties`. Properties that can be changed on the fly. 
+
+> KEY=VALUE structure 
+
+Example:
+```
+chassis.master.reporting.report.file.name=new_name_report.pdf
+chassis.log.storage.buffer.flushing.size=1000
+```
+
+Each property would be added to start of `start.sh`/`start_agent.sh` via java option `-D`.
+
+> 
+```
+start.sh environment.properties.file '
+-Dchassis.master.reporting.report.file.name=new_name_report.pdf
+-Dchassis.log.storage.buffer.flushing.size=1000
+'
+```
+
+### Data Base Options
+
+To use external database check 'Use External Data Base' mark.
+
+* specify `Rdb Client Url`, `User Name`, `User Password`
+
+Unchecked mark means that H2 database will be deployed on Master Node.
+
+
+### Master Node
+
+* `Address` - address of server where Jagger will deploy.
+* `User Name` - name of user that uses in ssh connection.
+* `Ssh Key Path` - key path that uses in ssh connection via '-i' option. If this field is not defined ssh command will execute without options.
+* `Java Options` - options of jvm that starts Jagger. > change default heap size for example.
+* `Set JAVA_HOME` - JAVA_HOME can be defined for launching Jagger.
+
+### KERNELs
+
+To add KERNEL just click `Add` in 'Kernels' section.
+
+Kernel has the same options as Master.
+
+To delete current KERNEL `Delete` button presented.
+
+### AGENTs
+
+To add AGENT just click `Add` button in 'Agent installation' section.
+
+Agent has the same options as Master except additional `Use JMX` option.
+
+* This option enables to monitor jmx services. Define ports splitted with comas.
+
+
+> 
+```
+9885,9875
+```
+
+To delete current AGENT `Delete` button presented.
+
