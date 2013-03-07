@@ -98,4 +98,6 @@ To delete current AGENT `Delete` button presented.
 
 ### Information
 
-Environment properties of jenkins can be used. For example : `Jagger Test Suit `$JAGGER_SUIT`` , `User Name `${USER_NAME_ANNA}``  
+Environment properties of jenkins can be used. For example : Jagger Test Suit - $JAGGER_SUIT , User Name ${USER_NAME_ANNA}. It could be employed to every field.
+
+
