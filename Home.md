@@ -28,6 +28,12 @@
 * Generated reports
 * Web UI
 
+### Custom components
+* Custom invoker
+* Custom endpoint and query providers
+* Custom query-distributors
+* Custom information collectors
+
 ### Profiling
 
 ## Jagger Developers
