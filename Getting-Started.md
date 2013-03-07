@@ -1,8 +1,25 @@
-#Creating jagger test-suite with **Maven**
+#Getting Started
 
-Go to the folder, where you would like to save your jagger test-suite, and launch next command -
+##Creating a jagger test-suite with **Maven**
+
+Go to the folder, where you would like to save your jagger test-suite, and run next command -
 
 `mvn archetype:generate -DarchetypeGroupId=com.griddynamics.jagger -DarchetypeArtifactId=jagger-suite-archetype -DarchetypeVersion=1.1.3-rc2 -DarchetypeRepository=https://nexus.griddynamics.net/nexus/content/repositories/jagger-releases/`
 
-Maven will ask you to enter groupId, artifactId, version and package name. 
-**Note** - use a name of artifact, that not equals 'jagger-suite-archetype'. Use a name of package, that start with letter, and contains only letters, numbers and character '_'.  
+Maven will ask you to enter `groupId`, `artifactId`, `version` and `package` name. The result if this operation must be a folder with `artifactId` name.
+
+> **!Note** - use a name of artifact, that not equals **jagger-suite-archetype**. Use a name of package, that start with letter, and contains only letters, numbers and character '_'.  
+
+## Run jagger test-suite 
+
+### 1 Step - Build test-suite 
+
+Now you need to build your test-suite. Go to generated folder and run a command
+
+`mvn clean install`
+
+### 2 Step - Launch test-suite
+If your build was succesful, go to the folder - 
+
+
+
