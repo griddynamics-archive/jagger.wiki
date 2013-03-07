@@ -41,14 +41,24 @@ start.sh environment.properties.file '
 
 ### Data Base Options
 
-To use external database check 'Use External Data Base' mark.
+To use external database
+
+* check 'Use External Data Base' mark.
 
 * specify `Rdb Client Url`, `User Name`, `User Password`
+
+Actually `Rdb Driver`, `Rdb Dialect` could be changed.
 
 Unchecked mark means that H2 database will be deployed on Master Node.
 
 
 ### Master Node
+
+Master Node - Node with `MASTER,COORDINATION_SERVER,HTTP_COORDINATION_SERVER` permanent roles.
+
+If external data base is not pointed, `RDB_SERVER` role will be added to permanent roles.
+
+If no Kernel specified , `KERNEL` role will be added to permanent roles. 
 
 * `Address` - address of server where Jagger will deploy.
 * `User Name` - name of user that uses in ssh connection.
@@ -79,4 +89,3 @@ Agent has the same options as Master except additional `Use JMX` option.
 ```
 
 To delete current AGENT `Delete` button presented.
-
