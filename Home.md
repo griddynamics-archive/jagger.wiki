@@ -9,7 +9,6 @@
 
 ## Quick Start
 * [[Getting Started]]
-* [[Jagger test-suite project]]
 * Samples
 
 ## Jagger Deployment
