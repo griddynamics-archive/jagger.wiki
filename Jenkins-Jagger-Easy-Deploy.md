@@ -96,7 +96,7 @@ Agent has the same options as Master pluss additional `Use JMX` option.
 
 To delete current AGENT `Delete` button presented.
 
-### Information
+## Information
 
 Environment properties of jenkins can be used. For example : 
 
