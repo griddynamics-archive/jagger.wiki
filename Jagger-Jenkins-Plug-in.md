@@ -19,5 +19,11 @@ requirements for jagger-servers:
 
 ### Jagger Session Comparison
 
+Check session status. 
+
+Check comparison decision.
+
+Looks into `result.xml` file.
+
 ##### How to get plug-in
  ...
