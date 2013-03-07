@@ -92,6 +92,28 @@ Typical `environment.properties` file for **KERNEL** role:
     chassis.storage.hibernate.dialect=org.hibernate.dialect.MySQL5Dialect
     jagger.default.environment.properties=./configuration/basic/default.environment.properties
 
+###**MASTER** Configuration
+
+Typical `environment.properties` file for **MASTER** role:
+
+    chassis.roles=MASTER,COORDINATION_SERVER,HTTP_COORDINATION_SERVER
+    chassis.master.session.configuration.bean.name=testConfiguration
+    chassis.coordinator.zookeeper.endpoint=test-jagger1.vm.griddynamics.net:2181
+    chassis.workspace=./jaggerworkspace
+    chassis.storage.fs.default.name=hdfs://test-jagger1.vm.griddynamics.net/
+    chassis.storage.rdb.client.driver=com.mysql.jdbc.Driver
+    chassis.storage.rdb.client.url=jdbc:mysql://test-jagger1.vm.griddynamics.net:3306/jaggerdb
+    chassis.storage.rdb.username=******
+    chassis.storage.rdb.password=******
+    chassis.storage.hibernate.dialect=org.hibernate.dialect.MySQL5Dialect
+    chassis.conditions.monitoring.enable=true
+    chassis.conditions.min.agents.count=2
+    chassis.conditions.min.kernels.count=2
+    jagger.default.environment.properties=./configuration/basic/default.environment.properties
+
+Make your own profiles, and launch Jagger with it.
+> [more about configuration properties](https://github.com/griddynamics/jagger/wiki/Configuration-properties)
+
 Typical scenario of launching Jagger in a distributed mode:
 
 * Multiple Jagger instances with **KERNEL** role (`chassis.roles=KERNEL`) are launched. 
@@ -104,6 +126,7 @@ Typical scenario of launching Jagger in a distributed mode:
 * **MASTER** distributes tasks between active **KERNEL**s. 
 * After all tasks execution finished **MASTER** stores data about execution to DB and generates report. 
 * **MASTER** and **COORDINATION_SERVER** could be launched on the same server.
+
 
 
 ### Deploy Scripts
