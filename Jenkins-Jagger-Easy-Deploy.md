@@ -1,8 +1,6 @@
 # jagger easy deploy
 
-This section describes how to use `Jagger Easy Deploy` build step
-
-## Deployment Jagger steps
+This section describes how to deploy Jagger via `Jagger Easy Deploy` build step.
 
 ### Choose 'Jagger Easy Deploy' build step.
 
