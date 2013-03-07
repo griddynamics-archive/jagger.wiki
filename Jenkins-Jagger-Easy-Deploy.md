@@ -124,7 +124,7 @@ To use not default ports for
 
 Do not forget to point appropriate properties in `Additional Properties`
 
-For instance default http port - 8089. We want to use another 8099. Shoulf be defined
+For instance default http port - 8089. We want to use another 8099. Should be defined
 * chassis.coordination.http.port=8099 in `Additional Properties` or in Environment Properties file
 * chassis.coordination.http.url=http://{master-server-address}:8099 in additional properties 
 
