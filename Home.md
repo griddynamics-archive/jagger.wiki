@@ -8,7 +8,8 @@
 * Thanks to
 
 ## Quick Start
-* Getting Started
+* [[Getting Started]]
+* [[Jagger test-suite project]]
 * Samples
 
 ## Jagger Deployment
