@@ -19,7 +19,12 @@ Now you need to build your test-suite. Go to generated folder and run a command
 `mvn clean install`
 
 ### 2 Step - Launch test-suite
-If your build was succesful, go to the folder - 
+If your build was succesful, go to the folder - `/target/{artifactdId}-{version}-full/` and execute next command
 
+`./start.sh profiles/basic/environment.properties`
 
+Where `start.sh` is a launch script and `profiles/basic/environment.properties` is a [[configuration properties]] how to launch jagger.
+
+### 3 Step - Jagger results
+All results jagger write to [database](https://github.com/griddynamics/jagger/wiki/Jagger-Databases) and to [report](https://github.com/griddynamics/jagger/wiki/Reporting), which you can find in current folder. 
 
