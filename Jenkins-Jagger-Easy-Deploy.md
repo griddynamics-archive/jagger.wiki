@@ -19,7 +19,7 @@ Not filled field means that default properties will be used.
 
 ##### Additional Environment Properties
 
-You can determine `Additional Environment Properties`. Properties that can be changed on the fly. 
+You can determine `Additional Environment Properties`. 
 
 > KEY=VALUE structure 
 
@@ -29,7 +29,7 @@ chassis.master.reporting.report.file.name=new_name_report.pdf
 chassis.log.storage.buffer.flushing.size=1000
 ```
 
-Each property would be added to start of `start.sh`/`start_agent.sh` via java option `-D`.
+Each property would be added to start command `start.sh`/`start_agent.sh` via java option `-D`.
 
 > 
 ```
