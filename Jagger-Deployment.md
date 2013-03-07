@@ -24,14 +24,13 @@ Every property from `default.environment.properties` could be overridden in prof
 Currently existing profiles:
 
 * **local** - profile for running Jagger in local mode on developer's machine.
-* **ci-local** - profile for running Jagger in local mode on virtual machine.
 * **ci-distributed** - profile for running Jagger in distributed mode on virtual machines.
-* **ci-report** - profile for running Jagger in report generation mode on virtual machine.
+* **report** - profile for running Jagger in report generation mode.
 
 Samples of profile choosing for Jagger start:
 
     ./start.sh profiles/local/environment.properties
-    ./start.sh profiles/ci-reporter/environment-reporter.properties
+    ./start.sh profiles/reporter/environment-reporter.properties
 
 ### Local Mode
 
@@ -106,10 +105,10 @@ Typical scenario of launching Jagger in a distributed mode:
 * After all tasks execution finished **MASTER** stores data about execution to DB and generates report. 
 * **MASTER** and **COORDINATION_SERVER** could be launched on the same server.
 
-### Deploy Scripts
+> `### Deploy Scripts
 
 Shell scripts that currently used for deploy located in `JAGGER_HOME/trunk/distribution/*.sh`
 
 * local mode - `deploy_local_mode.sh`
 * distributed mode - `deploy_multiple_kernels.sh`
-* report only mode - `deploy_local_mode_ReportOnly.sh`
+* report only mode - `deploy_local_mode_ReportOnly.sh``
