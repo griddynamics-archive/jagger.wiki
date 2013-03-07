@@ -4,24 +4,30 @@ This section describes how to use `Jagger Easy Deploy` build step
 
 ## Deployment Jagger steps
 
-### Choose 'Jagger Easy Deploy' build step.
-### Specify Jagger Test Suite 
+#### Choose 'Jagger Easy Deploy' build step.
 
-Point path to zip file of Jagger Test Suite.
+#### Specify Jagger Test Suite 
 
-### Specify Environment Properties 
+Determine path to zip file of Jagger Test Suite.
 
+#### Specify Environment Properties 
+
+Determine path to properties file.
 Jagger Nodes **MASTER**, **KERNEL**, **COORDINATION_SERVER** will start with that properties file. 
-> ./start.sh environment.properties
+
+``$./start.sh environment.properties``
 
 Not filled field means that default properties will be used.
-> ./start.sh ./configuration/basic/default.environment.properties
 
-##### Additional Environment Properties
+``$./start.sh ./configuration/basic/default.environment.properties``
+
+> Note! start point to determine path is {JAGGER_HOME} - "runned_jagger"
+
+###### Additional Environment Properties
 
 `Additional Environment Properties` can be determined. Some [[Configuration properties]] could be overwritten here.
 
-> KEY=VALUE structure 
+KEY=VALUE structure 
 
 Example:
 ```
@@ -122,4 +128,3 @@ For instance default http port - 8089. We want to use another 8099. Shoulf be de
 * chassis.coordination.http.url=http://{master-server-address}:8099 in additional properties 
 
 > more about [[Configuration properties]]
-
