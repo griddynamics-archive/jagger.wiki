@@ -65,12 +65,7 @@ chassis.log.storage.bean=localFileStorage
 
 H2 and MySQL are currently supported. H2 is default.
 
-Size of batch to store.
-~~~
-chassis.storage.hibernate.batch_size=50
-~~~
-
-Following properties should be added to each Node in distributed mode
+Following properties should be added to each Node in distributed mode.
 ~~~
 # H2
 #chassis.storage.rdb.client.driver=org.h2.Driver
@@ -88,11 +83,17 @@ chassis.storage.rdb.password=*****
 chassis.storage.hibernate.dialect=org.hibernate.dialect.MySQL5Dialect
 ~~~
 
+Size of batch to store.
+~~~
+chassis.storage.hibernate.batch_size=50
+~~~
+
 ---
 
 *chassis.conditions.monitoring.enable* - switch for manage agent count control , aggregeting information from monitoring. *true* value means, that Master Node awaits agents in count of *chassis.conditions.min.agents.count* property value.
 
 *chassis.conditions.min.kernels.count* - number of Kernels required for configuration.
+
 ~~~
 #chassis.conditions.monitoring.enable=true
 #chassis.conditions.min.agents.count=2
