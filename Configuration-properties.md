@@ -98,5 +98,19 @@ chassis.conditions.min.kernels.count=1
 
 ---
 
+*chassis.master.reporting.report.format* - format of report (PDF, HTML) .
+
+*chassis.master.reporting.report.file.name* - report file name .
+
 ~~~
+chassis.master.reporting.report.format=PDF
+chassis.master.reporting.report.file.name=report.pdf
+~~~
+
+---
+
+*chassis.engine.e1.reporting.session.comparison.baseline.session.id* - baseline session ID for session comparison. If this value is set to '#IDENTITY' then session will be compared with itself (for testing purposes)
+~~~
+chassis.engine.e1.reporting.session.comparison.baseline.session.id=#IDENTITY
+#chassis.engine.e1.reporting.session.comparison.baseline.session.id=115
 ~~~
