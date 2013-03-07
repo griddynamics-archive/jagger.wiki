@@ -4,13 +4,13 @@ This section describes how to use `Jagger Easy Deploy` build step
 
 ## Deployment Jagger steps
 
-#### Choose 'Jagger Easy Deploy' build step.
+### Choose 'Jagger Easy Deploy' build step.
 
-#### Specify Jagger Test Suite 
+### Specify Jagger Test Suite 
 
 Determine path to zip file of Jagger Test Suite.
 
-#### Specify Environment Properties 
+### Specify Environment Properties 
 
 Determine path to properties file.
 Jagger Nodes **MASTER**, **KERNEL**, **COORDINATION_SERVER** will start with that properties file. 
@@ -21,9 +21,9 @@ Not filled field means that default properties will be used.
 
 ``$./start.sh ./configuration/basic/default.environment.properties``
 
-> Note! start point to determine path is {JAGGER_HOME} - "runned_jagger"
+> **Note!** start point to determine path is {JAGGER_HOME} - "runned_jagger"
 
-###### Additional Environment Properties
+##### Additional Environment Properties
 
 `Additional Environment Properties` can be determined. Some [[Configuration properties]] could be overwritten here.
 
@@ -68,10 +68,11 @@ If external data base is not pointed, **RDB_SERVER** role will be added to perma
 If no Kernel specified , **KERNEL** role will be added to permanent roles. 
 
 ###### fields:
-* `Address` - address of server where Jagger will deploy.
+
+* `Address` - address of server where Jagger will deploy. 
 * `User Name` - name of user that uses in ssh connection.
 * `Ssh Key Path` - key path that uses in ssh connection via '-i' option. If this field is not defined ssh command will execute without options.
-* `Java Options` - options of jvm that starts Jagger. > change default heap size for example.
+* `Java Options` - options of jvm that starts Jagger. (Change default heap size for example).
 * `Set JAVA_HOME` - JAVA_HOME can be defined for launching Jagger.
 
 ### Kernel
