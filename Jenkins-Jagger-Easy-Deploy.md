@@ -80,16 +80,16 @@ Kernel has the same options as Master.
 
 To delete current KERNEL `Delete` button presented.
 
-### AGENTs
+### Agent
+
+> Optional.
 
 To add AGENT just click `Add` button in 'Agent installation' section.
 
-Agent has the same options as Master except additional `Use JMX` option.
+Agent has the same options as Master pluss additional `Use JMX` option.
 
-* This option enables to monitor jmx services. Define ports splitted with comas.
-
-
-> 
+* This option enables to monitor jmx services. Define ports splitted with comas that should be monitored on concrete server.
+ 
 ```
 9885,9875
 ```
