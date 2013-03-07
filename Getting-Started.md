@@ -8,10 +8,10 @@ Go to the folder, where you would like to save your jagger test-suite project, a
 
 Maven will ask you to enter `groupId`, `artifactId`, `version` and `package` name. The result if this operation must be a folder with `artifactId` name.
 
-###Example
-...example how to create test-suite project
+> **!Note** - Use a name of artifact, that not equals **jagger-suite-archetype**. Use a name of package, that start with letter, and contains only letters, numbers and character '_'. 
 
-> **!Note** - Use a name of artifact, that not equals **jagger-suite-archetype**. Use a name of package, that start with letter, and contains only letters, numbers and character '_'.  
+###Example
+...example how to create test-suite project 
 
 ## Run jagger test-suite 
 
@@ -30,4 +30,3 @@ Where `start.sh` is a launch script and `profiles/basic/environment.properties` 
 
 ### 3 Step - Jagger results
 All results jagger write to [database](https://github.com/griddynamics/jagger/wiki/Jagger-Databases) and to [report](https://github.com/griddynamics/jagger/wiki/Reporting), which you can find in current folder. 
-
