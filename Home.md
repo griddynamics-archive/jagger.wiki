@@ -13,7 +13,7 @@
 
 ## Jagger Deployment
 * [Jenkins plug-in](https://github.com/griddynamics/jagger/wiki/Jagger-Jenkins-Plug-in)
-* Detailed deployment
+* [Detailed deployment](https://github.com/griddynamics/jagger/wiki/Jagger-Deployment)
 
 ## User Documentation
 ### Configuration
