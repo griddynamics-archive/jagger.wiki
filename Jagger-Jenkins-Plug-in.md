@@ -15,11 +15,12 @@ requirements for jagger-servers:
 * ssh server
 * java
 
-[How To](https://github.com/griddynamics/jagger/wiki/Jenkins-Jagger-Easy-Deploy)
+[Jagger Easy Deploy Page](https://github.com/griddynamics/jagger/wiki/Jenkins-Jagger-Easy-Deploy)
 
 ### Jagger Session Comparison
 
 Check session status. 
+
 Check comparison decision.
 
 ##### How to get plug-in
