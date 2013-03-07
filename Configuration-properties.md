@@ -2,6 +2,8 @@
 
 ---
 
+###### Roles
+
 *chassis.roles* - Comma-separated list of roles. When Jagger starts the corresponding services are launched. 
 ~~~
 #chassis.roles=MASTER
@@ -14,6 +16,8 @@ chassis.roles=MASTER,KERNEL,COORDINATION_SERVER,RDB_SERVER,HTTP_COORDINATION_SER
 
 ---
 
+###### Configuration
+
 *chassis.master.session.configuration.bean.name* - Name of session configuration bean that will be executed by master. Should be specified for not default value.
 ~~~
 #chassis.master.session.configuration.bean.name=testConfiguration
@@ -22,16 +26,17 @@ chassis.master.session.configuration.bean.name=httpTestTargetConfiguration
 
 ---
 
+###### Coordinator
+
 *chassis.coordination.bean* - is bean name that implements Coordinator interface.
 * memoryCoordinator (local mode only), 
 * zookeeperCoordinator
 
 ~~~
-#chassis.coordination.bean=zookeeperCoordinator
-chassis.coordination.bean=memoryCoordinator
+chassis.coordination.bean=zookeeperCoordinator
+#chassis.coordination.bean=memoryCoordinator
 ~~~
 
----
 
 *chassis.coordinator.zookeeper.endpoint* should be determined in distributed mode on each Jagger Node. 
 It present address and port of Zookeeper Server (on Jagger Node with COORDINATION_SERVER role). 2181 - default port.
@@ -42,17 +47,18 @@ chassis.coordinator.zookeeper.endpoint=localhost:2181
 
 ---
 
+###### File Storage
+
 *chassis.log.storage.bean* is bean name that implements FileStorage interface.
-Default were implemented
+Default were implemented:
 * localFileStorage (local mode only)
 * hdfsStorage
 
 ~~~
-#chassis.log.storage.bean=hdfsStorage
-chassis.log.storage.bean=localFileStorage
+chassis.log.storage.bean=hdfsStorage
+#chassis.log.storage.bean=localFileStorage
 ~~~
 
----
 
 *chassis.storage.fs.default.name* should be defined on each Jagger Node if hdfsStorage uses. Present address of Jagger Node with MASTER role.
 ~~~
@@ -61,7 +67,7 @@ chassis.log.storage.bean=localFileStorage
 
 ---
 
-##### Parameters of JDBC 
+###### Parameters of JDBC 
 
 H2 and MySQL are currently supported. H2 is default.
 
@@ -90,6 +96,8 @@ chassis.storage.hibernate.batch_size=50
 
 ---
 
+###### Conditions
+
 *chassis.conditions.monitoring.enable* - switch for manage agent count control , aggregeting information from monitoring. *true* value means, that Master Node awaits agents in count of *chassis.conditions.min.agents.count* property value.
 
 *chassis.conditions.min.kernels.count* - number of Kernels required for configuration.
@@ -103,6 +111,8 @@ chassis.conditions.min.kernels.count=1
 ~~~
 
 ---
+
+###### Reporting
 
 *chassis.master.reporting.report.format* - format of report (PDF, HTML).
 
@@ -119,30 +129,17 @@ chassis.engine.e1.reporting.session.comparison.baseline.session.id=#IDENTITY
 ~~~
 
 ---
----
 
 ## More Properties 
 
-use jBoss serialisation or not.
-~~~
-chassis.util.usejboss=true
-~~~
-
----
-
-*chassis.log.storage.buffer.flushing.size* - size of buffer used for logging.
-~~~
-chassis.log.storage.buffer.flushing.size=1000
-~~~
-
----
 ###### Changing default ports
 
 *clientPort* - Zookeeper Server starts with that port, 2181 - default value.
 
 *chassis.coordination.http.port* - port of http server starts on HTTP_COORDINATION_SERVER, 8089 - default.
 
-*tcpPort* - port for H2 data base.
+*tcpPort* - port for H2 data base, 8043 - default.
+
 ~~~
 #clientPort=2181
 #chassis.coordination.http.port=8089
@@ -151,9 +148,12 @@ chassis.log.storage.buffer.flushing.size=1000
 
 ---
 
+###### Workspaces
+
 *chassis.workspace* - absolute or relative path to Jagger workspace. Jagger uses this folder to store its files.
 
 *chassis.log.storage.file.workspace* - workspace for FileStorage.
+
 ~~~
 #chassis.workspace=./jaggerworkspace
 #chassis.log.storage.file.workspace=${chassis.workspace}/storage
@@ -161,26 +161,31 @@ chassis.log.storage.buffer.flushing.size=1000
 
 ---
 
+###### More Properties on reporting
+
 ~~~
-# Reporting 
 # Location of root report template (Spring resource location format)
 #chassis.master.reporting.root.report.template.location=configuration/reporting/report-container.jrxml
-
 
 # Turns on/off session comparison section
 chassis.engine.e1.reporting.session.comparison.active=false
 chassis.engine.e1.reporting.session.comparison.monitoring.active=false
 
-
 # Allowable deviation while comparing sessions
 #chassis.engine.e1.reporting.session.comparison.decision.maker.warning.deviation.threshold=0.5
-
 #chassis.engine.e1.reporting.session.comparison.decision.maker.fatal.deviation.threshold=0.8
-
 
 # Affect for interval size in plots
 #chassis.engine.e1.reporting.task.point.count=100
 #chassis.engine.e1.reporting.task.monitoring.point.count=200
+
+# For REPORTER only
+#report.only=true
+
+report.only=false
+report.session.id=106
+report.session.name=J4G session sample
+#report.session.comment=
 
 # Create general global task plots
 chassis.monitoring.reporting.show.plots.for.each.global=true
@@ -190,41 +195,53 @@ chassis.monitoring.reporting.show.plots.for.each.box=true
 chassis.monitoring.reporting.show.plots.for.each.sut=true
 # Show numbers of tasks in report
 chassis.monitoring.reporting.show.plots.show.numbers=true
+~~~
 
+---
+###### Timeouts
 
-# For REPORTER only
-#report.only=true
-#report.session.id=106
-#report.session.name=J4G session sample
-#report.session.comment=
-
-
-
-# chassis.monitoring.pollinginterval interval in millis between monitoring polling
+~~~
+# interval in millis between monitoring polling
 #chassis.monitoring.pollinginterval=2000
-# chassis.monitoring.profile.pollinginterval interval in millis between monitoring SuT polling for profiling
+# interval in millis between monitoring SuT polling for profiling
 #chassis.monitoring.profile.pollinginterval=2000
-# chassis.monitoring.command.execution.ttl uses as timeout for starting/stoping monitoring (pooling monitoring status) 
+# uses as timeout for starting/stoping monitoring (+pooling monitoring status) 
 #chassis.monitoring.command.execution.ttl=30000
-
-
-
-# Log out extentions info
-#chassis.extensions.log.extensions=true
-
-
 
 # Reconnect period of MASTER/KERNEL to COORDINATION_SERVER
 #chassis.coordinator.reconnect.period=5000
 
-
 # ZooKeeper session timeout
 chassis.coordinator.zookeeper.session.timeout=100000000
-# Path of zookeeper 
-chassis.coordinator.zookeeper.root.node=/root-001
 
+# Masters termination time of start, stop operations
+#chassis.master.distribution.start=300000
+#chassis.master.distribution.stop=300000
 
+# Termination time for task
+# 5 years = 157680000000 
+#chassis.master.task.maxtime=157680000000
 
+# Time which master wait for Agents, Kernels
+# 10 min = 600000
+#chassis.master.node.awaittime=600000
+
+# Termination time of calibration
+#calibration.timeout=300000
+# Termination time of calibration start operation
+#calibration.start.timeout=10000
+
+# Termination time of operations
+#workload.start.timeout=30000
+#workload.stop.timeout=3600000
+#workload.polling.timeout=30000
+~~~
+
+---
+
+###### Threads
+
+~~~
 # Number of threads to keep in the pool, even if they are idle.
 #chassis.executor.pool.core=5
 # Maximum number of threads to allow in the pool.
@@ -238,44 +255,33 @@ chassis.coordinator.zookeeper.root.node=/root-001
 #chassis.monitoring.executor.pool.core=2
 #chassis.monitoring.executor.pool.max=10
 
-
-
-# Termination time operations start, stop operations
-#chassis.master.distribution.start=300000
-#chassis.master.distribution.stop=300000
-# Termination time for task
-# 5 years = 157680000000 
-#chassis.master.task.maxtime=157680000000
-
-# Time wich master wait for Agents, Kernels
-# 10 min = 600000
-#chassis.master.node.awaittime=600000
-
-
-
-# Termination time of calibration
-#calibration.timeout=300000
-# Termination time of calibration start operation
-#calibration.start.timeout=10000
-
-
-
-# Termination time of operations
-#workload.start.timeout=30000
-#workload.stop.timeout=3600000
-#workload.polling.timeout=30000
-
-
-
-# Colock tick time
-#workload.tickinterval.default=1000
-
 # Limit of workload threads
 #workload.threads.maxcount=4000
+~~~
 
+---
 
+###### Even more
 
-# Hadoop start properties 
+*chassis.util.usejboss* - use jBoss serialisation or not.
+
+*chassis.log.storage.buffer.flushing.size* - buffer size used for logging.
+
+*chassis.extensions.log.extensions* - log out extensions info
+
+*workload.tickinterval.default* - colock tick time
+
+~~~
+chassis.util.usejboss=true
+chassis.log.storage.buffer.flushing.size=1000
+#chassis.extensions.log.extensions=true
+#workload.tickinterval.default=1000
+~~~
+
+---
+
+###### Hadoop start properties
+~~~
 #hadoop.tmp.dir=${chassis.workspace}/master/storage/tmp
 #hadoop.log.dir=${chassis.workspace}/master/storage/log
 #hadoop.home.dir=${chassis.workspace}/master/storage/home
