@@ -11,7 +11,7 @@ Point path to zip file of Jagger Test Suite.
 
 ### Specify Environment Properties 
 
-Jagger Nodes (MASTER, KERNEL, COORDINATION_SERVER) will start with that properties file. 
+Jagger Nodes **MASTER**, **KERNEL**, **COORDINATION_SERVER** will start with that properties file. 
 > ./start.sh environment.properties
 
 Not filled field means that default properties will be used.
@@ -19,7 +19,7 @@ Not filled field means that default properties will be used.
 
 ##### Additional Environment Properties
 
-`Additional Environment Properties` can be determined. Some properties could be overwritten here.
+`Additional Environment Properties` can be determined. Some [[Configuration properties]] could be overwritten here.
 
 > KEY=VALUE structure 
 
@@ -56,10 +56,10 @@ Unchecked mark means that H2 database will be deployed on Master Node.
 
 > Necessarily exist in configuration.
 
-Master Node - Jagger Node with `MASTER,COORDINATION_SERVER,HTTP_COORDINATION_SERVER` permanent roles.
+Master Node - Jagger Node with **MASTER**, **COORDINATION_SERVER**, **HTTP_COORDINATION_SERVER** permanent roles.
 
-If external data base is not pointed, `RDB_SERVER` role will be added to permanent roles.
-If no Kernel specified , `KERNEL` role will be added to permanent roles. 
+If external data base is not pointed, **RDB_SERVER** role will be added to permanent roles.
+If no Kernel specified , **KERNEL** role will be added to permanent roles. 
 
 ###### fields:
 * `Address` - address of server where Jagger will deploy.
@@ -72,13 +72,13 @@ If no Kernel specified , `KERNEL` role will be added to permanent roles.
 
 > Optional.
 
-Kernel - Jagger Node with `KERNEL` role
+Kernel - Jagger Node with **KERNEL** role
 
 To add KERNEL just click `Add` in 'Kernels' section.
 
 Kernel has the same options as Master.
 
-To delete current KERNEL `Delete` button presented.
+To delete current Kernel `Delete` button presented.
 
 ### Agent
 
@@ -94,7 +94,7 @@ Agent has the same options as Master pluss additional `Use JMX` option.
 9885,9875
 ```
 
-To delete current AGENT `Delete` button presented.
+To delete current Agent `Delete` button presented.
 
 ## Information
 
@@ -106,4 +106,3 @@ User Name - ${USER_NAME_ANNA}
 ```
 
 It could be employed to every field.
-
