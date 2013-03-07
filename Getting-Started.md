@@ -8,7 +8,7 @@ Go to the folder, where you would like to save your jagger test-suite project, a
 
 Maven will ask you to enter `groupId`, `artifactId`, `version` and `package` name. The result if this operation must be a folder with `artifactId` name.
 
-> **!Note** - use a name of artifact, that not equals **jagger-suite-archetype**. Use a name of package, that start with letter, and contains only letters, numbers and character '_'.  
+> **!Note** - Use a name of artifact, that not equals **jagger-suite-archetype**. Use a name of package, that start with letter, and contains only letters, numbers and character '_'.  
 
 ## Run jagger test-suite 
 
