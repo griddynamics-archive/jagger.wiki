@@ -162,3 +162,24 @@ The same meaning as in Starting Kernel.
 
 
 ### Results
+
+This part consists of next steps:
+* Copy reports
+
+        scp master.name@master.address:"runned_jagger\*.xml runned_jagger\*.pdf runned_jagger\*.html" result
+It copys every *xml*,*pdf*,*html* file that appears in *runned_jagger* path on master machine to result path in jenkins job workspace.
+* Copy logs
+
+        scp master.name@master.address:runned_jagger\*.log* result
+Copy logs from node, zip log file(s) into one file.
+It comes for every jagger node, so all logs appears in result path in jenkins job workspace. 
+* Stop Agents 
+
+        ssh -i agent.ssh.key.path agent.name@agent.address "runned_jagger\stop_agent.sh"
+Same as in deploying part
+
+* ZIP results
+
+        cd result
+        zip -9 report.zip *.pdf *.html *.xml
+On this step every *pdf*,*xml*,*html* file zips in one file.
