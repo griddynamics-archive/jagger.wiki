@@ -1,4 +1,4 @@
-What actually going on in plug-in.
+What actually going on in [plug-in easy deploy step](https://github.com/griddynamics/jagger/wiki/Jenkins-Jagger-Easy-Deploy).
 
 The main idea of it is to create deploying script automatically. 
 
