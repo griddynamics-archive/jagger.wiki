@@ -57,7 +57,11 @@ Let us look deeper, and handle this command line by line.
 
      ssh master.name@master.address "cd runned_jagger; ./start.sh ./enviroment.properties '
 
-Nothing but starting `start.sh` script with `environment.properties` that was specified by user in plug-in, or default environment properties if last was not specified. If *Ssh Key Path* field defined, then *-i* ssh option take place with specified path. 
+Nothing but starting `start.sh` script with `environment.properties` that was specified by user in plug-in, or default environment properties if last was not specified. If *Ssh Key Path* field defined, then *-i* ssh option take place with specified path. If *Set JAVA_HOME* field defined, there is additional step in ssh command. actually 
+
+     ssh master.name@master.address "cd runned_jagger; **export SPECIFIED_JAVA_HOME;** ./start.sh ./enviroment.properties '
+
+-------
 
      -Dchassis.conditions.min.agents.count=1
 
@@ -74,7 +78,7 @@ Services that will start on given node. Here we can see **Master** node. If exte
      -Dchassis.coordinator.zookeeper.endpoint=master.address:2181 
      -Dchassis.storage.fs.default.name=hdfs://master.address/
 
-Point to **Master** node becouse it has **COORDINATION_SERVER** role at same time. It should be noted that by default this property point to Master node with default port. If you want to change it, you should override `chassis.coordinator.zookeeper.endpoint` and `clientPort` properties with *Additional Properties* field in plug-in or edit properties file that pointed in plug-in ([more about properties](https://github.com/griddynamics/jagger/wiki/Configuration-properties)).
+Point to **Master** node becouse it has **COORDINATION_SERVER** role at same time. It should be noted that by default this property point to Master node with default port. If you want to change port, you should override `chassis.coordinator.zookeeper.endpoint` with *Additional Properties* and `clientPort` with *Additional Properties* field in plug-in or edit properties file that pointed in plug-in ([more about properties](https://github.com/griddynamics/jagger/wiki/Configuration-properties)).
 
      -Dchassis.storage.rdb.client.driver=com.mysql.jdbc.Driver 
      -Dchassis.storage.rdb.client.url=jdbc:mysql://address:port/name_of_db 
@@ -121,6 +125,39 @@ As this node is *Kernel* only KERNEL role specify.
 It means that we do not want to store or see logout anywhere. It is not nessesary. passing logs to jnekins will take place.
 
 ##### Starting Agent
+
+Agent starts and waits for Master node. 
+
+    ssh -f -i agent.ssh.key.path agent.name@agent.address "cd runned_jagger; export path/to/java; ./start_agent.sh '
+      	JAVA_OPTIONS 
+      	-Dchassis.coordination.http.url=http://master.address:8089 
+      	-Djmx.enabled=true 
+      	-Djmx.services=localhost:9985,localhost:9754 
+      	-Dadditional.property=some.overriden.value 
+      	-Danother.additional.property=some.concrite.value 
+    ' > /dev/null 2>&1"
+
+Additional properties adds at the end like with Starting Master node. Line by Line.
+
+    ssh -f -i agent.ssh.key.path agent.name@agent.address "cd runned_jagger; export path/to/java; ./start_agent.sh '
+
+Sterts in daemon mode. Just execute *start_agent.sh* script with specific properties.
+
+      	-Dchassis.coordination.http.url=http://master.address:8089 
+
+Points to Master node with default port. If you want to change port, you should override `chassis.coordination.http.url` with *Additional Properties* and `chassis.coordination.http.port` with *Additional Properties* field in plug-in or edit properties file that pointed in plug-in ([more about properties](https://github.com/griddynamics/jagger/wiki/Configuration-properties)).
+ 
+      	-Djmx.enabled=true 
+
+Enable JMX or not. Taking from *Use JMX* field. If it false, then monitoring information wont be collecting.
+
+      	-Djmx.services=localhost:9985,localhost:9754 
+
+If *Use JMX* field checked then above property take place. Ports taking from *Port(s)* field.
+
+    ' > /dev/null 2>&1"
+
+The same meaning as in Starting Kernel.
 
 
 
