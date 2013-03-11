@@ -172,11 +172,11 @@ It copies every *xml*,*pdf*,*html* file that appears in *runned_jagger* path on 
 
         scp master.name@master.address:runned_jagger\*.log* result
 Copy logs from node, zip log file(s) into one file.
-It comes for every jagger node, so all logs appears in result path in jenkins job workspace. 
+It comes for every jagger node, so all logs appear in result path in jenkins job workspace. 
 * Stop Agents 
 
         ssh -i agent.ssh.key.path agent.name@agent.address "runned_jagger\stop_agent.sh"
-Same as in deploying part
+Same as in deploying part.
 
 * ZIP results
 
