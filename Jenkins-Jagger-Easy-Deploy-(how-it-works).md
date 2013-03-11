@@ -57,7 +57,7 @@ Let us look deeper, and handle this command line by line.
 
      ssh master.name@master.address "cd runned_jagger; ./start.sh ./enviroment.properties '
 
-Nothing but starting `start.sh` script with `environment.properties` that was specified by user in plug-in, or default environment properties if last was not specified. If *Ssh Key Path* field defined, then *-i* ssh option take place with specified path. If *Set JAVA_HOME* field defined, there is additional step in ssh command. actually 
+Nothing but starting `start.sh` script with `environment.properties` that was specified by the user in plug-in, or default environment properties if last was not specified. If *Ssh Key Path* field defined, then *-i* ssh option takes place with the specified path. If *Set JAVA_HOME* field defined, there is an additional step in ssh command. actually 
 
      ssh master.name@master.address "cd runned_jagger; **export SPECIFIED_JAVA_HOME;** ./start.sh ./enviroment.properties '
 
@@ -65,20 +65,20 @@ Nothing but starting `start.sh` script with `environment.properties` that was sp
 
      -Dchassis.conditions.min.agents.count=1
 
-Number of **Agent**s specified in plugin.
+Number of **Agent**s specified in the plugin.
 
      -Dchassis.conditions.min.kernels.count=1 
 
-Number of **Kernel**s specified in plugin.
+Number of **Kernel**s specified in the plugin.
 
      -Dchassis.roles=MASTER,COORDINATION_SERVER,HTTP_COORDINATION_SERVER 
 
-Services that will start on given node. Here we can see **Master** node. If external data base have not been declared `RDB_SERVER` role adds to `chassis.roles` property.
+Services that will start on the given node. Here we can see **Master** node. If an external data base has not been declared `RDB_SERVER` role adds to `chassis.roles` property.
 
      -Dchassis.coordinator.zookeeper.endpoint=master.address:2181 
      -Dchassis.storage.fs.default.name=hdfs://master.address/
 
-Point to **Master** node becouse it has **COORDINATION_SERVER** role at same time. It should be noted that by default this property point to Master node with default port. If you want to change port, you should override `chassis.coordinator.zookeeper.endpoint` with *Additional Properties* and `clientPort` with *Additional Properties* field in plug-in or edit properties file that pointed in plug-in ([more about properties](https://github.com/griddynamics/jagger/wiki/Configuration-properties)).
+Point to **Master** node because it has **COORDINATION_SERVER** role at the same time. It should be noted that by default this property point to Master node with default port. If you want to change port, you should override `chassis.coordinator.zookeeper.endpoint` with *Additional Properties* and `clientPort` with *Additional Properties* field in plug-in or edit the properties file that pointed in plug-in ([more about properties](https://github.com/griddynamics/jagger/wiki/Configuration-properties)).
 
      -Dchassis.storage.rdb.client.driver=com.mysql.jdbc.Driver 
      -Dchassis.storage.rdb.client.url=jdbc:mysql://address:port/name_of_db 
@@ -91,7 +91,7 @@ RDB Properties that comes from *Use External Data Base* field. If this field not
      -Dadditional.property=some.overriden.value 
      -Danother.additional.property=some.concrite.value 
 
-This is properties from *Aditional Properties* field in plug-in. It comes after any other properties that give you oportunety to override any properties that specifies above.
+This is properties from *Aditional Properties* field in plug-in. It comes after any other properties that give you the oportunety to override any properties that specifies above.
 
 ##### Starting Kernel
 
@@ -122,7 +122,7 @@ As this node is *Kernel* only KERNEL role specify.
 
     ' > /dev/null 2>&1"
 
-It means that we do not want to store or see logout anywhere. It is not nessesary. passing logs to jnekins will take place.
+It means that we do not want to store or see a logout anywhere. It is not necessary. Passing logs to jnekins will take place.
 
 ##### Starting Agent
 
@@ -149,7 +149,7 @@ Points to Master node with default port. If you want to change port, you should 
  
       	-Djmx.enabled=true 
 
-Enable JMX or not. Taking from *Use JMX* field. If it false, then monitoring information wont be collecting.
+Enable JMX or not. Taking from *Use JMX* field. If it is false, then monitoring information would not be collecting.
 
       	-Djmx.services=localhost:9985,localhost:9754 
 
@@ -167,7 +167,7 @@ This part consists of next steps:
 * Copy reports
 
         scp master.name@master.address:"runned_jagger\*.xml runned_jagger\*.pdf runned_jagger\*.html" result
-It copys every *xml*,*pdf*,*html* file that appears in *runned_jagger* path on master machine to result path in jenkins job workspace.
+It copies every *xml*,*pdf*,*html* file that appears in *runned_jagger* path on the master machine to result path in the jenkins job workspace.
 * Copy logs
 
         scp master.name@master.address:runned_jagger\*.log* result
