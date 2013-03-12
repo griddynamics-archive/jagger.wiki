@@ -15,7 +15,7 @@ Maven will ask you to enter `groupId`, `artifactId`, `version` and `package` nam
 ###Example
 Let's try to create your first jagger test-suite project.
 
-I choose next parameters - groupId=com.griddynamics.jagger, artifactId=test-suite-1.
+I choose next parameters - `groupId`=**com.griddynamics.jagger**, `artifactId`=**test-suite-1**.
 In your terminal you will see something like this - 
 
 ![maven generate project screenshot](http://img-fotki.yandex.ru/get/6428/54759517.0/0_afa2d_e00c436_L.png)
@@ -31,13 +31,15 @@ The structure of your test-suite must looks like this -
 ### 1 Step - Build project 
 
 Now you need to build your test-suite project. Go to generated folder and run a command
-
-`mvn clean install`
+```
+mvn clean install
+```
 
 ### 2 Step - Launch test-suite
 If your build was succesful, go to the folder - `/target/{artifactdId}-{version}-full/` and execute next command
-
-`./start.sh profiles/basic/environment.properties`
+```bash
+./start.sh profiles/basic/environment.properties
+```
 
 > **!Note** - don't forget to change permissions for .sh script.
 
