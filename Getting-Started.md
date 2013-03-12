@@ -11,7 +11,18 @@ Maven will ask you to enter `groupId`, `artifactId`, `version` and `package` nam
 > **!Note** - Use a name of artifact, that not equals **jagger-suite-archetype**. Use a name of package, that start with letter, and contains only letters, numbers and character '_'. 
 
 ###Example
-...example how to create test-suite project 
+Let's try to create your first jagger test suite project.
+
+I choose next parameters - groupId=com.griddynamics.jagger, artifactId=test-suite-1.
+In your terminal you will see something like this - 
+
+![maven generate project screenshot](http://img-fotki.yandex.ru/get/6428/54759517.0/0_afa2d_e00c436_L.png)
+
+Maven will create a folder with name 'test-suite-1'. It is a folder of your jagger test suite project. You can open this project with your favourite IDE as maven project. 
+
+The structure of your test-suite must looks like this - 
+
+![project structure](http://img-fotki.yandex.ru/get/6433/54759517.0/0_afa2f_d5ada1ad_L.png)
 
 ## Run jagger test-suite 
 
@@ -29,4 +40,9 @@ If your build was succesful, go to the folder - `/target/{artifactdId}-{version}
 Where `start.sh` is a launch script and `profiles/basic/environment.properties` is a [[configuration properties]] how to launch jagger.
 
 ### 3 Step - Jagger results
-All results jagger write to [database](https://github.com/griddynamics/jagger/wiki/Jagger-Databases) and to [report](https://github.com/griddynamics/jagger/wiki/Reporting), which you can find in current folder. 
+All results jagger write to [database](https://github.com/griddynamics/jagger/wiki/Jagger-Databases) and to [report](https://github.com/griddynamics/jagger/wiki/Reporting), which you can find in current folder.
+
+###Example 
+
+Now let's try to run our example project.
+
