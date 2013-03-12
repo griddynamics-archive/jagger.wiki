@@ -15,7 +15,7 @@ Maven will ask you to enter `groupId`, `artifactId`, `version` and `package` nam
 ###Example
 Let's try to create your first jagger test-suite project.
 
-I choose next parameters - `groupId`=**com.griddynamics.jagger**, `artifactId`=**test-suite-1**.
+I choose next parameters - `groupId`= **com.griddynamics.jagger**, `artifactId`= **test-suite-1**.
 In your terminal you will see something like this - 
 
 ![maven generate project screenshot](http://img-fotki.yandex.ru/get/6428/54759517.0/0_afa2d_e00c436_L.png)
