@@ -11,14 +11,14 @@ Maven will ask you to enter `groupId`, `artifactId`, `version` and `package` nam
 > **!Note** - Use a name of artifact, that not equals **jagger-suite-archetype**. Use a name of package, that start with letter, and contains only letters, numbers and character '_'. 
 
 ###Example
-Let's try to create your first jagger test suite project.
+Let's try to create your first jagger test-suite project.
 
 I choose next parameters - groupId=com.griddynamics.jagger, artifactId=test-suite-1.
 In your terminal you will see something like this - 
 
 ![maven generate project screenshot](http://img-fotki.yandex.ru/get/6428/54759517.0/0_afa2d_e00c436_L.png)
 
-Maven will create a folder with name 'test-suite-1'. It is a folder of your jagger test suite project. You can open this project with your favourite IDE as maven project. 
+Maven will create a folder with name 'test-suite-1'. It is a folder of your jagger test-suite project. You can open this project with your favourite IDE as maven project. 
 
 The structure of your test-suite must looks like this - 
 
@@ -26,7 +26,7 @@ The structure of your test-suite must looks like this -
 
 ## Run jagger test-suite 
 
-### 1 Step - Build test-suite 
+### 1 Step - Build project 
 
 Now you need to build your test-suite project. Go to generated folder and run a command
 
@@ -37,6 +37,8 @@ If your build was succesful, go to the folder - `/target/{artifactdId}-{version}
 
 `./start.sh profiles/basic/environment.properties`
 
+> **!Note** - don't forget to change permissions for .sh script.
+
 Where `start.sh` is a launch script and `profiles/basic/environment.properties` is a [[configuration properties]] how to launch jagger.
 
 ### 3 Step - Jagger results
@@ -46,3 +48,12 @@ All results jagger write to [database](https://github.com/griddynamics/jagger/wi
 
 Now let's try to run our example project.
 
+Build your project. If build was succesful you'll see next lines - 
+
+![build successful status](http://img-fotki.yandex.ru/get/5631/54759517.0/0_afa40_63ee1e59_L.png) 
+
+Now go to the folder **target/test-suite-1-1.0-SNAPSHOT-full** and launch test-suite.
+
+Jagger will execute some examples - 
+
+![jagger example of launch](http://img-fotki.yandex.ru/get/5626/54759517.0/0_afa41_fdffee5e_L.png) 
