@@ -26,6 +26,8 @@ The structure of your test-suite must looks like this -
 
 ![project structure](http://img-fotki.yandex.ru/get/6433/54759517.0/0_afa2f_d5ada1ad_L.png)
 
+There are [jagger properties](Configuration-properties) in folder `profiles/basic`, [[configuration files]] in folder `suite` and [custom components](Custom component) in package `com.griddynamics.jagger`.
+
 ## Run jagger test-suite 
 
 ### 1 Step - Build project 
@@ -46,7 +48,7 @@ If your build was succesful, go to the folder - `/target/{artifactdId}-{version}
 Where `start.sh` is a launch script and `profiles/basic/environment.properties` is a [[configuration properties]] how to launch jagger.
 
 ### 3 Step - Jagger results
-All results jagger write to [database](https://github.com/griddynamics/jagger/wiki/Jagger-Databases) and to [report](https://github.com/griddynamics/jagger/wiki/Reporting), which you can find in current folder.
+All results jagger write to [database](Jagger-Databases) and to [report](Reporting), which you can find in current folder.
 
 ###Example 
 
@@ -56,7 +58,7 @@ Build your project. If build was succesful you'll see next lines -
 
 ![build successful status](http://img-fotki.yandex.ru/get/5631/54759517.0/0_afa40_63ee1e59_L.png) 
 
-Now go to the folder **target/test-suite-1-1.0-SNAPSHOT-full** and launch test-suite.
+Now go to the folder `target/test-suite-1-1.0-SNAPSHOT-full` and launch test-suite.
 
 Jagger will execute some examples - 
 
