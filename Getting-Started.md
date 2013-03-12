@@ -4,7 +4,7 @@
 
 Go to the folder, where you would like to save your jagger test-suite project, and run next command -
 
-mvn archetype:generate -DarchetypeGroupId=com.griddynamics.jagger -DarchetypeArtifactId=jagger-suite-archetype -DarchetypeVersion=1.1.3-rc2 -DarchetypeRepository=https://nexus.griddynamics.net/nexus/content/repositories/jagger-releases/
+`mvn archetype:generate -DarchetypeGroupId=com.griddynamics.jagger -DarchetypeArtifactId=jagger-suite-archetype -DarchetypeVersion=1.1.3-rc2 -DarchetypeRepository=https://nexus.griddynamics.net/nexus/content/repositories/jagger-releases/`
 
 Maven will ask you to enter `groupId`, `artifactId`, `version` and `package` name. The result if this operation must be a folder with `artifactId` name.
 
@@ -56,4 +56,8 @@ Now go to the folder **target/test-suite-1-1.0-SNAPSHOT-full** and launch test-s
 
 Jagger will execute some examples - 
 
-![jagger example of launch](http://img-fotki.yandex.ru/get/5626/54759517.0/0_afa41_fdffee5e_L.png) 
+![jagger example of launch](http://img-fotki.yandex.ru/get/5626/54759517.0/0_afa41_fdffee5e_L.png)
+
+After execution you will find a report in this folder - 
+
+![jagger example of report](http://img-fotki.yandex.ru/get/6433/54759517.0/0_afa42_3cb2ba10_L.png) 
