@@ -4,7 +4,7 @@ For get it you must create new projeject from arhetype with command:
 mvn archetype:generate 
  -DarchetypeGroupId=com.griddynamics.jagger 
  -DarchetypeArtifactId=jagger-suite-archetype-examples 
- -DarchetypeVersion=1.1.3-rc3 
+ -DarchetypeVersion=`${VERSION}`
  -DarchetypeRepository=https://nexus.griddynamics.net/nexus/content/repositories/jagger-releases/
 ```
 
@@ -42,3 +42,48 @@ To use your custom invoker in the test you need to do:
 * Create bean in XML file in the directory "suite/invokers/" with this class
 * Create element "invoker" with type "invoker-class" and set attribute "class" with full class name of invoker
 
+***
+After create project from archetype you will see structure like this:
+* `java`
+    * `calculator`
+        * **Calculator.java** - contains custom calculator
+    * `distributor`
+        * **RandomQueryDistributor.java** - contains custom distributor
+    * `groovy`
+        * **GroovyInvokerDelegate.java** - contains delegate for groovy invoker
+        * **GroovyScenarioSupplier.java** - contains suppler for groovy scenario
+    * `invoker`
+        * **PageVisitorInvoker.java** - contains custom invoker
+    * `provider`
+        * **FileReaderIterable** - contains custom provider
+    * `validator`
+        * **ResponseFromFileValidator** - contains custom validator
+
+Also there is some resource-files
+* `resources`
+    * `profiles`
+        * `basic`
+            * **environment.properties** - properties for run Jagger
+    * `suite`
+        * `distributor`
+            * **distributor.conf.xml** - contains bean with RandomQueryDistributor
+        * `groovy`
+            * `sources`
+                * **GroovyExampleScenarioFactory.groovy** - source code of ScenarioFactory on groovy  
+                * **GroovyPageVisitorInvoker.groovy** - source code of Invoker on groovy
+            * **groovyscenario.conf.xml** - contains bean with GroovyScenarioSupplier
+        * `invokers`
+            * **groovyinvoker.conf.xml** - contains bean with GroovyInvokerDelegate
+            * **invokers.conf.xml** - contains bean with PageVisitorInvoker
+        * `provider`
+            * `resources`
+                * **endpoints.txt** - contains list of endpoints for FileReaderIterable
+                * **queries.txt** - contains list of queries for FileReaderIterable
+            * **fileprovider.conf.xml** - contains beans with FileReaderIterable
+        * `validator`
+            * `resources`
+                * **response.txt** - contains response for ResponseFromFileValidator
+        * **collectors.conf.xml** - contains beans with ValidationCollectorProvider, ResponseSize
+        * **defaults.config.xml** - contains default collectors
+        * **test.suite.conf.xml** - contains configuration
+        * **test.suite.scenario.conf.xml** - contains scenarios for configuration
