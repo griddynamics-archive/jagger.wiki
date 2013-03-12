@@ -63,27 +63,27 @@ Also there is some resource-files
 * `resources`
     * `profiles`
         * `basic`
-            * **environment.properties** - properties for run Jagger
+            * **environment.properties** - properties for run **Jagger**
     * `suite`
         * `distributor`
-            * **distributor.conf.xml** - contains bean with RandomQueryDistributor
+            * **distributor.conf.xml** - contains bean with **RandomQueryDistributor**
         * `groovy`
             * `sources`
-                * **GroovyExampleScenarioFactory.groovy** - source code of ScenarioFactory on groovy  
-                * **GroovyPageVisitorInvoker.groovy** - source code of Invoker on groovy
-            * **groovyscenario.conf.xml** - contains bean with GroovyScenarioSupplier
+                * **GroovyExampleScenarioFactory.groovy** - source code of **ScenarioFactory** on groovy  
+                * **GroovyPageVisitorInvoker.groovy** - source code of **Invoker** on groovy
+            * **groovyscenario.conf.xml** - contains bean with **GroovyScenarioSupplier**
         * `invokers`
-            * **groovyinvoker.conf.xml** - contains bean with GroovyInvokerDelegate
-            * **invokers.conf.xml** - contains bean with PageVisitorInvoker
+            * **groovyinvoker.conf.xml** - contains bean with **GroovyInvokerDelegate**
+            * **invokers.conf.xml** - contains bean with **PageVisitorInvoker**
         * `provider`
             * `resources`
-                * **endpoints.txt** - contains list of endpoints for FileReaderIterable
-                * **queries.txt** - contains list of queries for FileReaderIterable
-            * **fileprovider.conf.xml** - contains beans with FileReaderIterable
+                * **endpoints.txt** - contains list of endpoints for **FileReaderIterable**
+                * **queries.txt** - contains list of queries for **FileReaderIterable**
+            * **fileprovider.conf.xml** - contains beans with **FileReaderIterable**
         * `validator`
             * `resources`
-                * **response.txt** - contains response for ResponseFromFileValidator
-        * **collectors.conf.xml** - contains beans with ValidationCollectorProvider, ResponseSize
+                * **response.txt** - contains response for **ResponseFromFileValidator**
+        * **collectors.conf.xml** - contains beans with **ValidationCollectorProvider**, **ResponseSize**
         * **defaults.config.xml** - contains default collectors
         * **test.suite.conf.xml** - contains configuration
         * **test.suite.scenario.conf.xml** - contains scenarios for configuration
