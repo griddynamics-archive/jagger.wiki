@@ -9,7 +9,7 @@ There are 3 main steps in script:
 
 ### Deployment
 
-Deployment of each node is similar, so let us consider **Master** node
+Deployment of each node is similar, so let us consider **Master** node deployment.
 
 Deploying part implies:
 * Deleting (if exists) path 'runned_jagger' in user directory. Creating new.
@@ -59,7 +59,7 @@ Let us look deeper, and handle this command line by line.
 
 Nothing but starting `start.sh` script with `environment.properties` that was specified by the user in plug-in, or default environment properties if last was not specified. If *Ssh Key Path* field defined, then *-i* ssh option takes place with the specified path. If *Set JAVA_HOME* field defined, there is an additional step in ssh command. actually 
 
-     ssh master.name@master.address "cd runned_jagger; **export SPECIFIED_JAVA_HOME;** ./start.sh ./enviroment.properties '
+     ssh master.name@master.address "cd runned_jagger; export SPECIFIED_JAVA_HOME; ./start.sh ./enviroment.properties '
 
 -------
 
@@ -122,7 +122,7 @@ As this node is *Kernel* only KERNEL role specify.
 
     ' > /dev/null 2>&1"
 
-It means that we do not want to store or see a logout anywhere. It is not necessary. Passing logs to jnekins will take place.
+It means that we do not want to store or see a logout anywhere. It is not necessary. Passing logs to jnekins will take place anyway.
 
 ##### Starting Agent
 
@@ -141,7 +141,7 @@ Additional properties adds at the end like with Starting Master node. Line by Li
 
     ssh -f -i agent.ssh.key.path agent.name@agent.address "cd runned_jagger; export path/to/java; ./start_agent.sh '
 
-Sterts in daemon mode. Just execute *start_agent.sh* script with specific properties.
+Starts in daemon mode. Just execute *start_agent.sh* script with specific properties.
 
       	-Dchassis.coordination.http.url=http://master.address:8089 
 
@@ -153,7 +153,7 @@ Enable JMX or not. Taking from *Use JMX* field. If it is false, then monitoring 
 
       	-Djmx.services=localhost:9985,localhost:9754 
 
-If *Use JMX* field checked then above property take place. Ports taking from *Port(s)* field.
+If *Use JMX* field checked then `jmx.services` property should take place. Ports taking from *Port(s)* field.
 
     ' > /dev/null 2>&1"
 
@@ -167,12 +167,12 @@ This part consists of next steps:
 * Copy reports
 
         scp master.name@master.address:"runned_jagger\*.xml runned_jagger\*.pdf runned_jagger\*.html" result
-It copies every *xml*,*pdf*,*html* file that appears in *runned_jagger* path on the master machine to result path in the jenkins job workspace.
+It copies every *xml*,*pdf*,*html* file that appears in *runned_jagger* path on the master machine to *result* path in the jenkins job workspace.
 * Copy logs
 
         scp master.name@master.address:runned_jagger\*.log* result
 Copy logs from node, zip log file(s) into one file.
-It comes for every jagger node, so all logs appear in result path in jenkins job workspace. 
+It comes for every jagger node, so all logs appear in *result* path in jenkins job workspace. 
 * Stop Agents 
 
         ssh -i agent.ssh.key.path agent.name@agent.address "runned_jagger\stop_agent.sh"
