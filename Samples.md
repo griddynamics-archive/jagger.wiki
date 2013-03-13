@@ -87,3 +87,19 @@ Also there is some resource-files
         * **defaults.config.xml** - contains default collectors
         * **test.suite.conf.xml** - contains configuration
         * **test.suite.scenario.conf.xml** - contains scenarios for configuration
+
+***
+
+**ResponseSize**, **PageVisitorInvoker**  - That classes from the first archetype (Getting started)
+
+Now more about added things in this archetype.
+
+**RandomQueryDistributor** - this distributor randomly, with uniform distribution, gets an endpoint and a query from the provider.
+
+**GroovyInvokerDelegate** - this is delegate for groovy invoker. That takes groovy source, compiles it to class, then delegates method-calls to him.
+
+**GroovyScenarioSupplier** - this is a supplier for scenario factory, which creates scenario from groovy code
+
+**FileReaderIterable** - this is an example of provider, which reads strings from file
+
+**ResponseFromFileValidator** - this is an example of validator, which reads file, and comparing if with  result of request
