@@ -27,6 +27,7 @@
 * [[Test description]]
 
 ### Monitoring
+* [[Monitoring Capabilities]]
 
 ### Reporting
 * Generated reports
