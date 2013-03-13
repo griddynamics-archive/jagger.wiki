@@ -22,8 +22,9 @@
 
 ### Workload
 * [[Test-suite]]
-* Load
-* Termination
+* [[Load]]
+* [[Termination]]
+* [[Test description]]
 
 ### Monitoring
 
