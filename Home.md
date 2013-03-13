@@ -21,7 +21,7 @@
 * [[Configuration files]]
 
 ### Workload
-* Test-suite
+* [[Test-suite]]
 * Load
 * Termination
 
