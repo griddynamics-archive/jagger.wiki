@@ -26,3 +26,35 @@ public class CustomMetric implements MetricCalculator<String> {
         </info-collectors>
     </test-description>
 ```
+
+***
+To create custom validator:
+1. **Create class which extends class "ResponseValidator"**
+```java
+package test;
+...
+public class CustomValidator<Q, E, R> extends ResponseValidator<Q, E, R> {
+
+    @Override
+    public String getName() {
+        ...
+    }
+
+    @Override
+    public boolean validate(Q query, E endpoint, R result, long duration) {
+        ...
+    }
+}
+```
+2. **Create component "calidator" with type "validator-custom" and set attribute "validator" with full class name of validator**
+```xml
+<test-description ...>
+    <info-collectors ...>
+         <validator xsi:type="validator-custom" validator="test.CustomValidator"/>
+    </info-collectors>
+</test-description>
+```
+
+
+
+
