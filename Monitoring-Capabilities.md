@@ -10,7 +10,7 @@ Monitoring agent is functionality that allows to
    * Heap memory and non heap memory
    * Minor and major GC runs.
 
-Monitoring agent is located at `JAGGER_HOME/monitoring/agent/`
+Monitoring agent is starting via shell-script `JAGGER_HOME/start_agent.sh`
 
 Current implementation uses [Sigar](http://www.hyperic.com/products/sigar) for system resources monitoring and `javax.management.MBeanServerConnection` for information about System Under Test (*SUT*) gathering.
 
