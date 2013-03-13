@@ -2,7 +2,7 @@
 
 ### To add your custom invoker you need to do:
 
-1. **Create class which implements interface**
+1. **Create class which implements interface Invoker**
 
 ```java
 public class CustomInvoker implements Invoker<String, String, String> {
