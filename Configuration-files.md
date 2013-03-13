@@ -84,6 +84,75 @@ The main jagger configuration component is `configuration`. It say jagger what t
     </configuration>
 ```
 
+###References
+Let's image that you have some components that configured by common component - 
+
+```
+        <scenario id="sc1" xsi:type="scenario-query-pool" parent="pageScenario">
+            <endpoint-provider xsi:type="endpoint-provider-list">
+                <endpoint>http://google.com</endpoint>
+                <endpoint>http://google.ru</endpoint>
+            </endpoint-provider>
+        </scenario>
+
+        <scenario id="sc2" xsi:type="scenario-query-pool" parent="pageScenario">
+            <endpoint-provider xsi:type="endpoint-provider-list">
+                <endpoint>http://google.com</endpoint>
+                <endpoint>http://google.ru</endpoint>
+            </endpoint-provider>
+
+            <query-provider xsi:type="query-provider-list">
+                <query></query>
+            </query-provider>
+        </scenario>
+```
+
+Scenario `sc1` and `sc2` have a common component - `endpoint-provider`. We can make text shorter while using reference.  
+
+``` 
+     <endpoint-provider id="googleEndpoint" xsi:type="endpoint-provider-list">
+          <endpoint>http://google.com</endpoint>
+          <endpoint>http://google.ru</endpoint>
+      </endpoint-provider>
+
+        <scenario id="sc1" xsi:type="scenario-query-pool" parent="pageScenario">
+            <endpoint-provider xsi:type="endpoint-provider-ref" ref="googleEndpoint"/>
+        </scenario>
+
+        <scenario id="sc2" xsi:type="scenario-query-pool" parent="pageScenario">
+            <endpoint-provider xsi:type="endpoint-provider-ref" ref="googleEndpoint"/>
+
+            <query-provider xsi:type="query-provider-list">
+                <query></query>
+            </query-provider>
+        </scenario>
+```
+
+###Inheritance
+Some configuration components have an ability to use inheritance. If you see, that component have an attribute `parent` - you can set a parent component.
+Let's we have two `scenario` components called : `pageScenario` and `gridPageScenario` - 
+
+```
+    <scenario id="pageScenario" xsi:type="scenario-query-pool">
+        <query-distributor xsi:type="query-distributor-round-robin"/>
+        <invoker xsi:type="invoker-class" class="com.griddynamics.jagger.PageVisitorInvoker"/>
+    </scenario>
+
+    <scenario id="gridPageScenario" xsi:type="scenario-query-pool" parent="pageScenario">
+         <endpoint-provider xsi:type="endpoint-provider-list">
+              <endpoint>https://jagger.griddynamics.net</endpoint>
+         </endpoint-provider>
+
+         <query-provider xsi:type="query-provider-list">
+              <query>index.html</query>
+              <query>screenshots.html</query>
+              <query>download.html</query>
+         </query-provider>
+    </scenario>
+```
+
+As you can see `pageScenario` is a parent to component `gridPageScenario`. It means that `gridPageScenario` will have the same `invoker` and `query-distributor` as `pageScenario`.
+
 ###Import
 You can use configuration components from another files. To use it - you need to import this files.
 
@@ -108,7 +177,7 @@ For example - you have a file called **queryproviders.conf.xml** with component 
 </beans:beans>
 ```
 
-And we have another file, where we want to use this component. We need to import file **queryproviders.conf.xml**. Add next construction - `<beans:import resource="file-name.config.xml"/>`.
+And we have another file, where we want to use this component. We need to import file **queryproviders.conf.xml**. Add next construction - `<beans:import resource="queryproviders.conf.xml"/>`.
 
 Example -   
 
