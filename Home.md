@@ -36,7 +36,7 @@
 ### Custom components
 * [[Custom component]]
 * [[Custom invoker]]
-* Custom endpoint and query providers
+* [[Custom endpoint and query providers]]
 * Custom query-distributors
 * Custom information collectors
 
