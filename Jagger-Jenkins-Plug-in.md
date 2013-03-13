@@ -15,9 +15,9 @@ requirements for jagger-servers:
 * ssh server
 * java
 
-[HOW TO](https://github.com/griddynamics/jagger/wiki/Jenkins-Jagger-Easy-Deploy)
+[HOW TO](https://github.com/griddynamics/jagger/wiki/Jenkins-Jagger-Easy-Deploy) deploy Jagger via Jagger Easy Deploy build step.
 
-[How it works](https://github.com/griddynamics/jagger/wiki/Jenkins-Jagger-Easy-Deploy---how-it-works)
+[How it works](https://github.com/griddynamics/jagger/wiki/Jenkins-Jagger-Easy-Deploy---how-it-works) actually.
 
 ### Jagger Session Comparison
 
