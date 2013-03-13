@@ -130,6 +130,23 @@ chassis.engine.e1.reporting.session.comparison.baseline.session.id=#IDENTITY
 
 ---
 
+###### Agent Properties
+
+*chassis.coordination.http.url* points to **HTTP_COORDINATION_SERVER**. *8089* default port.
+
+*jmx.enabled* enables jmx services monitoring (value = true) or not (value = false).
+
+*jmx.services* - jmx services that would be monitored. If you need to monitor more then one jmx service, print all of them inline separated by commas.
+
+~~~
+chassis.coordination.http.url=http://localhost:8089
+jmx.enabled=true
+jmx.services=localhost:9964
+#jmx.services=localhost:9964,localhost:9967
+~~~
+
+---
+
 ## More Properties 
 
 ###### Changing default ports
