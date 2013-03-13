@@ -128,6 +128,8 @@ Scenario `sc1` and `sc2` have a common component - `endpoint-provider`. We can m
         </scenario>
 ```
 
+There are two ways to use references. If your component has a multiple type choice you can use **reference type**. For element `scenario` reference type equals `scenario-ref`, for `endpoint-provider` equals `endpoint-provider-ref` and etc. Such types have attribute `ref`. Other components already have this attribute.
+
 ###Inheritance
 Some configuration components have an ability to use inheritance. If you see, that component have an attribute `parent` - you can set a parent component.
 Let's we have two `scenario` components called : `pageScenario` and `gridPageScenario` - 
