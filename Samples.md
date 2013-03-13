@@ -16,6 +16,7 @@ Here is list:
 * Provider
 * Validator
 * Groovy
+
 ***
 After create project from archetype you will see structure like this:
 * `java`
@@ -69,11 +70,84 @@ Also there is some resource-files
 Now more about added things in this archetype.
 
 **RandomQueryDistributor** - this distributor randomly, with uniform distribution, gets an endpoint and a query from the provider.
+```java
+E endpoint = (E) endpoints.get(Math.abs(rand.nextInt(endpointSize())));
+Q query = (Q) queries.get(Math.abs(rand.nextInt(querySize())));
+return Pair.of(query, endpoint);
+```
 
 **GroovyInvokerDelegate** - this is delegate for groovy invoker. That takes groovy source, compiles it to class, then delegates method-calls to him.
 
-**GroovyScenarioSupplier** - this is a supplier for scenario factory, which creates scenario from groovy code
+```java
+    private Invoker invoker;
+
+    @Override
+    public Object invoke(Object query, Object endpoint) throws InvocationException {
+        ...
+        return invoker.invoke(query,endpoint);
+    }
+}
+```
+
+**GroovyScenarioSupplier** - this is a supplier for scenario factory (when you uses zookeeper coordinator), which creates scenario from groovy code
+
+```java
+    private transient ScenarioFactory scenario;
+
+    public synchronized Scenario get(NodeContext nodeContext) {
+        ...
+        return scenario.get(nodeContext);
+    }
+```
 
 **FileReaderIterable** - this is an example of provider, which reads strings from file
 
+```java
+public Iterator<String> iterator() {
+    ...
+    reader=new BufferedReader(new FileReader(new File(filePath)));
+    while((str=reader.readLine())!=null){
+        strings.add(str);
+    }
+    ...
+    return strings.iterator();
+}
+```
+
 **ResponseFromFileValidator** - this is an example of validator, which reads file, and comparing if with  result of request
+
+```java
+...
+StringBuilder sb = new StringBuilder();
+String fs = System.getProperty("line.separator");
+scanner= new Scanner(new FileInputStream(filePath));
+    while (scanner.hasNextLine()){
+    sb.append(scanner.nextLine() + fs);
+}
+expectedResponse=sb.toString();
+...
+@Override
+public boolean validate(Q query, E endpoint, R result, long duration) {
+    ...
+    return expectedResponse.equals(result);
+}
+```
+
+***
+Let's see at configuration:
+
+* **jaggerTestSuit** - test suite 
+    * **fileProviderJaggerPageGroup**
+        * **fileProviderTest** - test, which uses file provider (1 thread, 100 iterations)
+    * **groovyInvokerGroup**
+        * **invokerTest** - test, which uses groovy invoker (1 thread, 100 iterations)
+    * **groovyScenarioGroup**
+        * **groovyTest** - test, which uses groovy scenario factory (1 tps, max 10 threads, 40 iterations)
+    * **randomDistributorGroup**
+        * **jaggerRandomDistributorTest** - test, which uses random distributor (100 tps, max 1000 threads, 1000 iterations)
+    * **fileValidatorGroup**
+        * **fileValidatorTest** - test, which uses fila validator (1 thread, 100 iterations)
+    * **myFirstSearchTest**
+        * **jaggerPage** - test from [getting started](https://github.com/griddynamics/jagger/wiki/Getting-Started)
+        * **googlePage** - test from [getting started](https://github.com/griddynamics/jagger/wiki/Getting-Started)
+        
