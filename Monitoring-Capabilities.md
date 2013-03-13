@@ -24,7 +24,10 @@ Current implementation uses [Sigar](http://www.hyperic.com/products/sigar) for s
 6. goto 2.
 
 ## Monitoring configuration
-Agent(s) will register on **COORDINATION_SERVER** if agent(s) started on *SUT* server.
+To start Agent `chassis.coordination.http.url` should be set in `agent.properties` file, or with *-D* option while launching monitoring agent. *chassis.coordination.http.url* points to **HTTP_COORDINATION_SERVER**
+
+    chassis.coordination.http.url=http://192.168.56.1:8089
+
 To make **MASTER** wait for agent(s) set properties in corresponding `environment.properties`
 
     chassis.conditions.monitoring.enable=true
@@ -37,7 +40,11 @@ Sigar doesn't need any configuration. It analyzes whole localhost resources (irr
 
 ## JMX monitoring configuration.
 
-1. To enable *SUT* monitoring via *JMX* set `jmx.enabled=true` and add opened port (ports) to `jmx.ports` in `agent.properties` file.
+1. To enable *SUT* monitoring via *JMX* set `jmx.enabled=true` and add opened jmx service (services) to `jmx.services` in `agent.properties` file, or with *-D* option while launching monitoring agent.
+
+   ```
+./start_agent.sh -Dchassis.coordination.http.url=http://Http_Coordination_Server:8089 -Djmx.enabled=true -Djmx.services=localhost:9885,localhost9875
+   ```
 1. To open *JMX* port during *SUT* start add properties to application server start script:
 
    ```
@@ -119,4 +126,3 @@ To be able to view monitoring reporting `monitoringAggregator` have to added to 
         </property>
     </bean>
 ```
-
