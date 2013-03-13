@@ -41,3 +41,7 @@ Every `test-group` contains a list of `test` components. Tests will be executed 
 `jaggerPage` and `googlePage` will run parallel.
 
 > !Note - don't forget to set `id` attribute for all `test-group` and `test` components. It is necessary to create correct report.
+
+Every `test` component can be configured by [[load]], [[termination]] and [[test description]].
+
+You can turn on or off [[monitoring]] for certain `test-group` component. 
