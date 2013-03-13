@@ -2,14 +2,14 @@ What actually going on in [plug-in easy deploy step](https://github.com/griddyna
 
 The main idea of it is to create deploying script automatically. 
 
-There are 3 main parts in script:
-* deploing
-* starting Jagger nodes
-* collecting results and logs
+There are 3 main steps in script:
+* deploy each Jagger node
+* start nodes
+* collect results and logs
 
-### Deploying
+### Deployment
 
-Deploying goes on each nodes identically, so let us consider **Master** node
+Deployment of each node is similar, so let us consider **Master** node
 
 Deploying part implies:
 * Deleting (if exists) path 'runned_jagger' in user directory. Creating new.
