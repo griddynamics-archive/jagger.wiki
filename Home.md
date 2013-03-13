@@ -21,6 +21,9 @@
 * [[Configuration files]]
 
 ### Workload
+* Test-suite
+* Load
+* Termination
 
 ### Monitoring
 
