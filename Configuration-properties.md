@@ -130,9 +130,9 @@ chassis.engine.e1.reporting.session.comparison.baseline.session.id=#IDENTITY
 
 ---
 
-###### Agent Properties
+##### Agent Properties
 
-Starting properties for Agent. Usually set like java options with *-D*. 
+Starting properties for Agent. Agent properties should be set in `agent.properties` file, or with *-D* option while launching monitoring agent. See more about **Agent**s [Monitoring Capabilities](https://github.com/griddynamics/jagger/wiki/Monitoring-Capabilities)
 
 *chassis.coordination.http.url* points to **HTTP_COORDINATION_SERVER**. *8089* default port.
 
