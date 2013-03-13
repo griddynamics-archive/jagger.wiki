@@ -1,6 +1,6 @@
 #Custom endpoint and query providers
 
-### To add your custom endpoint and query providers you need to do:
+### To add your custom endpoint or query providers you need to do:
 
 1. **Create class which implements interface Iterable**
 
