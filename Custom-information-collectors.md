@@ -5,7 +5,7 @@ There is two types of collectors: validator and metric.
 1. **Create class which implementing interface "MetricCalculator"**
 ```java
 package test;
-
+...
 public class CustomMetric implements MetricCalculator<String> {
     @Override
     public Integer calculate(String response) {
