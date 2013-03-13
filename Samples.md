@@ -1,5 +1,5 @@
 ### Jagger has archetype which contains some examples how you can add new possibilities. 
-For get it you must create new project from arhetype, lite in [getting started](https://github.com/griddynamics/jagger/wiki/Getting-Started) with parameter:
+For get it you must to create the new project from arhetype, lite in [[Getting Started]] with parameter:
 ```bash
  -DarchetypeArtifactId=jagger-suite-archetype-examples 
 ```
@@ -65,7 +65,7 @@ Also there is some resource-files
 
 ***
 
-**ResponseSize**, **PageVisitorInvoker**  - That classes from the first archetype ([getting started](https://github.com/griddynamics/jagger/wiki/Getting-Started))
+**ResponseSize**, **PageVisitorInvoker**  - That classes from the minimal archetype ([[Getting Started]])
 
 Now more about added things in this archetype.
 
@@ -148,6 +148,6 @@ Let's see at configuration:
     * **fileValidatorGroup**
         * **fileValidatorTest** - test, which uses fila validator (1 thread, 100 iterations)
     * **myFirstSearchTest**
-        * **jaggerPage** - test from [getting started](https://github.com/griddynamics/jagger/wiki/Getting-Started)
-        * **googlePage** - test from [getting started](https://github.com/griddynamics/jagger/wiki/Getting-Started)
+        * **jaggerPage** - test from [[Getting Started]]
+        * **googlePage** - test from [[Getting Started]]
         
