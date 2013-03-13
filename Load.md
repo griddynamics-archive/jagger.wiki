@@ -51,3 +51,5 @@ Example of `load` component usage -
           <termination xsi:type="termination-iterations" iterations="1000" maxDuration="2h"/>
      </test>
 ``` 
+
+To stop load in certain time you need to configure [[termination]]
