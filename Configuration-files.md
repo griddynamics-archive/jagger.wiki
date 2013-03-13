@@ -84,3 +84,52 @@ The main jagger configuration component is `configuration`. It say jagger what t
     </configuration>
 ```
 
+###Import
+You can use configuration components from another files. To use it - you need to import this files.
+
+For example - you have a file called **queryproviders.conf.xml** with component `query-provider`
+```
+<beans:beans
+        xmlns="http://www.griddynamics.com/schema/jagger"
+        xmlns:beans="http://www.springframework.org/schema/beans"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.griddynamics.com/schema/jagger
+        http://www.griddynamics.com/schema/jagger.xsd
+        http://www.springframework.org/schema/beans
+        http://www.springframework.org/schema/beans/spring-beans.xsd"
+        >
+
+       <query-provider id="qp1" xsi:type="query-provider-list">
+              <query>index.html</query>
+              <query>screenshots.html</query>
+              <query>download.html</query>
+       </query-provider>        
+
+</beans:beans>
+```
+
+And we have another file, where we want to use this component. We need to import file **queryproviders.conf.xml**. Add next construction - `<beans:import resource="file-name.config.xml"/>`.
+
+Example -   
+
+```
+<beans:beans
+        xmlns="http://www.griddynamics.com/schema/jagger"
+        xmlns:beans="http://www.springframework.org/schema/beans"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.griddynamics.com/schema/jagger
+        http://www.griddynamics.com/schema/jagger.xsd
+        http://www.springframework.org/schema/beans
+        http://www.springframework.org/schema/beans/spring-beans.xsd"
+        >
+
+       <beans:import resource="queryproviders.conf.xml"/>
+
+       <scenario id="pageScenario" xsi:type="scenario-query-pool">
+           <query-distributor xsi:type="query-distributor-round-robin"/>
+           <query-provider xsi:type="query-provider-ref" ref="qp1"/>
+       </scenario>     
+
+</beans:beans>
+```
+ 
