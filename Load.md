@@ -1,1 +1,53 @@
 # Load
+
+`load` is a jagger component that describes how often targets will be under load.
+
+This component has a multiple type choice. Possible types - 
+
+* `load-tps`
+This type of load imitates an exact number of transactions per second. By using attribute 'value', you can configure a number of transactions. Attribute 'maxThreadNumber' say how much threads you would like to use, to create such tps load. By default it equals 4000. You can change this value in [property file](Configuration properties).
+Example : 
+```
+     <load xsi:type="load-tps" value="100" maxThreadNumber="1000"/>
+```
+
+* `load-threads`
+This type of load provides an exact count of threads, which will load your targets.
+Example :
+```
+     <load xsi:type="load-threads" count="5"/>
+```
+
+* `load-user-groups`
+This load is a list of elements `user`. Every such element imitates a group of threads. You can configure a number of threads by attributes. `count` is a max number of threads, that you can use. `startCount` is a start number of threads. `startIn` is a time duration between increase of threads. `startBy` is a number on how much to increase number of threads. `life` describes how long threads will be alive.
+Example : 
+```
+     <load xsi:type="load-user-groups">
+          <user count="45" startCount="45" startIn="0" startBy="0" life="2h"/>
+          <user count="5" startCount="5" startIn="0" startBy="0" life="2h"/>
+     </load>
+```
+
+* `load-user-group`
+This load imitates one user group. See type `load-user-groups`. 
+Example:
+```
+     <load xsi:type="load-user-group" count="10" startCount="10" startIn="10" startBy="10" life="10m"/>
+```
+
+* `load-invocation` 
+This type of load provides an exact number of invocations. Attribute `exactcount` says - how much invocations jagger have to execute, attribute `threads` - how much threads jagger can use. `delay` is a time(milliseconds) between invocations. By default it equals 0.
+Example :
+```
+    <load xsi:type="load-invocation" exactcount="1000" threads="5" delay="500"/>     
+```
+
+***
+Example of `load` component usage - 
+
+```
+     <test id="jaggerPage" testDescription="jaggerPageTest">
+          <load xsi:type="load-tps" value="100" maxThreadNumber="1000"/>
+          <termination xsi:type="termination-iterations" iterations="1000" maxDuration="2h"/>
+     </test>
+``` 
