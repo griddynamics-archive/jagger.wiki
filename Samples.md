@@ -71,21 +71,20 @@ Now more about added things in this archetype.
 
 **RandomQueryDistributor** - this distributor randomly, with uniform distribution, gets an endpoint and a query from the provider.
 ```java
-E endpoint = (E) endpoints.get(Math.abs(rand.nextInt(endpointSize())));
-Q query = (Q) queries.get(Math.abs(rand.nextInt(querySize())));
+endpoint = endpoints.get(Math.abs(rand.nextInt(endpointSize())));
+query = queries.get(Math.abs(rand.nextInt(querySize())));
 return Pair.of(query, endpoint);
 ```
 
 **GroovyInvokerDelegate** - this is delegate for groovy invoker. That takes groovy source, compiles it to class, then delegates method-calls to him.
 
 ```java
-    private Invoker invoker;
+private Invoker invoker;
 
-    @Override
-    public Object invoke(Object query, Object endpoint) throws InvocationException {
-        ...
-        return invoker.invoke(query,endpoint);
-    }
+@Override
+public Object invoke(Object query, Object endpoint) throws InvocationException {
+    ...
+    return invoker.invoke(query,endpoint);
 }
 ```
 
@@ -117,7 +116,6 @@ public Iterator<String> iterator() {
 **ResponseFromFileValidator** - this is an example of validator, which reads file, and comparing if with  result of request
 
 ```java
-...
 StringBuilder sb = new StringBuilder();
 String fs = System.getProperty("line.separator");
 scanner= new Scanner(new FileInputStream(filePath));
