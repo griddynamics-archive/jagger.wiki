@@ -6,11 +6,9 @@ Monitoring agent is functionality that allows to
    * CPU
    * Memory
    * Network
-1. gather information about testing system via JMX
+2. gather information about testing system via JMX
    * Heap memory and non heap memory
    * Minor and major GC runs.
-
-agent can be started via shell-script `JAGGER_HOME/start_agent.sh`
 
 Current implementation uses [Sigar](http://www.hyperic.com/products/sigar) for system resources monitoring and `javax.management.MBeanServerConnection` for information about System Under Test (*SUT*) gathering.
 
@@ -43,19 +41,18 @@ Sigar doesn't need any configuration. It analyzes whole localhost resources (irr
 ## JMX monitoring configuration.
 
 1. To enable *SUT* monitoring via *JMX* set `jmx.enabled=true` and add opened jmx service (services) to `jmx.services` in `agent.properties` file, or with *-D* option while launching monitoring agent.
-
 ```bash
 ./start_agent.sh -Dchassis.coordination.http.url=http://Http_Coordination_Server:8089 
     -Djmx.enabled=true -Djmx.services=localhost:9885,localhost:9875
 ```
-1. To open *JMX* port during *SUT* start add properties to application server start script:
 
+2. To open *JMX* port during *SUT* start add properties to application server start script:
 ```bash
 -Dcom.sun.management.jmxremote.port=9870 -Dcom.sun.management.jmxremote.ssl=false
     -Dcom.sun.management.jmxremote.authenticate=false
 ```
 
-1. Monitoring agent could be launched from command line:
+3. Monitoring agent could be launched from command line:
 ```bash
 java -classpath "./modules/chassis/*:./modules/diagnostics/*:./lib/*:./configuration/boot/" 
     -Djava.library.path=./lib/native com.griddynamics.jagger.agent.AgentStarter
