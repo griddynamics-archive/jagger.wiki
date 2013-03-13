@@ -132,6 +132,8 @@ chassis.engine.e1.reporting.session.comparison.baseline.session.id=#IDENTITY
 
 ###### Agent Properties
 
+Starting properties for Agent. Usually set like java options with *-D*. 
+
 *chassis.coordination.http.url* points to **HTTP_COORDINATION_SERVER**. *8089* default port.
 
 *jmx.enabled* enables jmx services monitoring (value = true) or not (value = false).
