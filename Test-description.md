@@ -66,6 +66,7 @@ Possible type of scenario is `scenario-query-pool`. Example of such scenario -
 
 ###Invoker
 
+Invoker is an object that executes queries. 
 
 ###Endpoint and query providers
 
@@ -99,4 +100,4 @@ You also can create your [own query distibutor](Custom query distributors).
 
 ##Calibration 
 
-You can turn on calibration in `test-description` by adding attribute calibration="true". Calibration is a process, when Jagger in a simple(one thread) mode load every target only one time. The results, that were calculated in this process, will be a benchmark for comparison with the new iterations.
+You can turn on calibration in `test-description` by adding attribute calibration="true". Calibration is a process, when Jagger in a simple(one thread) mode load every target only one time. The results, that were calculated in this process, will be a benchmark for comparison with the new iterations. To use this option add component 'validator-consistency'. You can override comparison by using next attributes - `resultEq`, `queryEq`, `endpointEq`. Set id of bean that you would like to use in
