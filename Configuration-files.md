@@ -204,3 +204,5 @@ Example -
 </beans:beans>
 ```
  
+###Custom components
+You have an ability to add your own components, you can read about [here](Custom component).
