@@ -30,7 +30,7 @@
 * [[Monitoring Capabilities]]
 
 ### Reporting
-* Generated reports
+* [[Generated reports]]
 * Web UI
 
 ### Custom components
