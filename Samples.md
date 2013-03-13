@@ -46,7 +46,7 @@ To use your custom invoker in the test you need to do:
 After create project from archetype you will see structure like this:
 * `java`
     * `calculator`
-        * **Calculator.java** - contains custom calculator
+        * **ResponseSize.java** - contains custom calculator
     * `distributor`
         * **RandomQueryDistributor.java** - contains custom distributor
     * `groovy`
