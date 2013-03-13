@@ -1,6 +1,6 @@
 There is two types of collectors: validator and metric.
 
-To create custom metric:
+### To create custom metric:
 
 1. **Create class which implementing interface "MetricCalculator"**
 ```java
@@ -28,7 +28,7 @@ public class CustomMetric implements MetricCalculator<String> {
 ```
 
 ***
-To create custom validator:
+### To create custom validator:
 1. **Create class which extends class "ResponseValidator"**
 ```java
 package test;
