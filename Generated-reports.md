@@ -20,5 +20,12 @@ Where *outputReportLocation* element as *chassis.master.reporting.report.file.na
 
 > ! report settings in `test.suit.conf.xml` overlap properties.
 
+You can compare current session with some other session within *report* tag in `test.suit.conf.xml` file.
 
+     <report ... >
+         <session-comparators baselineId="3" strategy="worstCase">
+         </session-comparators>
+     </report> 
+
+Where *baselineId* is ID of session to compare to, *strategy* is strategy of comparing. Currently only *worstCase* strategy occurs. 
 
