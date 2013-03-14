@@ -57,67 +57,23 @@ Sigar doesn't need any configuration. It analyzes whole localhost resources (irr
 java -classpath "./modules/chassis/*:./modules/diagnostics/*:./lib/*:./configuration/boot/" 
     -Djava.library.path=./lib/native com.griddynamics.jagger.agent.AgentStarter
 ```
-## Monitoring task configuration
+## Add monitoring to tests.
+You can monitor `test-group` components. Just add attribute value `monitoringEnabled`=true. Example - 
 
-Monitoring can used as standalone task or as attendant to workload. To run monitoring as a standalone task you have to specify the `MonitoringTask` in a configuration.
-
-```xml
-    <bean id="monitoring" class="com.griddynamics.jagger.monitoring.MonitoringTask">
-        <property name="name" value="Monitoring" />
-        <property name="terminationStrategy">
-            <bean class="com.griddynamics.jagger.monitoring.TerminateMonitoringByDuration">
-                <property name="seconds" value="180"/>
-            </bean>
-        </property>
-     </bean>
+```
+        <test-group id="group2" monitoringEnabled="true">
+            <test id="tst3" testDescription="w1">
+                <load xsi:type="load-user-groups">
+                    <user count="22" startCount="22" life="2h" startIn="0" startBy="0"/>
+                </load>
+                <termination xsi:type="termination-iterations" iterations="100"/>
+            </test>
+        </test-group>
 ```
 
-To use monitoring as an attendant to workload task you have to use `CompositeTask`. Children of composite task will be executed in parallel.
-Here is a sample composite configuration:
+In your report you will find monitoring graphs.
 
-```xml
-    <bean id="composite" class="com.griddynamics.jagger.master.CompositeTask">
-        <property name="leading">
-            <bean>
-                ... 
-                Some workload configuration
-                ...            
-            </bean>
-        </property>
-        <property name="attendant">
-            <list>
-                <bean class="com.griddynamics.jagger.monitoring.MonitoringTask">
-                    <property name="name" value="Monitoring"/>
-                    <property name="terminationStrategy">
-                        <bean class="com.griddynamics.jagger.monitoring.InfiniteDuration"/>
-                    </property>
-                </bean>
-            </list>
-        </property>
-     </bean>
-```
+![monitoring](http://img-fotki.yandex.ru/get/6435/54759517.0/0_afd2d_fc23de4d_XL.png) 
 
-Not that execution of the task will be completed when all leading tasks are done, attendant tasks will be forced to shut down so you can specify `InfiniteDuration` as a termination strategy.
 
-To be able to view monitoring reporting `monitoringAggregator` have to added to configuration task execution listeners list:
-
-```xml
-    <bean id="configuration"
-          class="com.griddynamics.jagger.master.configuration.Configuration" abstract="true">
-        <property name="sessionExecutionListeners">
-            <list>
-                ...
-                listeners list
-                ...               
-            </list>
-        </property>
-        <property name="taskExecutionListeners">
-            <list>
-                ...
-                other listeners
-                ...
-                <ref bean="monitoringAggregator"/>
-            </list>
-        </property>
-    </bean>
-```
+How to configure your report read [here](Reporting)
