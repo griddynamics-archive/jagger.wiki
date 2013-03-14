@@ -76,4 +76,4 @@ In your report you will find monitoring graphs.
 ![monitoring](http://img-fotki.yandex.ru/get/6435/54759517.0/0_afd2d_fc23de4d_XL.png) 
 
 
-How to configure your report read [here](Reporting)
+How to configure your report read [here](Generated reports)
