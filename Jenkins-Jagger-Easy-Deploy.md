@@ -12,13 +12,13 @@ After that you can see blank plug-in view.
 
 ![jagger options](https://lh6.googleusercontent.com/-mDvwtVUzj9w/UUMPbqVsO9I/AAAAAAAAAEA/WKGF8QolzXk/s800/1111.png)
 
-### Specify Jagger Test Suite 
+#### Specify Jagger Test Suite 
 
 ![jagger test suit](https://lh6.googleusercontent.com/-ffKGVzHX98k/UUMPclRo16I/AAAAAAAAAEc/_hJE5EyylB4/s854/11111_jaggertestsuite.png)
 
 Determine path to zip file of Jagger Test Suite.
 
-### Specify Environment Properties 
+#### Specify Environment Properties 
 
 ![environment properties](https://lh4.googleusercontent.com/-f2FOCDGj31s/UUMPbjC6XjI/AAAAAAAAAEU/BfmHSRPsDSk/s878/11111_environmentproperties.png)
 
@@ -50,7 +50,9 @@ start.sh environment.properties.file '
 '
 ```
 
-### Data Base Options
+## Data Base Options
+
+![db options false](https://lh3.googleusercontent.com/-LUJzzTlfy5A/UUMRwSTCGZI/AAAAAAAAAE0/Xfxg4OzNrT8/s800/11111_dboptionsfalse.png)
 
 To use external database
 
@@ -58,7 +60,9 @@ To use external database
 
 * specify `Rdb Client Url`, `User Name`, `User Password`
 
-Actually `Rdb Driver`, `Rdb Dialect` could be changed.
+![db options true](https://lh6.googleusercontent.com/-cIfX8HUd3wA/UUMRwPWepnI/AAAAAAAAAEw/AB7MsoflAvQ/s800/11111_dboptionstrue.png)
+
+> Actually `Rdb Driver`, `Rdb Dialect` could be changed.
 
 Unchecked mark means that H2 database will be deployed on Master Node.
 
