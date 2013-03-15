@@ -2,13 +2,25 @@
 
 This section describes how to deploy Jagger via `Jagger Easy Deploy` build step.
 
-### Choose 'Jagger Easy Deploy' build step.
+## Choose 'Jagger Easy Deploy' build step.
+
+![Jagger Easy Deploy build step](https://lh6.googleusercontent.com/-ON61DeeG5Fc/UUMLo0sXi8I/AAAAAAAAABA/Vy4eT-sCss8/s583/JENKINS_PLUGIN_BUILD_STEP_1.png)
+
+After that you can see blank plug-in view.
+
+## Define Jagger Options
+
+![jagger options](https://lh6.googleusercontent.com/-mDvwtVUzj9w/UUMPbqVsO9I/AAAAAAAAAEA/WKGF8QolzXk/s800/1111.png)
 
 ### Specify Jagger Test Suite 
+
+![jagger test suit](https://lh6.googleusercontent.com/-ffKGVzHX98k/UUMPclRo16I/AAAAAAAAAEc/_hJE5EyylB4/s854/11111_jaggertestsuite.png)
 
 Determine path to zip file of Jagger Test Suite.
 
 ### Specify Environment Properties 
+
+![environment properties](https://lh4.googleusercontent.com/-f2FOCDGj31s/UUMPbjC6XjI/AAAAAAAAAEU/BfmHSRPsDSk/s878/11111_environmentproperties.png)
 
 Determine path to properties file.
 Jagger Nodes **MASTER**, **KERNEL**, **COORDINATION_SERVER** will start with that properties file. 
@@ -17,29 +29,24 @@ Jagger Nodes **MASTER**, **KERNEL**, **COORDINATION_SERVER** will start with tha
 
 Not filled field means that default properties will be used.
 
-``$./start.sh ./configuration/basic/default.environment.properties``
+``$./start.sh configuration/basic/default.environment.properties``
 
 > **Note!** start point to determine path is {JAGGER_HOME} - "runned_jagger"
 
 ##### Additional Environment Properties
 
+![additional properties](https://lh3.googleusercontent.com/-N77gHFPXIKs/UUMPbn-p43I/AAAAAAAAAEY/DKveFbw3Zfs/s873/11111_additionalPropertiesExample.png)
+
 `Additional Environment Properties` can be determined. Some [[Configuration properties]] could be overwritten here.
 
 KEY=VALUE structure 
 
-Example:
-```
-chassis.master.reporting.report.file.name=new_name_report.pdf
-chassis.log.storage.buffer.flushing.size=1000
-```
-
-Each property would be added to start command `start.sh`/`start_agent.sh` via java option `-D`.
-
+Each property would be added to start command `start.sh`/`start_agent.sh` via java option `-D` :
  
 ```
 start.sh environment.properties.file '
--Dchassis.master.reporting.report.file.name=new_name_report.pdf
--Dchassis.log.storage.buffer.flushing.size=1000
+-Dchassis.master.session.configuration.bean.name=my_configuration
+-Dany.other.property=that.will.pass.to.jagger
 '
 ```
 
