@@ -104,7 +104,7 @@ Kernel has the same options as Master.
 
 To delete current Kernel `Delete` button presented.
 
-### Agent
+## Agent
 
 > Optional.
 
