@@ -24,7 +24,7 @@ requirements for jagger-servers:
 * Check session status. 
 * Check comparison decision.
 
-[**HOW TO**](https://github.com/griddynamics/jagger/wiki/Jenkins-Jagger-Easy-Deploy) use it.
+[**HOW TO**](https://github.com/griddynamics/jagger/wiki/Jagger-Session-Comparison) use it.
 
 ## How to get plug-in
 
