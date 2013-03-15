@@ -46,7 +46,7 @@ public class CustomValidator<Q, E, R> extends ResponseValidator<Q, E, R> {
     }
 }
 ```
-2. **Create component "calidator" with type "validator-custom" and set attribute "validator" with full class name of validator**
+2. **Create component "validator" with type "validator-custom" and set attribute "validator" with full class name of validator**
 ```xml
 <test-description ...>
     <info-collectors ...>
