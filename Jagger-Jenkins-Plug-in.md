@@ -4,7 +4,7 @@ Plugin gives ability to add two build steps to jenkins job:
 * Jagger Easy Deploy
 * Jagger Session Comparison
 
-### Jagger Easy Deploy
+## Jagger Easy Deploy
 
 Deploy Jagger via ssh to specified servers. Allows to deploy Jagger without scripting (Execute shell build step). Plug-in create script automatically.
 
@@ -19,13 +19,13 @@ requirements for jagger-servers:
 
 [**How it works**](https://github.com/griddynamics/jagger/wiki/Jenkins-Jagger-Easy-Deploy---how-it-works) actually.
 
-### Jagger Session Comparison
+## Jagger Session Comparison
 
 Check session status. 
 
 Check comparison decision.
 
-### How to get plug-in
+## How to get plug-in
 
 * Checkout Jagger Jenkins Plug-in
  * Create your Jagger Plug-in home directory (a directory where code base will be downloaded to) and set it as an active directory:
