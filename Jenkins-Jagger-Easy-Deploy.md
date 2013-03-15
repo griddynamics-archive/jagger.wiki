@@ -17,7 +17,7 @@ Jagger Nodes **MASTER**, **KERNEL**, **COORDINATION_SERVER** will start with tha
 
 Not filled field means that default properties will be used.
 
-``$./start.sh ./configuration/basic/default.environment.properties``
+``$./start.sh configuration/basic/default.environment.properties``
 
 > **Note!** start point to determine path is {JAGGER_HOME} - "runned_jagger"
 
