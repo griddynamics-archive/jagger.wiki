@@ -6,7 +6,7 @@ This section describes how to deploy Jagger via `Jagger Easy Deploy` build step.
 
 ![Jagger Easy Deploy build step](https://lh6.googleusercontent.com/-ON61DeeG5Fc/UUMLo0sXi8I/AAAAAAAAABA/Vy4eT-sCss8/s583/JENKINS_PLUGIN_BUILD_STEP_1.png)
 
-After that you can see blank plug-in view.
+After that you can see blank build step view.
 
 ## Define Jagger Options
 
