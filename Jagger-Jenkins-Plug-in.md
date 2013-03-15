@@ -24,6 +24,8 @@ requirements for jagger-servers:
 * Check session status. 
 * Check comparison decision.
 
+As result it can mark build as Unstable.
+
 [**HOW TO**](https://github.com/griddynamics/jagger/wiki/Jagger-Session-Comparison) use it.
 
 ## How to get plug-in
