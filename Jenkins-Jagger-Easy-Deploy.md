@@ -94,11 +94,15 @@ If no Kernel specified , **KERNEL** role will be added to permanent roles.
 
 > Optional.
 
+![kernel add](https://lh3.googleusercontent.com/-oUu3uRx2UTQ/UUMWmdd-VdI/AAAAAAAAAGM/12_-MhGkiMs/s800/11111_kernel1.png)
+
 Kernel - Jagger Node with **KERNEL** role
 
 To add KERNEL just click `Add` in 'Kernels' section.
 
 Kernel has the same options as Master.
+
+![kernel blank](https://lh3.googleusercontent.com/-ZBa4-nWjt2s/UUMWmbmu4tI/AAAAAAAAAGU/YiRoim7N5wE/s800/11111_kernel2.png)
 
 To delete current Kernel `Delete` button presented.
 
@@ -106,16 +110,18 @@ To delete current Kernel `Delete` button presented.
 
 > Optional.
 
+![agent add](https://lh6.googleusercontent.com/-fPGB7_bzNLM/UUMWdeXZ06I/AAAAAAAAAF4/ZHaafJLAxXk/s800/11111_agentinstallation1.png)
+
 To add AGENT just click `Add` button in 'Agent installation' section.
 
 Agent has the same options as Master pluss additional `Use JMX` option.
 
-* This option enables to monitor jmx services. Define ports splitted with comas that should be monitored on concrete server.
- 
-```
-9885,9875
-```
+![agent blank](https://lh6.googleusercontent.com/-xyuH5HKlX4Q/UUMWdvMMHaI/AAAAAAAAAGA/9Km-lv1ibDY/s800/11111_agent2.png)
 
+* `Use JMX` option enables to monitor jmx services. Define ports splitted with comas that should be monitored on concrete server.
+
+![jmx](https://lh4.googleusercontent.com/-m80eXqZ6qVU/UUMWdjsCd4I/AAAAAAAAAF8/FCYoICYEFtE/s778/111111_jmx.png)
+ 
 To delete current Agent `Delete` button presented.
 
 ## Information
