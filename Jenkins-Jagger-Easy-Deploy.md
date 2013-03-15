@@ -128,10 +128,11 @@ To delete current Agent `Delete` button presented.
 
 Environment properties of jenkins can be used. For example : 
 
-```
-Jagger Test Suit - $JAGGER_SUIT 
-User Name - ${USER_NAME_ANNA}
-```
+* ![example 1](https://lh4.googleusercontent.com/-dLtodCegKmo/UUMYl4Utb4I/AAAAAAAAAG8/0kN7BPHci28/s707/11111111.png)
+
+* ![example 2](https://lh5.googleusercontent.com/-B_iOXuKmgp8/UUMYmPU52BI/AAAAAAAAAHA/l--hw_mCM54/s720/1111111112.png)
+
+* ![example 2](https://lh5.googleusercontent.com/-fM7k-cem1aU/UUMZT59SkVI/AAAAAAAAAHc/AiogYcoE9XU/s800/11111111113.png)
 
 It could be employed to every field.
 
@@ -143,11 +144,11 @@ To use not default ports for
 - Coordination Server port
 - Http Server on Master
 
-Do not forget to point appropriate properties in `Additional Properties`
+Do not forget to point appropriate properties in `Additional Properties`.
 
 For instance default http port - 8089. We want to use another 8099. Should be defined
-* chassis.coordination.http.port=8099 in `Additional Properties` or in Environment Properties file
-* chassis.coordination.http.url=http://{master-server-address}:8099 in additional properties 
+* chassis.coordination.http.port=8099 in `Additional Properties` or in Environment Properties file.
+* chassis.coordination.http.url=http://{master-server-address}:8099 in additional properties. 
 
 > more about [[Configuration properties]]
 
