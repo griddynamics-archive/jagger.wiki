@@ -88,8 +88,6 @@ If no Kernel specified , **KERNEL** role will be added to permanent roles.
 
 ![Master filled](https://lh5.googleusercontent.com/-kLEIxo911IY/UUMT8lKneYI/AAAAAAAAAFY/dzVWK80MDzs/s800/111111_master2.png)
 
-> not required fields could be blank.
-
 ## Kernel
 
 > Optional.
