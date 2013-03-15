@@ -67,9 +67,11 @@ To use external database
 Unchecked mark means that H2 database will be deployed on Master Node.
 
 
-### Master Node
+## Master Node
 
 > Necessarily exist in configuration.
+
+![master blank](https://lh4.googleusercontent.com/-UiGZmDY07IY/UUMT8uZqPBI/AAAAAAAAAFU/lzbdgB8DlI4/s800/11111Master1.png)
 
 Master Node - Jagger Node with **MASTER**, **COORDINATION_SERVER**, **HTTP_COORDINATION_SERVER** permanent roles.
 
@@ -78,13 +80,17 @@ If no Kernel specified , **KERNEL** role will be added to permanent roles.
 
 ###### fields:
 
-* `Address` - address of server where Jagger will deploy. 
-* `User Name` - name of user that uses in ssh connection.
-* `Ssh Key Path` - key path that uses in ssh connection via '-i' option. If this field is not defined ssh command will execute without options.
+* `Address` - *required* - address of server where Jagger will deploy.   
+* `User Name` - *required* - name of user that uses in ssh connection. 
+* `Ssh Key Path` - key path that uses in ssh connection via '-i' option. If this field is not defined ssh command will execute without '-i' option.
 * `Java Options` - options of jvm that starts Jagger. (Change default heap size for example).
 * `Set JAVA_HOME` - JAVA_HOME can be defined for launching Jagger.
 
-### Kernel
+![Master filled](https://lh5.googleusercontent.com/-kLEIxo911IY/UUMT8lKneYI/AAAAAAAAAFY/dzVWK80MDzs/s800/111111_master2.png)
+
+> not required fields could be blank.
+
+## Kernel
 
 > Optional.
 
