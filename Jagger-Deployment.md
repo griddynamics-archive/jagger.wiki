@@ -124,13 +124,3 @@ Typical scenario of launching Jagger in a distributed mode:
 * **MASTER** distributes tasks between active **KERNEL**s. 
 * After all tasks execution finished **MASTER** stores data about execution to DB and generates report. 
 * **MASTER** and **COORDINATION_SERVER** could be launched on the same server.
-
-
-
-### Deploy Scripts
-
-Shell scripts that currently used for deploy located in `JAGGER_HOME/trunk/distribution/*.sh`
-
-* local mode - `deploy_local_mode.sh`
-* distributed mode - `deploy_multiple_kernels.sh`
-* report only mode - `deploy_local_mode_ReportOnly.sh`
