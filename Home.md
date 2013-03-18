@@ -44,7 +44,7 @@
 
 ## Jagger Developers
 ### Database
-* DB schema
+* [[DB schema]]
 * HDFS
 
 ### Extensibility
