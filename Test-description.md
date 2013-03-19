@@ -102,10 +102,17 @@ You also can create your [own query distibutor](Custom query distributors).
 
 You can turn on calibration in `test-description` by adding attribute `calibration`="true". Calibration is a process, when Jagger in a simple(one thread) mode load every target only one time. The results, that were calculated in this process, will be a benchmark for comparison with the new iterations. 
 
-To use this option add component 'validator-consistency'. You can override comparison by using next attributes - `resultEq`, `queryEq`, `endpointEq`. Every component must implements interface Equa**** . `queryEq`, `endpointEq` will help to identify resposne and `endpointEq` will compare original response with new response.
+To use this option add component 'validator-consistency'. You can override comparison by using next attributes - `resultEq`, `queryEq`, `endpointEq`. Every component must implements interface Equivalence. `queryEq`, `endpointEq` will help to identify resposne and `endpointEq` will compare original response with new response.
 
 Example of usage - 
 
 ```
+    <test-description id="default" version="1" calibration="true">
+        <info-collectors id="defaultCollectors">
+            <validator xsi:type="validator-consistency" resultEq="eq1"/>
+            <metric id="responseSize" xsi:type="metric-custom" calculator="responseSize"/>
+        </info-collectors>
+    </test-description>
 
-``` 
+    <beans:bean id="eq1" class="your class, which implements Equivalence interface"/>
+```
