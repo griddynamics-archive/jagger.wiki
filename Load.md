@@ -43,13 +43,13 @@ Example :
 ```
 
 ***
-Example of `load` component usage - 
+Example of `load` component usage -
 
 ```
      <test id="jaggerPage" testDescription="jaggerPageTest">
           <load xsi:type="load-tps" value="100" maxThreadNumber="1000"/>
           <termination xsi:type="termination-iterations" iterations="1000" maxDuration="2h"/>
      </test>
-``` 
+```
 
 To stop load in certain time you need to configure [[termination]]
