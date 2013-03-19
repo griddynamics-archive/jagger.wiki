@@ -32,7 +32,7 @@ Example :
 This load imitates one user group. See type `load-user-groups`. 
 Example:
 ```
-     <load xsi:type="load-user-group" count="10" startCount="10" startIn="10" startBy="10" life="10m"/>
+     <load xsi:type="load-user-group" count="10" startCount="10" startIn="0" startBy="0" life="10m"/>
 ```
 
 * `load-invocation` 
