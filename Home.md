@@ -1,6 +1,7 @@
 # Documentation 
 
 ## Common Information
+* Jagger Release Notes
 * Jagger presentation
 * Jagger Mission
 * RoadMap
