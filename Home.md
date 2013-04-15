@@ -5,7 +5,7 @@
 * Jagger presentation
 * Jagger Mission
 * RoadMap
-* License
+* [[License]]
 * Thanks to
 
 ## Quick Start
