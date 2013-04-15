@@ -3,10 +3,10 @@
 ## Common Information
 * [[Jagger Release Notes]]
 * Jagger presentation
-* [Jagger Mission]
+* [[Jagger Mission]]
 * RoadMap
 * [[License]]
-* Thanks to
+* [[Thanks to]]
 
 ## Quick Start
 * [[Getting Started]]
