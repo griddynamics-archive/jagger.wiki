@@ -1,4 +1,5 @@
 ## Jagger version 1.1.3
+19th March 2013
 
 ### What’s New:
 + New Custom Spring Schema for Jagger tests configuration https://github.com/griddynamics/jagger/wiki#user-documentation
