@@ -32,7 +32,7 @@
 
 ### Reporting
 * [[Generated reports]]
-* Web UI
+* [[Jagger webclient]]
 
 ### Custom components
 * [[Custom component]]
