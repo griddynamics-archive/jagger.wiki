@@ -5,7 +5,7 @@
 + New Custom Spring Schema for Jagger tests configuration https://github.com/griddynamics/jagger/wiki#user-documentation
 + Jagger Jenkins plug-in https://github.com/griddynamics/jagger/wiki/Jagger-Jenkins-Plug-in
 + Maven archetype for Jagger Test Suite project. Test Suite Examples.
-+ JBoss serialization option to enable Jagger Distributed mode for not-serializable request/responce services testing 
++ JBoss serialization option to enable Jagger Distributed mode for non-serializable request/response services testing 
 + 'Attendant' option for workload task so it is terminated then all main tasks are finished
 
 ### Defects fixed:
