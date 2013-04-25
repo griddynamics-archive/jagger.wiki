@@ -6,8 +6,8 @@ Jagger is distributed as a zip archive that contains Jagger binaries, configurat
 ## Available distributions:
 
 ### Latest
-* [Jagger distribution 1.1.4](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/jagger-distribution/1.1.4/jagger-distribution-1.1.4-full.zip)
-* [Jagger Web Client 1.1.4](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/webclient/1.1.4/webclient-1.1.4.war)
+* [Jagger distribution 1.1.5](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/jagger-distribution/1.1.5/jagger-distribution-1.1.5-full.zip)
+* [Jagger Web Client 1.1.5](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/webclient/1.1.5/webclient-1.1.5.war)
 * [Jagger Jenkins Plug-in 1.0.6](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/jagger-jenkins-plugin/1.0.6/jagger-jenkins-plugin-1.0.6.hpi)
 
 ### Previous versions
