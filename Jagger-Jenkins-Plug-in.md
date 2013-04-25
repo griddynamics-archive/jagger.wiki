@@ -1,5 +1,7 @@
 # jagger-jenkins-plugin
 
+You can find the latest version of the plug-ib [here](https://github.com/griddynamics/jagger/wiki/Obtaining-Jagger).
+
 Plugin gives ability to add two build steps to jenkins job:
 * Jagger Easy Deploy
 * Jagger Session Comparison
