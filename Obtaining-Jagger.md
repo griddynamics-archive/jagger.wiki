@@ -4,12 +4,18 @@
 Jagger is distributed as a zip archive that contains Jagger binaries, configuration, and all the dependencies. Distribution .zip could be retrieved from [GitHub](https://github.com/griddynamics/jagger/downloads). 
 
 ## Available distributions:
-* [Jagger distribution 1.1.0](https://github.com/downloads/griddynamics/jagger/jagger-distribution-1.1.0-full.zip)
-* [Jagger distribution 1.1.2](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/jagger-distribution/1.1.2/jagger-distribution-1.1.2-full.zip)
-* [Jagger distribution 1.1.3](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/jagger-distribution/1.1.3/jagger-distribution-1.1.3-full.zip)
+### Jagger Distribution
 * [Jagger distribution 1.1.4](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/jagger-distribution/1.1.4/jagger-distribution-1.1.4-full.zip)
-* [Jagger Web Client 1.1.3-rc2](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/webclient/1.1.3-rc2/webclient-1.1.3-rc2.war)
+#### previous versions
+* [Jagger distribution 1.1.3](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/jagger-distribution/1.1.3/jagger-distribution-1.1.3-full.zip)
+* [Jagger distribution 1.1.2](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/jagger-distribution/1.1.2/jagger-distribution-1.1.2-full.zip)
+* [Jagger distribution 1.1.0](https://github.com/downloads/griddynamics/jagger/jagger-distribution-1.1.0-full.zip)
+### Jagger Web Client
 * [Jagger Web Client 1.1.4](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/webclient/1.1.4/webclient-1.1.4.war)
+#### previous versions
+* [Jagger Web Client 1.1.3-rc2](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/webclient/1.1.3-rc2/webclient-1.1.3-rc2.war)
+### Jagger Jenkins Plug-in
+* [Jagger Jenkins Plug-in 1.0.6]()
 
 ## Building from Sources
 If you are going to customize or extend Jagger beyond standard configuration tweaks you should deal with its sources. It's easy to checkout and build the project:
