@@ -1,5 +1,5 @@
 ### Jagger has archetype which contains some examples how you can add new possibilities. 
-For get it you must to create the new project from arhetype, lite in [[Getting Started]] with parameter:
+For get it you must to create the new project from arhetype, like in [[Getting Started]] with parameter:
 ```bash
  -DarchetypeArtifactId=jagger-suite-archetype-examples 
 ```
