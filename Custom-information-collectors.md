@@ -29,6 +29,11 @@ public class CustomMetric implements MetricCalculator<String> {
         </info-collectors>
     </test-description>
 ```
+> If you want print plot in report by this metric in time - just set attribute "plotData" to "true":
+
+```xml
+   <metric id="customMetric1" xsi:type="metric-custom" calculator="customMetric" plotData="true"/>
+```
 
 ***
 ### To create custom validator:
