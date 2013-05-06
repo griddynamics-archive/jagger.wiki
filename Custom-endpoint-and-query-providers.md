@@ -18,7 +18,7 @@ public class CustomProvider implements Iterable<String> {
 ```xml
     <beans:bean id="customProvider" class="test.CustomProvider"/>
 ```
-3. **Create component "endpoint-provider" with type "endpoint-provider-ref"  or "query-provider"  with type "query-provider-ref". Then set attribute "ref" to id of bean**
+3. **Create component "endpoint-provider" with type "endpoint-provider-ref"  or "query-provider"  with type "query-provider-ref". Then set attribute "ref" to id of provider bean**
 ```xml
     <scenario ...>
         ...
