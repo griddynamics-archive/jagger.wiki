@@ -46,11 +46,14 @@ There is 2 implemented methods:
  ```
 
 3. **Create component `query-provider` with type `endpoint-provider-csv`. And create sub-component `object-creator` with type `object-creator-ref` and set attribute `ref` to creator bean name. If you uses header - set attribute `readHeader` to `true` in `query-provider` component**
- > This component requires attribute path
+ > This component requires attribute path. 
+
+ > Also you can set one of three parsing strategies: `DEFAULT`, `EXCEL` and `TDF`
 
  ```xml
-    <query-provider id="queryProvider" xsi:type="query-provider-csv" path="queries.csv" readHeader="true">
-        <object-creator xsi:type="object-creator-ref" ref="endpoints-creator"/>
+    <query-provider id="queryProvider" xsi:type="query-provider-csv" 
+        path="queries.csv" readHeader="true"  strategy="EXCEL">
+        <object-creator xsi:type="object-creator-ref" ref="endpoints-creator" />
     </query-provider> 
  ```
 
