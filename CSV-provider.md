@@ -36,7 +36,7 @@ You can use this component via next steps:
  }
  ```
 There is 2 implemented methods: 
- * `public RequestPath createObject(String[] strings)` - creating object from array of strings.
+ * `public RequestPath createObject(String... strings)` - creating object from array of strings.
  * `public void setHeader(String[] header)`   - setting header of CSV-file for usage in `createObject`. If you not use headers - you can leave it empty
 
 
