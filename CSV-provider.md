@@ -5,9 +5,9 @@ You can use this component via next steps:
  ```java
  package test;
 
- import com.griddynamics.jagger.providers.CsvObjectCreator;
+ import com.griddynamics.jagger.providers.creators.ObjectCreator;
 
- public class RequestCvsWrapper implements CsvObjectCreator<RequestPath> {
+ public class RequestCvsWrapper implements ObjectCreator<RequestPath> {
 
     private String[] header;
 
