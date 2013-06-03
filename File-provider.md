@@ -7,19 +7,11 @@ You can use this component by setting type to `endpoint-provider-file`
 ```
 
 In this case will be used line-separated values of strings
-You can specify delimeter and wrapper for values, to create custom objects. Wrapper must implements interface `"ObjectCreator"`
+You can specify delimeter and wrapper for values, to create custom objects. Wrapper must implements interface `"ObjectCreator"`. To implement this you must do:
 
-```xml
-<beans:bean id="stringCreator" class="com.griddynamics.jagger.providers.creators.StringCreator"/>
-
-<query-provider id="fileQueryProvider" xsi:type="query-provider-file" path="queries.txt" delimeter=";">
-    <object-creator xsi:type="object-creator-ref" ref="stringCreator"/>
-</query-provider>
-```
-The StringCreator class is defined as:
-
-```java
-package com.griddynamics.jagger.providers.creators;
+1. **Create class which implements interface "ObjectCreator":**
+ ```java
+ package com.griddynamics.jagger.providers.creators;
 
 import com.google.common.base.Preconditions;
 
@@ -47,4 +39,18 @@ public class StringCreator implements ObjectCreator<String> {
         return builder.toString();
     }
 }
-```
+ ```
+
+2. **Create bean with this class**
+ ```xml
+    <beans:bean id="stringCreator" class="com.griddynamics.jagger.providers.creators.StringCreator"/>
+ ```
+
+3. **Create component `query-provider` with type sub-component `object-creator` with type `object-creator-ref` and set attribute `ref` to creator bean name.**
+
+ ```xml
+<query-provider id="fileQueryProvider" xsi:type="query-provider-file" path="queries.txt" delimeter=";">
+    <object-creator xsi:type="object-creator-ref" ref="stringCreator"/>
+</query-provider>
+ ```
+
