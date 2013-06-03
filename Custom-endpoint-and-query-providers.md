@@ -1,5 +1,9 @@
 #Custom endpoint and query providers
 
+### Implemented providers:
+* [[File provider]]
+* [[CSV provider]]
+
 ### To add your custom endpoint or query providers you need to do:
 
 1. **Create class which implements interface Iterable**
