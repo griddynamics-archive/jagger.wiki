@@ -1,7 +1,7 @@
 #### This provider reads comma-separated values of object
 You can use this component via next steps:
 
-1. **Create class which implements interface "CsvObjectCreator":**
+1. **Create class which implements interface "ObjectCreator":**
  ```java
  package test;
 
@@ -12,7 +12,7 @@ You can use this component via next steps:
     private String[] header;
 
     @Override
-    public RequestPath createObject(String[] strings) {
+    public RequestPath createObject(String... strings) {
         RequestPath ret = new RequestPath();
         if(header!=null){
             for (int i = 0; i < header.length; i++){
