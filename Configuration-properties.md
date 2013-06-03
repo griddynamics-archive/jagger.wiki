@@ -69,7 +69,7 @@ chassis.log.storage.bean=hdfsStorage
 
 ###### Parameters of JDBC 
 
-H2 and MySQL are currently supported. H2 is default.
+MySQL, PostgreSQL and H2 are currently supported. H2 is default.
 
 Following properties should be added to each Node in distributed mode.
 ~~~
@@ -87,6 +87,14 @@ chassis.storage.rdb.client.url=jdbc:mysql://{mysql.server}:3306/jaggerdb
 chassis.storage.rdb.username=*****
 chassis.storage.rdb.password=*****
 chassis.storage.hibernate.dialect=org.hibernate.dialect.MySQL5Dialect
+
+#PostgreSQL
+chassis.storage.rdb.client.driver=org.postgresql.Driver
+chassis.storage.rdb.client.url=jdbc:postgresql://{postgresql.server}:5432/jaggerdb
+chassis.storage.rdb.username=*****
+chassis.storage.rdb.password=*****
+chassis.storage.hibernate.dialect=com.griddynamics.jagger.hibernate.PostgresDialect
+
 ~~~
 
 Size of batch to store.
