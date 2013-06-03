@@ -22,7 +22,6 @@
 * [[Configuration files]]
 
 ### Workload
-* [[Components]]
 * [[Test-suite]]
 * [[Load]]
 * [[Termination]]
