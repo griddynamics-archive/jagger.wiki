@@ -5,7 +5,7 @@
 This component has a multiple type choice. Possible types - 
 
 * `load-tps`
-This type of load imitates an exact number of transactions per second. By using attribute 'value', you can configure a number of transactions. Attribute 'maxThreadNumber' say how much threads you would like to use, to create such tps load. By default it equals 4000. You can change this value in [property file](Configuration properties).
+This type of load imitates an exact number of transactions per second. By using attribute 'value', you can configure a number of transactions. Attribute 'maxThreadNumber' say what is the maximum number of threads Jagger engine is allowed to create, to provide the requested load. By default it equals 4000. You can change this value in [property file](Configuration properties).
 Example : 
 ```
      <load xsi:type="load-tps" value="100" maxThreadNumber="1000"/>
