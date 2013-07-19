@@ -1,7 +1,7 @@
 ## Jagger 1.2.1 Release Notes
 19th Jule 2013
 
-### What's new
+### What's new:
 
 + load that provides fixed request rate (rps) to SUT
 + automatic Warm up for tps and rps load
@@ -9,7 +9,7 @@
 + custom metric graphs are now shown in jagger Web client
 + open file descriptiors metric is added
 
-### Bug fixes
+### Bug fixes:
 
 + FIX: Major GCs are not reported correctly
 + FIX: JFG-391 improve labels on chart pop-up window 
