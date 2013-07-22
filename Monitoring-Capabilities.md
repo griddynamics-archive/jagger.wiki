@@ -76,7 +76,11 @@ Since Jagger 1.2.2 is possible to define custom jmx metrics:
 </configuration>
 ```
 
+> **Note** - value must be a 'Number'. 
+
 With this configuration in the report will be created plot for group 'OperatingSystemGroup' with values of attributes 'MaxFileDescriptorCount' and 'OpenFileDescriptorCount' from MBean object 'java.lang:type=OperatingSystem'  
+
+
 
 ## Add monitoring to tests.
 You can monitor `test-group` components. Just add attribute value `monitoringEnabled`=true. Example - 
