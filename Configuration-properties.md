@@ -151,11 +151,17 @@ Starting properties for Agent. Agent properties should be set in `agent.properti
 
 *jmx.services* - jmx services that would be monitored. If you need to monitor more then one jmx service, print all of them inline separated by commas.
 
+*jmx.monitoring.timeout* - timeout for getting monitoring info via jmx
+
+*jmx.profiler.timeout* - timeout for getting profiler info via jmx
+
 ~~~
 chassis.coordination.http.url=http://localhost:8089
 jmx.enabled=true
 jmx.services=localhost:9964
 #jmx.services=localhost:9964,localhost:9967
+jmx.monitoring.timeout=300
+jmx.profiler.timeout=300
 ~~~
 
 ---
