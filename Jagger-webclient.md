@@ -55,3 +55,21 @@ Web client is ready for use!
 
 ![Web UI page](http://img-fotki.yandex.ru/get/6442/54759517.0/0_b310f_a95ece61_XL.png)
 
+
+Web client has some configuration properties: 
+
+``` properties
+# connection to jagger DB 
+ jdbc.driver=com.mysql.jdbc.Driver
+ jdbc.url=jdbc:mysql://localhost:3306/jaggerdb
+ jdbc.user=<username>
+ jdbc.password=<password>
+```
+
+You can congugure it via java options, or define it in properties file and add java property to this file:
+
+``` properties
+# path to web client properties file
+#jagger.webclient.properties=/opt/tomcat/conf/jagger.properties
+```
+
