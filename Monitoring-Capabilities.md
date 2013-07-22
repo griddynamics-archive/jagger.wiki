@@ -57,6 +57,27 @@ Sigar doesn't need any configuration. It analyzes whole localhost resources (irr
 java -classpath "./modules/chassis/*:./modules/diagnostics/*:./lib/*:./configuration/boot/" 
     -Djava.library.path=./lib/native com.griddynamics.jagger.agent.AgentStarter
 ```
+
+Since Jagger 1.2.2 possible to define custom jmx metrics:
+
+``` xml
+<configuration ...>
+        <monitoring>
+            <monitoring-sut>
+                <jmx-metrics>
+                    <jmx-metrics-group groupName="OperatingSystemGroup" objectName="java.lang:type=OperatingSystem">
+                        <jmx-metric-attribute>MaxFileDescriptorCount</jmx-metric-attribute>
+                        <jmx-metric-attribute>OpenFileDescriptorCount</jmx-metric-attribute>
+                    </jmx-metrics-group>
+                </jmx-metrics>
+            </monitoring-sut>
+        </monitoring>
+    ...
+</configuration>
+```
+
+With this configuration in the report will be created plot for group 'OperatingSystemGroup' with values of attributes 'MaxFileDescriptorCount' and 'OpenFileDescriptorCount' from MBean object 'java.lang:type=OperatingSystem'  
+
 ## Add monitoring to tests.
 You can monitor `test-group` components. Just add attribute value `monitoringEnabled`=true. Example - 
 
