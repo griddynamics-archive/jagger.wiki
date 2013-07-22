@@ -12,10 +12,10 @@ Example :
 ```
 
 * `load-threads`
-This type of load provides an exact count of threads, which will load your targets.
+This type of load provides an exact count of threads and with exact delay between invokes (by default - 0), which will load your targets. 
 Example :
 ```
-     <load xsi:type="load-threads" count="5"/>
+     <load xsi:type="load-threads" count="5" delay="10"/>
 ```
 
 * `load-user-groups`
