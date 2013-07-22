@@ -58,7 +58,7 @@ java -classpath "./modules/chassis/*:./modules/diagnostics/*:./lib/*:./configura
     -Djava.library.path=./lib/native com.griddynamics.jagger.agent.AgentStarter
 ```
 
-Since Jagger 1.2.2 is possible to define custom jmx metrics:
+Since Jagger 1.2.1 is possible to define custom jmx metrics:
 
 ``` xml
 <configuration ...>
