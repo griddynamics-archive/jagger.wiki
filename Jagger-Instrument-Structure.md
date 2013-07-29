@@ -17,9 +17,7 @@ Order of blocks is inverted on purpose to go from general to particular
 
 How to write XML files you can see in [[Configuration files]].
 
-Hierarchy of test suit you can see in [???].
-
-Execution order of test suit methods you can see in [???].
+Hierarchy of test suit and execution order of test suit methods you can see in [???].
 
 **Blocks 1: Custom component(s):** can override several test suit methods with user defined code. 
 
