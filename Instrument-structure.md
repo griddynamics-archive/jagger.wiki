@@ -17,5 +17,3 @@ In Jagger settings you can select what configuration to use by setting `chassis.
 **Blocks 3-4: Jagger settings - Jagger:** When Jagger is launched, properties file is passed as input argument (see how Jagger is launched in [[Getting Started]] section). Properties can be also defined with use of -D option.
 
 **Blocks 4-5: Jagger - System under test:** All information about system under test connection is defined in Test suite(s) XML files (where to connect, how to connect, what information to transfer and monitor, what load to apply, etc.)
-
-Under construction
