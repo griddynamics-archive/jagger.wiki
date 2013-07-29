@@ -5,6 +5,16 @@ Main goal of the chapter to describe hierarchy of Jagger instrument and give sho
 ## Top level structure
 ### Instrument diagram
 ![Top level structure](https://drive.google.com/uc?export=download&id=0Bx47TRb7Nm4DQ1ZOaGNydkhLYzg)
+### Blocks
+Order of blocks is inverted on purpose to go from general to particular
+**Blocks 4: Jagger:** Jagger is test engine which is compiled together with your test project. Jagger task is to start load test(s) defined by you, collect measurement results, monitor system under test parameters. Details [???]
+
+**Blocks 3: Jagger settings:**
+
+**Blocks 2: Test suite(s):** 
+
+**Blocks 1: Custom component(s):** 
+
 ### Connections between blocks
 **Blocks 1-2: Custom component(s) - Test suite(s):** Connection to custom classes to provide different actions can be included to XML files. For details see [[Custom component]]
 
