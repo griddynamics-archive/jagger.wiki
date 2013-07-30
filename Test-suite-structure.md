@@ -11,4 +11,16 @@
 
 **Details:** Executes some functional test. How to setup - see [[Test description]]
 ## Test description execution sequence
-### Instrument diagram
+## Test suite
+**Task:** Describe how to provide load test
+
+https://docs.google.com/file/d/0Bx47TRb7Nm4DMGNnMllzcWdQSm8/edit?usp=sharing
+https://docs.google.com/file/d/0Bx47TRb7Nm4DRW9Bb2pBQ1FXSE0/edit?usp=sharing
+
+**Main parameters:**
+
+- load – what type of load to apply
+- termination – when to stop applying load
+
+**Details:** Executes Test description(s) to generate load for system under test. How to setup - see [[Test-suite]]
+## Test suite execution sequence
