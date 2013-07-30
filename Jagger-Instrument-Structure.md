@@ -9,7 +9,7 @@ Main goal of the chapter to describe hierarchy of Jagger instrument and give sho
 ### Blocks
 Order of blocks is inverted on purpose to go from general to particular
 
-**Blocks 4: Jagger:** is test engine which is compiled together with your test project. Jagger task is to start test suite(s) defined by you, collect measurement results, monitor system under test parameters. Details [???]
+**Blocks 4: Jagger:** is test engine which is compiled together with your test project. Jagger task is to start test suite(s) defined by you, collect measurement results, monitor system under test parameters. Details [[Jagger Operation Modes]]
 
 **Blocks 3: Jagger settings:** are defining all user configurable properties of Jagger. Details in [Properties](https://github.com/griddynamics/jagger/wiki/Configuration-properties). If some properties are not defined default values will be taken from `/configuration/basic/default.environment.properties`
 
