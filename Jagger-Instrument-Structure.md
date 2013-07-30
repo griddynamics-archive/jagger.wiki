@@ -4,7 +4,7 @@ Main goal of the chapter to describe hierarchy of Jagger instrument and give sho
 # Instrument components overview
 ## Top level structure
 ### Instrument diagram
-![Top level structure](https://drive.google.com/uc?export=download&id=0Bx47TRb7Nm4DQ1ZOaGNydkhLYzg)
+![Top level structure](https://drive.google.com/uc?export=download&id=0Bx47TRb7Nm4DbURIVnpuMWozMHc)
 ***
 ### Blocks
 Order of blocks is inverted on purpose to go from general to particular
