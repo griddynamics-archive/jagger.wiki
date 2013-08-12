@@ -46,6 +46,10 @@ Sigar doesn't need any configuration. It analyzes whole localhost resources (irr
     -Djmx.enabled=true -Djmx.services=localhost:9885,localhost:9875
 ```
 
+> Also you can define name for every service, like:
+
+> "-Djmx.services=localhost:9885{tomcat},localhost:9875{jetty}"
+
 2. To open *JMX* port during *SUT* start add properties to application server start script:
 ```bash
 -Dcom.sun.management.jmxremote.port=9870 -Dcom.sun.management.jmxremote.ssl=false
