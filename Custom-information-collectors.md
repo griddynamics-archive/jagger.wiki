@@ -33,14 +33,11 @@ public class CustomMetric implements MetricCalculator<String> {
  ```
 3. **Parameters of aggregation**
 
- By default it will aggregates a sum of values, which returns by calculator. You can define several default aggregators and your custom aggregator: 
+ You can define your custom aggregator for metric: 
  ```xml
     <beans:bean id="minAggregator" class="test.MinAggregatorProvider"/>
     ...
     <metric id="customMetric1" xsi:type="metric-custom" calculator="customMetric" plotData="true">
-       <metric-aggregator xsi:type="metric-aggregator-avg"/>
-       <metric-aggregator xsi:type="metric-aggregator-sum"/>
-       <metric-aggregator xsi:type="metric-aggregator-std"/>
        <metric-aggregator xsi:type="metric-aggregator-ref" ref="minAggregator"/> 
     </metric>
  ```
