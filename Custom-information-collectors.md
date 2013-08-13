@@ -35,6 +35,56 @@ If you want print plot in report by this metric in time - just set attribute "pl
    <metric id="customMetric1" xsi:type="metric-custom" calculator="customMetric" plotData="true"/>
 ```
 
+By default it will aggregates a sum of values, which returns by calculator. You can define several default aggregators and your custom aggregator: 
+```xml
+   <metric id="customMetric1" xsi:type="metric-custom" calculator="customMetric" plotData="true">
+       <metric-aggregator xsi:type="metric-aggregator-avg"/>
+       <metric-aggregator xsi:type="metric-aggregator-sum"/>
+       <metric-aggregator xsi:type="metric-aggregator-std"/>
+       <metric-aggregator xsi:type="metric-aggregator-ref" ref="minAggregator"/> 
+    </metric>
+    ...
+    <beans:bean id="minAggregator" class="test.MinAggregatorProvider"/>
+```
+
+
+```java
+package test;
+...
+public class MinAggregatorProvider implements MetricAggregatorProvider {
+
+    @Override
+    public MetricAggregator provide() {
+        return new MetricAggregator() {
+            private int min = Integer.MAX_VALUE;
+
+            @Override
+            public void append(Integer calculated) {
+                if (calculated.compareTo(min) < 0) {
+                    min = calculated;
+                }
+            }
+
+            @Override
+            public Integer getAggregated() {
+                return min;
+            }
+
+            @Override
+            public void reset() {
+                min = Integer.MAX_VALUE;
+            }
+
+            @Override
+            public String getName() {
+                return "min";
+            }
+
+        };
+    }
+}
+```
+
 ***
 ### To create custom validator:
 1. **Create class which extends class "ResponseValidator"**
