@@ -19,39 +19,36 @@ public class CustomMetric implements MetricCalculator<String> {
 <bean id="customMetric" class="test.CustomMetric"/>
 ```
 3. **Create component "metric" with type "metric-custom" and set attribute "calculator" with id of the bean**
-
-> !Note - don't forget to set `id` of metric. It will be displayed in report.
-
-```xml
+ > !Note - don't forget to set `id` of metric. It will be displayed in report.
+ ```xml
     <test-description ...>
         <info-collectors ...">
             <metric id="customMetric1" xsi:type="metric-custom" calculator="customMetric"/>
         </info-collectors>
     </test-description>
-```
-If you want print plot in report by this metric in time - just set attribute "plotData" to "true":
-
-```xml
+ ```
+ If you want print plot in report by this metric in time - just set attribute "plotData" to "true":
+ ```xml
    <metric id="customMetric1" xsi:type="metric-custom" calculator="customMetric" plotData="true"/>
-```
+ ```
+3. **Parameters of aggregation**
 
-By default it will aggregates a sum of values, which returns by calculator. You can define several default aggregators and your custom aggregator: 
-```xml
-   <metric id="customMetric1" xsi:type="metric-custom" calculator="customMetric" plotData="true">
+ By default it will aggregates a sum of values, which returns by calculator. You can define several default aggregators and your custom aggregator: 
+ ```xml
+    <beans:bean id="minAggregator" class="test.MinAggregatorProvider"/>
+    ...
+    <metric id="customMetric1" xsi:type="metric-custom" calculator="customMetric" plotData="true">
        <metric-aggregator xsi:type="metric-aggregator-avg"/>
        <metric-aggregator xsi:type="metric-aggregator-sum"/>
        <metric-aggregator xsi:type="metric-aggregator-std"/>
        <metric-aggregator xsi:type="metric-aggregator-ref" ref="minAggregator"/> 
     </metric>
-    ...
-    <beans:bean id="minAggregator" class="test.MinAggregatorProvider"/>
-```
+ ```
 
-
-```java
-package test;
-...
-public class MinAggregatorProvider implements MetricAggregatorProvider {
+ ```java
+ package test;
+ ...
+ public class MinAggregatorProvider implements MetricAggregatorProvider {
 
     @Override
     public MetricAggregator provide() {
@@ -82,8 +79,8 @@ public class MinAggregatorProvider implements MetricAggregatorProvider {
 
         };
     }
-}
-```
+ }
+ ```
 
 ***
 ### To create custom validator:
