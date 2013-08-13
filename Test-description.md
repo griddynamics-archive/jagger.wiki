@@ -6,7 +6,11 @@ Test-description is a combination of two elements - `info-collectors` and `scena
     <test-description id="googlePageTest">
         <info-collectors>
             <validator xsi:type="validator-not-null-response"/>
-            <metric  xsi:type="metric-custom" calculator="responseSize"/>
+            <metric  xsi:type="metric-custom" calculator="responseSize">
+                <metric-aggregator xsi:type="metric-aggregator-avg"/>
+                <metric-aggregator xsi:type="metric-aggregator-sum"/>
+                <metric-aggregator xsi:type="metric-aggregator-std"/> 
+            </metric>
         </info-collectors>
 
         <scenario  xsi:type="scenario-query-pool" parent="pageScenario">
@@ -23,7 +27,7 @@ Test-description is a combination of two elements - `info-collectors` and `scena
 ```
  
 ##Collectors
-`info-collectors` is a list of collectors. Collector can be as `metric` element or as `validator` element. Collector is a listener that calls after each iteration.
+`info-collectors` is a list of collectors. Collector can be as `metric` element or as `validator` element. Metric collector can contains several aggregators.By default in **Jagger** was implemented three aggregators (`sum`, `avg`, `std`). By default uses metric-aggregator-sum. Collector is a listener that calls after each iteration.
 
 **Validator** is a kind of collector, which validate each response and display percent of success rate. You can find result of `validator` in **Test Details** path - 
 
