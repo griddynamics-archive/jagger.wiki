@@ -21,13 +21,17 @@
 
 `myFirstSearchTest` will run the first and `mySecondSearchTest` the second.
 
-Every `test-group` contains a list of `test` components. Tests will be executed in parallel mode.
+Every `test-group` contains a list of `test` components. Tests will be executed in parallel mode. If one test must start after delay you can add attribute `startDelay` to the test.
 
 ```
 <test-suite>
      <test-group id="myFirstSearchTest">
           <test id="jaggerPage" testDescription="jaggerPageTest">
                <load xsi:type="load-tps" value="100" maxThreadNumber="1000"/>
+               <termination xsi:type="termination-iterations" iterations="1000" maxDuration="2h"/>
+          </test>
+          <test id="jaggerPageTwo" testDescription="jaggerPageTest" startDelay="30s">
+               <load xsi:type="load-threads" count="20" delay="1000"/>
                <termination xsi:type="termination-iterations" iterations="1000" maxDuration="2h"/>
           </test>
           <test id="googlePage" testDescription="googlePageTest">
