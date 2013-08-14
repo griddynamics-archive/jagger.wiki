@@ -45,9 +45,9 @@ Sigar doesn't need any configuration. It analyzes whole localhost resources (irr
 ./start_agent.sh -Dchassis.coordination.http.url=http://Http_Coordination_Server:8089 
     -Djmx.enabled=true -Djmx.services=localhost:9885,localhost:9875
 ```
- > Also you can define name for every service, like:
+ >> Also you can define name for every service, like:
 
- > "-Djmx.services=localhost:9885{tomcat},localhost:9875{jetty}"
+ >> -Djmx.services=localhost:9885{tomcat},localhost:9875{jetty}
 
 2. To open *JMX* port during *SUT* start add properties to application server start script:
 ```bash
