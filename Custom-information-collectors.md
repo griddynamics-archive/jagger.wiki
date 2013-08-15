@@ -19,7 +19,9 @@ public class CustomMetric implements MetricCalculator<String> {
 <bean id="customMetric" class="test.CustomMetric"/>
 ```
 3. **Create component "metric" with type "metric-custom" and set attribute "calculator" with id of the bean**
- > !Note - don't forget to set `id` of metric. It will be displayed in report.
+ 
+ >> Note - don't forget to set `id` of metric. It will be displayed in report.
+ 
  ```xml
     <test-description ...>
         <info-collectors ...">
