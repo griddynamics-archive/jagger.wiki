@@ -6,7 +6,7 @@ Test-description is a combination of two elements - `info-collectors` and `scena
     <test-description id="googlePageTest">
         <info-collectors>
             <validator xsi:type="validator-not-null-response"/>
-            <metric  xsi:type="metric-custom" calculator="responseSize">
+            <metric id="customMetric" xsi:type="metric-custom" calculator="responseSize">
                 <metric-aggregator xsi:type="metric-aggregator-avg"/>
                 <metric-aggregator xsi:type="metric-aggregator-sum"/>
                 <metric-aggregator xsi:type="metric-aggregator-std"/> 
