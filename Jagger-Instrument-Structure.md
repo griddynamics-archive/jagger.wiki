@@ -11,17 +11,17 @@ Order of blocks is inverted on purpose to go from general to particular
 ### Block 4: Jagger
 Test engine which is compiled together with your test project. Jagger task is to start test suite(s) defined by you, collect measurement results, monitor system under test parameters. Details: [[Jagger Operation Modes]]
 
-### Blocks 3: Jagger settings
+### Block 3: Jagger settings
 Settings are defining all user configurable properties of Jagger. Details in [Properties](https://github.com/griddynamics/jagger/wiki/Configuration-properties). If some properties are not defined default values will be taken from `/configuration/basic/default.environment.properties`
 
-### Blocks 2: Test suite(s):
+### Block 2: Test suite(s):
 Suite is defining system under test, access method to this system, expected return values as well as load that will be applied to the system. Also defines connection to custom components.
 
 How to write XML files you can see in [[Configuration files]].
 
 Hierarchy of test suit and execution order of test suit methods you can see in [[Test suite structure]].
 
-### Blocks 1: Custom component(s):
+### Block 1: Custom component(s):
 Can override several test suit methods with user defined code. 
 
 Execution order of test suit methods you can see in [[Test suite structure]].
@@ -29,7 +29,7 @@ Execution order of test suit methods you can see in [[Test suite structure]].
 How to create custom components you can see in [[Custom component]]
 
 ***
-### Connections between blocks
+## Connections between blocks
 **Blocks 1-2: Custom component(s) - Test suite(s):** Connection to custom classes to override different test suit methods can be included to XML files. For details see [[Custom component]]
 
 **Blocks 2-3: Test suite(s) - Jagger settings:** Connection is defined by configuration name. 
