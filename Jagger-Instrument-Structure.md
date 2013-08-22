@@ -2,18 +2,20 @@
 Main goal of the chapter to describe hierarchy of Jagger instrument and give short overview of all components involved.
 
 # Instrument components overview
-## Top level structure
-### Instrument diagram
+## Instrument diagram
 ![Top level structure](https://drive.google.com/uc?export=download&id=0Bx47TRb7Nm4DbURIVnpuMWozMHc)
 ***
-### Blocks
+## Blocks
 Order of blocks is inverted on purpose to go from general to particular
 
-**Blocks 4: Jagger:** is test engine which is compiled together with your test project. Jagger task is to start test suite(s) defined by you, collect measurement results, monitor system under test parameters. Details: [[Jagger Operation Modes]]
+### Block 4: Jagger
+Test engine which is compiled together with your test project. Jagger task is to start test suite(s) defined by you, collect measurement results, monitor system under test parameters. Details: [[Jagger Operation Modes]]
 
-**Blocks 3: Jagger settings:** are defining all user configurable properties of Jagger. Details in [Properties](https://github.com/griddynamics/jagger/wiki/Configuration-properties). If some properties are not defined default values will be taken from `/configuration/basic/default.environment.properties`
+### Blocks 3: Jagger settings
+Settings are defining all user configurable properties of Jagger. Details in [Properties](https://github.com/griddynamics/jagger/wiki/Configuration-properties). If some properties are not defined default values will be taken from `/configuration/basic/default.environment.properties`
 
-**Blocks 2: Test suite(s):** is defining system under test, access method to this system, expected return values as well as load that will be applied to the system. Also defines connection to custom components.
+### Blocks 2: Test suite(s):
+Suite is defining system under test, access method to this system, expected return values as well as load that will be applied to the system. Also defines connection to custom components.
 
 How to write XML files you can see in [[Configuration files]].
 
