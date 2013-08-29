@@ -26,7 +26,8 @@ Example :
 ```
 
 * `load-user-groups`
-This load is a list of elements `user`. Every such element imitates a group of threads. You can configure a number of threads by attributes. `count` is a max number of threads, that you can use. `startCount` is a start number of threads. `startIn` is a time duration between increase of threads. `startBy` is a number on how much to increase number of threads. `life` describes how long threads will be alive.
+This load is a list of elements `user`. Every such element imitates a group of threads. Threads can start sequentially (during every iteration 'startCount' nodes will start). Thus you are able to create load ramp-up and rump-down with this load type.
+You can configure a number of threads by attributes. `count` is a goal number of threads. `startIn` is a delay (milliseconds) before first thread will start. `startBy` - interval (milliseconds) between starting new thread(s).`startCount` describes how many threads to start during every iteration. `life` describes how long threads will be alive (string of type "1m" or "1h", etc).
 Example : 
 ```
      <load xsi:type="load-user-groups">
@@ -34,6 +35,7 @@ Example :
           <user count="5" startCount="5" startIn="0" startBy="0" life="2h"/>
      </load>
 ```
+**Note:** `startBy` time can't be executed exact, because this interval can be influenced by other processes. It is guaranteed that new thread(s) will start not earlier than this time.
 
 * `load-user-group`
 This load imitates one user group. See type `load-user-groups`. 
