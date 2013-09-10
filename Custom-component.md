@@ -5,7 +5,7 @@
 #Custom component
 In basic you get some components, which is enough for basic tests. But you may want to test non basic services. In this case you can add your custom components.
 
-* [[Custom invoker]]
-* [[Custom endpoint and query providers]]
-* [[Custom query-distributors]]
-* [[Custom information collectors]]
+* [Custom invoker](http://griddynamics.github.io/jagger/group__Main__HowToCustomizeInvokers__group.html)
+* [Custom endpoint and query providers](http://griddynamics.github.io/jagger/group__Main__HowToCustomizeProviders__group.html)
+* [Custom query-distributors](http://griddynamics.github.io/jagger/group__Main__HowToCustomizeDistributors__group.html)
+* [Custom information collectors](http://griddynamics.github.io/jagger/group__Main__HowToCustomizeCollectors__group.html)
