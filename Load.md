@@ -35,7 +35,7 @@ Example :
           <user count="5" startCount="5" startIn="0" startBy="0" life="2h"/>
      </load>
 ```
-**Note:** `startBy` time can't be executed exact, because this interval can be influenced by other processes. It is guaranteed that new thread(s) will start not earlier than this time.
+**Note:** `startCount` and `startBy` will be used to calculate slew rate (how many users should be invoked per second). Jagger will try to keep this slew rate during creation of new users
 
 * `load-user-group`
 This load imitates one user group. See type `load-user-groups`. 
