@@ -26,7 +26,7 @@ Example :
 ```
 
 * `load-user-groups`
-This load is a list of elements `user`. Every such element imitates a group of threads. Threads can start sequentially (during every iteration 'startCount' nodes will start). Thus you are able to create load ramp-up and rump-down with this load type.
+This load is a list of elements `user`. Every such element imitates a group of threads. Threads will start sequentially. Thus you are able to create load ramp-up and rump-down with this load type.
 You can configure a number of threads by attributes. `count` is a goal number of threads. `startIn` is a delay (milliseconds) before first thread will start. `startBy` - interval (milliseconds) between starting new thread(s).`startCount` describes how many threads to start during every iteration. `life` describes how long threads will be alive (string of type "1m" or "1h", etc).
 Example : 
 ```
