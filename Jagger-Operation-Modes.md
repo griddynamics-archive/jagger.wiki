@@ -5,6 +5,8 @@
 
 **Agent** - optional Jagger unit deployed on boxes with System Under Test to monitor system under test hardware and JVM state
 
+> **Note** - Use the same version of JVM for all nodes 
+
 ## Operation modes
 ### Local mode
 
