@@ -66,10 +66,12 @@ Web client has some configuration properties:
  jdbc.password=<password>
 ```
 
+### Properties file
+
 You can congugure it via java options, or define it in properties file and add java property to this file:
 
 ``` properties
 # path to web client properties file
-#jagger.webclient.properties=/opt/tomcat/conf/jagger.properties
+jagger.webclient.properties=/opt/tomcat/conf/jagger.properties
 ```
 
