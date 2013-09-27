@@ -68,7 +68,7 @@ Web client has some configuration properties:
 
 ### Properties file
 
-You can congugure it via java options, or define it in properties file and add java property to this file:
+You can configure it via java options, or define it in properties file and add java property to this file:
 
 ``` properties
 # path to web client properties file
