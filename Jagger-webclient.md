@@ -66,13 +66,8 @@ Web client has some configuration properties:
  jdbc.password=<password>
 ```
 
+It is possible to store them in separate file to simplify updating of Web Client. [More ...](https://github.com/griddynamics/jagger/wiki/Jagger-webclient-properties-file-example)
+
 ### Properties file
 
 You can configure it via java options, or define it in properties file and add java property to this file:
-
-``` properties
-# path to web client properties file
-jagger.webclient.properties=/opt/tomcat/conf/jagger.properties
-```
-
-**HOW TO** [Example](https://github.com/griddynamics/jagger/wiki/Jagger-webclient-properties-file-example)
