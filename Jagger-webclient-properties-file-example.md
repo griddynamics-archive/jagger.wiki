@@ -1,4 +1,5 @@
 This is an example of launching Web Client with standalone properties file using [Apache Tomcat](http://tomcat.apache.org/).
+We recommend to use stand alone property file to store setup of DB connection. It will simplify updating of Web Client to new versions.
 
 >! Note that this ability appeared **since version 1.2.1**
 
