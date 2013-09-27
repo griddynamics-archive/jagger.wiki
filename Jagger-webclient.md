@@ -75,4 +75,4 @@ You can configure it via java options, or define it in properties file and add j
 jagger.webclient.properties=/opt/tomcat/conf/jagger.properties
 ```
 
-**HOW TO** [Example](https://github.com/griddynamics/jagger/wiki/Jagger-webclient-properties-file)
+**HOW TO** [Example](https://github.com/griddynamics/jagger/wiki/Jagger-webclient-properties-file-example)
