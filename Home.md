@@ -9,6 +9,7 @@
 * [[Thanks to]]
 
 ## Quick Start
+* [[Requirements]]
 * [[Getting Started]]
 * [[Samples]]
 * [[Jagger Instrument Structure]]
