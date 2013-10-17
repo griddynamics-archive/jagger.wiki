@@ -2,7 +2,7 @@
 
 ## Common Information
 * [[Jagger Release Notes]]
-* [Jagger business presentation](https://jagger.griddynamics.net/resources/jagger-2013-business_v_1.1.3.pptx)
+* [Jagger Business Presentation](https://jagger.griddynamics.net/resources/jagger-2013-business_v_1.1.3.pptx)
 * [[Jagger Mission]]
 * [Jagger RoadMap](https://docs.google.com/spreadsheet/ccc?key=0Ah47TRb7Nm4DdGhVVlFhTjRqQkk5QTBWUVptMW9Rcmc&usp=sharing)
 * [[License]]
