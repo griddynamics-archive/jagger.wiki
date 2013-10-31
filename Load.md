@@ -5,14 +5,14 @@
 This component has a multiple type choice. Possible types - 
 
 * `load-tps`
-This type of load imitates an exact number of transactions per second. By using attribute 'value', you can configure a number of transactions. Attribute 'maxThreadNumber' say what is the maximum number of threads Jagger engine is allowed to create, to provide the requested load. By default it equals 4000. You can change this value in [property file](Configuration properties). If attribute 'warmUpTime' is set, load will increase from 0 to the value for this time.
+This type of load imitates an exact number of transactions per second. Where transaction is invoke from Jagger + response from system under test. By using attribute 'value', you can configure a number of transactions. Attribute 'maxThreadNumber' says what is the maximum number of threads Jagger engine is allowed to create, to provide the requested load. By default it equals 4000. You can change this value in [property file](Configuration properties). If attribute 'warmUpTime' is set, load will increase from 0 to the value for this time.
 Example : 
 ```
      <load xsi:type="load-tps" value="100" maxThreadNumber="1000" warmUpTime="10s"/>
 ```
 
 * `load-rps`
-This type of load imitates an exact number of requests per second. By using attribute 'value', you can configure a number of requests. Attribute 'maxThreadNumber' say what is the maximum number of threads Jagger engine is allowed to create, to provide the requested load. By default it equals 4000. You can change this value in [property file](Configuration properties). If attribute 'warmUpTime' is set, load will increase from 0 to the value for this time.
+This type of load imitates an exact number of requests per second. Where request is invoke from Jagger. By using attribute 'value', you can configure a number of requests. Attribute 'maxThreadNumber' says what is the maximum number of threads Jagger engine is allowed to create, to provide the requested load. By default it equals 4000. You can change this value in [property file](Configuration properties). If attribute 'warmUpTime' is set, load will increase from 0 to the value for this time.
 Example : 
 ```
      <load xsi:type="load-rps" value="100" maxThreadNumber="1000" warmUpTime="10s"/>
