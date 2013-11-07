@@ -14,6 +14,8 @@ Download jagger war file from the next link -
 https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/webclient/1.2.2/webclient-1.2.2.war
 ```
 
+>! Note: Latest version number you can find in [Release notes](https://github.com/griddynamics/jagger/wiki/Jagger-Release-Notes#jagger-release-notes)
+
 Rename `webclient-X.X.X.war` file to `ROOT.war`
 
 ![Rename file to ROOT.war](http://img-fotki.yandex.ru/get/6701/54759517.0/0_b310a_918d236_XL.png)
