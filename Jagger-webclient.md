@@ -11,10 +11,10 @@ I will show you how to launch jagger web client with [Apache Tomcat](http://tomc
 Download jagger war file from the next link - 
 
 ```
-https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/webclient/1.1.3-rc2/webclient-1.1.3-rc2.war
+https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/webclient/1.2.2/webclient-1.2.2.war
 ```
 
-Rename `webclient-1.1.3-rc2.war` file to `ROOT.war`
+Rename `webclient-X.X.X.war` file to `ROOT.war`
 
 ![Rename file to ROOT.war](http://img-fotki.yandex.ru/get/6701/54759517.0/0_b310a_918d236_XL.png)
 
