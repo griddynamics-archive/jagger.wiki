@@ -12,6 +12,8 @@ Maven will ask you to enter `groupId`, `artifactId`, `version` and `package` nam
 
 > **!Note** - Use a name of artifact, that not equals **jagger-suite-archetype**. Use a name of package, that start with letter, and contains only letters, numbers and character '_'. 
 
+> **!Note:** - Latest version number for **-DarchetypeVersion** you can find in [Release notes](https://github.com/griddynamics/jagger/wiki/Jagger-Release-Notes#jagger-release-notes)
+
 ###Example
 Let's try to create your first jagger test-suite project.
 
