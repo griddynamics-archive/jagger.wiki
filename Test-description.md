@@ -27,6 +27,8 @@ Test-description is a combination of two elements - `info-collectors` and `scena
 ```
  
 ##Collectors
+See also: [Collectors main page](http://griddynamics.github.io/jagger/group__Main__Collectors__General__group.html)
+
 `info-collectors` is a list of collectors. Collector can be as `metric` element or as `validator` element. Metric collector can contain several aggregators.By default in **Jagger** was implemented three aggregators (`sum`, `avg`, `std`). By default uses metric-aggregator-sum. Collector is a listener that calls after each iteration.
 
 **Validator** is a kind of collector, which validate each response and display percent of success rate. You can find result of `validator` in **Test Details** path - 
