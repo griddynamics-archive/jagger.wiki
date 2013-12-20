@@ -1,7 +1,6 @@
 # Obtaining Jagger
 
-## Distribution Download
-Jagger is distributed as a zip archive that contains Jagger binaries, configuration, and all the dependencies. 
+We recommend to use [Maven archetype](https://github.com/griddynamics/jagger/wiki/Getting-Started) for Jagger installation. Other options are listed below
 
 ## Available distributions:
 
