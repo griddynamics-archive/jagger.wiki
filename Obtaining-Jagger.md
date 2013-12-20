@@ -5,16 +5,9 @@ Jagger is distributed as a zip archive that contains Jagger binaries, configurat
 
 ## Available distributions:
 
-### Latest
-* [Jagger distribution 1.1.5](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/jagger-distribution/1.1.5/jagger-distribution-1.1.5-full.zip)
-* [Jagger Web Client 1.1.5](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/webclient/1.1.5/webclient-1.1.5.war)
-* [Jagger Jenkins Plug-in 1.0.6](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/jagger-jenkins-plugin/1.0.6/jagger-jenkins-plugin-1.0.6.hpi)
-
-### Previous versions
-* [Jagger distribution 1.1.3](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/jagger-distribution/1.1.3/jagger-distribution-1.1.3-full.zip)
-* [Jagger distribution 1.1.2](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/jagger-distribution/1.1.2/jagger-distribution-1.1.2-full.zip)
-* [Jagger distribution 1.1.0](https://github.com/downloads/griddynamics/jagger/jagger-distribution-1.1.0-full.zip)
-* [Jagger Web Client 1.1.3-rc2](https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/webclient/1.1.3-rc2/webclient-1.1.3-rc2.war)
+* [Jagger distribution](https://nexus.griddynamics.net/nexus/content/repositories/jagger-releases/com/griddynamics/jagger/jagger-distribution/)
+* [Jagger Web Client](https://nexus.griddynamics.net/nexus/content/repositories/jagger-releases/com/griddynamics/jagger/webclient/)
+* [Jagger Jenkins Plug-in](https://nexus.griddynamics.net/nexus/content/repositories/jagger-releases/com/griddynamics/jagger/jagger-jenkins-plugin/)
 
 ## Building from Sources
 If you are going to customize or extend Jagger beyond standard configuration tweaks you should deal with its sources. It's easy to checkout and build the project:
