@@ -10,7 +10,7 @@ Plugin gives ability to add two build steps to jenkins job:
 
 Deploys Jagger via ssh to specified servers. Allows to deploy Jagger without scripting (Execute shell build step). Plug-in creates necessary script automatically.
 
-Starting of Jagger and Jagger agents goes via 'start.sh' / 'start_agent.sh' scripts available in Jagger distributions.
+Starting of Jagger and Jagger agents goes via 'start.sh' / 'start_agent.sh' scripts.
 
 Requirements for jagger-servers:
 * linux
@@ -23,14 +23,17 @@ Requirements for jagger-servers:
 
 ## Jagger Session Comparison
 
+During test run Jagger is controlling if session is running without errors and providing status on session end. It is also possible to compare session results with baseline and take decision if results are acceptable. Both session status and decision of comparison are saved in XML file. Jagger Session Comparison step can process XML file and
 * Check session status. 
 * Check comparison decision.
 
-As result it can mark build as Unstable if if session status or comparison decision is not *OK*.
+As result it can mark build as Unstable if session status or comparison decision are not *OK*.
 
-[**HOW TO**](https://github.com/griddynamics/jagger/wiki/Jagger-Session-Comparison) use it.
+[**How to**](https://github.com/griddynamics/jagger/wiki/Jagger-Session-Comparison) use it.
 
 ## How to get plug-in
+
+We recommend to download [latest distribution](https://github.com/griddynamics/jagger/wiki/Obtaining-Jagger#available-distributions). Other option will be to build plug-in from source, like described below.
 
 * Checkout Jagger Jenkins Plug-in
  * Create your Jagger Plug-in home directory (a directory where code base will be downloaded to) and set it as an active directory:
