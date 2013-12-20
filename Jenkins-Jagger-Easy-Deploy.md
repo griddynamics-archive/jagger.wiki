@@ -131,7 +131,7 @@ Environment properties of jenkins can be used. For example :
 
 * ![example 2](https://lh5.googleusercontent.com/-fM7k-cem1aU/UUMZT59SkVI/AAAAAAAAAHc/AiogYcoE9XU/s800/11111111113.png)
 
-It could be employed to every field.
+It could be applied to every field.
 
 
 -----
