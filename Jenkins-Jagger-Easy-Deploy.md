@@ -44,10 +44,9 @@ KEY=VALUE structure
 Each property would be added to start command `start.sh`/`start_agent.sh` via java option `-D` :
  
 ```
-start.sh environment.properties.file '
+start.sh environment.properties.file 
 -Dchassis.master.session.configuration.bean.name=my_configuration
 -Dany.other.property=that.will.pass.to.jagger
-'
 ```
 
 ## Data Base Options
