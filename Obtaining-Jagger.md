@@ -2,7 +2,7 @@
 
 We recommend to use [Maven archetype](https://github.com/griddynamics/jagger/wiki/Getting-Started) for Jagger. Other options are listed below
 
-## Available distributions:
+## Available distributions
 
 * [Jagger distribution](https://nexus.griddynamics.net/nexus/content/repositories/jagger-releases/com/griddynamics/jagger/jagger-distribution/)
 * [Jagger Web Client](https://nexus.griddynamics.net/nexus/content/repositories/jagger-releases/com/griddynamics/jagger/webclient/)
