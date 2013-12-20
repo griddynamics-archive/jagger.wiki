@@ -147,6 +147,6 @@ For instance default http port - 8089. We want to use another 8099. Should be de
 * chassis.coordination.http.port=8099 in `Additional Properties` or in Environment Properties file.
 * chassis.coordination.http.url=http://{master-server-address}:8099 in additional properties. 
 
-> more about [[Configuration properties]]
+> More about [[configuration properties]]
 
-> [HOW IT WORKS](https://github.com/griddynamics/jagger/wiki/Jenkins-Jagger-Easy-Deploy---how-it-works)
+> [How](https://github.com/griddynamics/jagger/wiki/Jenkins-Jagger-Easy-Deploy---how-it-works) easy deploy plug-in actually works
