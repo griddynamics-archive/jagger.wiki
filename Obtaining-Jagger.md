@@ -1,6 +1,6 @@
 # Obtaining Jagger
 
-We recommend to use [Maven archetype](https://github.com/griddynamics/jagger/wiki/Getting-Started) for Jagger installation. Other options are listed below
+We recommend to use [Maven archetype](https://github.com/griddynamics/jagger/wiki/Getting-Started) for Jagger. Other options are listed below
 
 ## Available distributions:
 
