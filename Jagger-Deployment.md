@@ -24,10 +24,9 @@ Every property from `default.environment.properties` could be overridden in prof
 Currently existing profiles:
 
 * **local** - profile for running Jagger in local mode on developer's machine.
-* **ci-distributed** - profile for running Jagger in distributed mode on virtual machines.
-* **report** - profile for running Jagger in report generation mode.
+* **reporter** - profile for running Jagger in report generation mode.
 
-Samples of profile choosing for Jagger start:
+Examples of profile choosing for Jagger start:
 
     ./start.sh profiles/local/environment.properties
     ./start.sh profiles/reporter/environment-reporter.properties
@@ -45,7 +44,7 @@ Local profile location is `JAGGER_HOME/profiles/local`. That directory contains 
 
 ### External RDBMS for Storing Test Results
 
-Jagger can store final results in its own embedded database or in external database. The last alternative slightly complicates deployment (you need to deploy and configure standalone RDBMS), but enable you to browse and manage test results at any time using any DB visualization tool.
+Jagger can store final results in its own embedded database or in external database. The last alternative slightly complicates deployment (you need to deploy and configure standalone RDBMS like mentioned below), but gives you possibility to browse test results with [Jagger Web Client](Jagger webclient summary).
 
 To make Jagger use external database the next properties should be overridden in profile's `environment.properties` file:
 
@@ -59,9 +58,17 @@ MySQL is a typical choice for external DB. Configuration for MySQL looks as foll
 
     chassis.storage.rdb.client.driver=com.mysql.jdbc.Driver
     chassis.storage.rdb.client.url=jdbc:mysql://test-jagger1.vm.griddynamics.net:3306/jaggerdb
-    chassis.storage.rdb.username=******
-    chassis.storage.rdb.password=******
+    chassis.storage.rdb.username=user_name
+    chassis.storage.rdb.password=user_pass
     chassis.storage.hibernate.dialect=org.hibernate.dialect.MySQL5Dialect
+
+Before first run with MySQL you need to create database for result storage and user with appropriate access rights:
+
+    mysql> CREATE DATABASE jaggerdb;
+    mysql> CREATE USER 'user_name'@'%' IDENTIFIED BY 'user_pass';
+    mysql> GRANT ALL PRIVILEGES ON jaggerdb.* TO 'user_name'@'%';
+
+Jagger will populate database with tables during first run with MySQL configuration.
 
 ###Distributed Mode
 
