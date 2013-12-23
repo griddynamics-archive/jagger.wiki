@@ -1,6 +1,6 @@
 # Jagger Deployment
 ## Introduction to the System Configuration
-Jagger is pretty configurable system. It could be launched in local or distributed mode, with internal or external DBMS, with or without monitoring agents.
+Jagger is pretty configurable system. It could be launched in local or distributed mode, with internal or external DBMS, with or without monitoring agents. See [[Jagger Operation Modes]] for examples.
 
 All specified could be be configured with corresponding properties. 
 
