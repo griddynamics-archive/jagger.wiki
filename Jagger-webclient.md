@@ -69,3 +69,5 @@ Web client has some configuration properties:
 ```
 
 It is possible to store them in separate file to simplify updating of Web Client. [More ...](https://github.com/griddynamics/jagger/wiki/Jagger-webclient-properties-file-example)
+
+How to configure storage of test results you can read [here ...](https://github.com/griddynamics/jagger/wiki/Jagger-Deployment#external-rdbms-for-storing-test-results)
