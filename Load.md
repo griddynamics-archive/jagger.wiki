@@ -45,12 +45,12 @@ Example:
 ```
 
 * `load-invocation` 
-This type of load provides an exact number of invocations. Attribute `exactcount` says - how much invocations jagger have to execute, attribute `threads` - how much threads jagger can use. `delay` is a time(milliseconds) between invocations. By default it equals 0.
+This type of load provides an exact number of invocations. Attribute `exactcount` says - how much invocations jagger have to execute, attribute `threads` - how much threads jagger will use. `delay` is a time(milliseconds) between invocations. By default it equals 0.
 Example :
 ```
     <load xsi:type="load-invocation" exactcount="1000" threads="5" delay="500"/>     
 ```
-**Note:** when load type `load-invocation` is applied, it is guaranteed that first query in query list will be invoked. Other queries in the list can be ignored by software!
+**Note:** when load type `load-invocation` is applied, Jagger creates number of threads equals to `threads` and distributes number of invocations equals to `exactcount` for all threads at the very beginning of the test. 
 
 ***
 Example of `load` component usage -
