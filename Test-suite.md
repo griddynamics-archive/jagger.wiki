@@ -48,4 +48,29 @@ Every `test-group` contains a list of `test` components. Tests will be executed 
 
 Every `test` component can be configured by [[load]], [[termination]] and [[test description]].
 
-You can turn on or off [[monitoring]] for certain `test-group` component. 
+You can turn on or off [[monitoring]] for certain `test-group` component.
+
+Starting from Jagger version **1.2.3** it is possible to add listeners to `test suite` and some of its components like in example below. Listeners will be triggered by some events like (start/run/stop). more detailed information you can find here: [listeners](http://griddynamics.github.io/jagger/group__Main__Listeners__General__group.html.html)
+
+```
+<test-suite>
+     <test-group id="myFirstSearchTest">
+          <test id="jaggerPage" testDescription="jaggerPageTest">
+               <load xsi:type="load-tps" value="100" maxThreadNumber="1000"/>
+               <termination xsi:type="termination-iterations" iterations="1000" maxDuration="2h"/>
+
+               <listeners-test>
+                    <listener-test xsi:type="listener-test-ref" ref="listenerTest"/>
+               </listeners-test>
+          </test>
+
+          <listeners-test-group>
+               <listener-test-group xsi:type="listener-test-group-ref" ref="listenerTestGroup"/>
+          </listeners-test-group>
+     </test-group>
+
+     <listeners-test-suite>
+          <listener-test-suite xsi:type="listener-test-suite-ref" ref="listenerTestSuite"/>
+     </listeners-test-suite>
+</test-suite>
+```
