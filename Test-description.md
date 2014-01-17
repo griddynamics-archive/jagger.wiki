@@ -27,7 +27,7 @@ Test-description is a combination of two elements - `info-collectors` and `scena
 ```
  
 ##Collectors
-Details: [Collectors main page](http://griddynamics.github.io/jagger/group__Main__Collectors__General__group.html)
+Details: [Collectors main page](http://griddynamics.github.io/jagger/doc/group__Main__Collectors__General__group.html)
 
 `info-collectors` is a list of collectors. Collector can be as `metric` element or as `validator` element. Metric collector can contain several aggregators.By default in **Jagger** was implemented three aggregators (`sum`, `avg`, `std`). By default uses metric-aggregator-sum. Collector is a listener that calls after each iteration.
 
@@ -76,7 +76,7 @@ Invoker is an object that executes queries.
 
 ###Endpoint and query providers
 
-Details: [Providers main page](http://griddynamics.github.io/jagger/group__Main__Providers__General__group.html)
+Details: [Providers main page](http://griddynamics.github.io/jagger/doc/group__Main__Providers__General__group.html)
 
 `endpoint-provider` and `query-provider` are jagger components that provide sources, where jagger can take **queries** and **endpoints**
 
@@ -98,7 +98,7 @@ Example of providers -
 
 ###Query distributor
 
-Details: [Distributors main page](http://griddynamics.github.io/jagger/group__Main__Distributors__General__group.html)
+Details: [Distributors main page](http://griddynamics.github.io/jagger/doc/group__Main__Distributors__General__group.html)
 
 Query distributor is an object, that provides an algorithm how to distribute queries by endpoints. Possible types of query-distributor :
 
