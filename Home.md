@@ -37,12 +37,12 @@
 * [Jagger webclient](https://github.com/griddynamics/jagger/wiki/Jagger-webclient-summary)
 
 ### Custom components
-* [Custom component](http://griddynamics.github.io/jagger/index.html)
-* [Custom invoker](http://griddynamics.github.io/jagger/group__Main__HowToCustomizeInvokers__group.html)
-* [Custom endpoint and query providers](http://griddynamics.github.io/jagger/group__Main__HowToCustomizeProviders__group.html)
-* [Custom query-distributors](http://griddynamics.github.io/jagger/group__Main__HowToCustomizeDistributors__group.html)
-* [Custom information collectors](http://griddynamics.github.io/jagger/group__Main__HowToCustomizeCollectors__group.html)
-* [Custom listeners](http://griddynamics.github.io/jagger/group__Main__HowToCustomizeListeners__group.html)
+* [Custom component](http://griddynamics.github.io/jagger/doc/index.html)
+* [Custom invoker](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeInvokers__group.html)
+* [Custom endpoint and query providers](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeProviders__group.html)
+* [Custom query-distributors](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeDistributors__group.html)
+* [Custom information collectors](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeCollectors__group.html)
+* [Custom listeners](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeListeners__group.html)
 
 
 ### Profiling
