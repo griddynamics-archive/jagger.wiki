@@ -51,9 +51,9 @@ Examples :
 ```
     <!-- 1000 invokes with five threads. Delay between invokes - 500ms -->
     <load xsi:type="load-invocation" exactcount="1000" threads="5" delay="500"/>  
-    <!-- 1 invoke with single threads repeating every 15 minutes -->
+    <!-- 1 invoke with single thread repeating every 15 minutes -->
     <load xsi:type="load-invocation" exactcount="1" threads="1" period="15m"/> 
-    <!-- 100 invoke with five threads repeating every 30 seconds. Delay between invokes - 100ms -->
+    <!-- 100 invokes with five threads repeating every 30 seconds. Delay between invokes - 100ms -->
     <load xsi:type="load-invocation" exactcount="100" threads="5" delay="100" period="30s"/>    
 ```
 **Note:** When load type `load-invocation` is applied, Jagger creates number of threads equals to `threads` and distributes number of invocations equals to `exactcount` for all threads at the very beginning of the test. 
