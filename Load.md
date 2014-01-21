@@ -46,11 +46,14 @@ Example:
 
 * `load-invocation` 
 This type of load provides an exact number of invocations. Attribute `exactcount` says - how much invocations jagger have to execute, attribute `threads` - how much threads jagger will use. `delay` is a time(milliseconds) between invocations. By default it equals 0. 
-**Since version 1.2.3:** When optional attribute `period` is set, load will be repeated periodically. Period value should be greater than one second. If not set jagger creates load single time. 
+**Since version 1.2.3:** When optional attribute `period` is set, load will be repeated periodically. Period value should be greater than one second. If set, 'exactcount' number of invokes will be repeated every 'period'. If not set jagger creates load with 'exactcount' of invokes single time. 
 Examples :
 ```
+    <!-- 1000 invokes with five threads. Delay between invokes - 500ms -->
     <load xsi:type="load-invocation" exactcount="1000" threads="5" delay="500"/>  
+    <!-- 1 invoke with single threads repeating every 15 minutes -->
     <load xsi:type="load-invocation" exactcount="1" threads="1" period="15m"/> 
+    <!-- 100 invoke with five threads repeating every 30 seconds. Delay between invokes - 100ms -->
     <load xsi:type="load-invocation" exactcount="100" threads="5" delay="100" period="30s"/>    
 ```
 **Note:** When load type `load-invocation` is applied, Jagger creates number of threads equals to `threads` and distributes number of invocations equals to `exactcount` for all threads at the very beginning of the test. 
