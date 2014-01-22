@@ -11,7 +11,7 @@ I will show you how to launch jagger web client with [Apache Tomcat](http://tomc
 Download jagger war file from the next link - 
 
 ```
-https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/webclient/1.2.2/webclient-1.2.2.war
+https://nexus.griddynamics.net/nexus/content/repositories/public/com/griddynamics/jagger/webclient/1.2.3/webclient-1.2.3.war
 ```
 
 >! Note: Latest version number you can find in [Release notes](https://github.com/griddynamics/jagger/wiki/Jagger-Release-Notes#jagger-release-notes)
