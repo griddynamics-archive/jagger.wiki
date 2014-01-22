@@ -35,6 +35,7 @@
 + JFG-526 - If total value in DiagnosticResultEntity table is NULL , WebUI throws exception
 
 # Previous releases
++ [Release 1.2.2](https://github.com/griddynamics/jagger/wiki/Release-1.2.2)
 + [Release 1.2.1](https://github.com/griddynamics/jagger/wiki/Release-1.2.1)
 + [Release 1.2.0](https://github.com/griddynamics/jagger/wiki/Release-1.2.0)
 + [Release 1.1.3](https://github.com/griddynamics/jagger/wiki/Release-1.1.3)
