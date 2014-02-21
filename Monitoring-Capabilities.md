@@ -22,7 +22,7 @@ Current implementation uses [Sigar](http://www.hyperic.com/products/sigar) for s
 6. goto 2.
 
 ## Monitoring configuration
-To start Agent `chassis.coordination.http.url` should be set in `agent.properties` file, or with *-D* option while launching monitoring agent. *chassis.coordination.http.url* points to **HTTP_COORDINATION_SERVER**. You can set name of agent in  property `agent.name` (that name will be shown in the report)
+To start Agent `chassis.coordination.http.url` should be set with *-D* option while launching monitoring agent. *chassis.coordination.http.url* points to **HTTP_COORDINATION_SERVER**. You can set name of agent in  property `agent.name` (that name will be shown in the report)
 ```bash
 chassis.coordination.http.url=http://192.168.56.1:8089
 agent.name=someAgentOnSUT    
@@ -40,10 +40,10 @@ Sigar doesn't need any configuration. It analyzes whole localhost resources (irr
 
 ## JMX monitoring configuration.
 
-1. To enable *SUT* monitoring via *JMX* set `jmx.enabled=true` and add opened jmx service (services) to `jmx.services` in `agent.properties` file, or with *-D* option while launching monitoring agent.
+1. To enable *SUT* monitoring via *JMX* set `jmx.enabled=true` and add opened jmx service (services) to `jmx.services` with *-D* option while launching monitoring agent.
 ```bash
-./start_agent.sh -Dchassis.coordination.http.url=http://Http_Coordination_Server:8089 
-    -Djmx.enabled=true -Djmx.services=localhost:9885,localhost:9875
+./start_agent.sh -Dchassis.coordination.http.url=http://192.168.56.1:8089 
+    -Djmx.enabled=true -Djmx.services=localhost:9885,localhost:9875 -Dagent.name=someAgentOnSUT
 ```
  >> Also you can define name for every service, like:
 
@@ -55,13 +55,7 @@ Sigar doesn't need any configuration. It analyzes whole localhost resources (irr
     -Dcom.sun.management.jmxremote.authenticate=false
 ```
 
-3. Monitoring agent could be launched from command line:
-```bash
-java -classpath "./modules/chassis/*:./modules/diagnostics/*:./lib/*:./configuration/boot/" 
-    -Djava.library.path=./lib/native com.griddynamics.jagger.agent.AgentStarter
-```
-
-Since Jagger 1.2.1 is possible to define custom jmx metrics:
+3. Since Jagger 1.2.1 is possible to define custom jmx metrics:
 
 ``` xml
 <configuration ...>
