@@ -85,15 +85,15 @@ Sigar doesn't need any configuration. It analyzes whole localhost resources (irr
 
 With this configuration in the report will be created plot for group 'OperatingSystemGroup' with values of attributes 'MaxFileDescriptorCount' and 'OpenFileDescriptorCount' from MBean object 'java.lang:type=OperatingSystem'  
 
-## JMX monitoring configuration for JBoss 7.
+## JMX monitoring configuration for JBoss 6 and later.
 
-Following section is important if you want to monitor application running with JBoss AS 7 server. Section is describing feature available starting from **Jagger 1.2.4**
+Following section is important if you want to monitor application running with JBoss 6 server or later version. Section is describing feature available starting from **Jagger 1.2.4**
 
 Some day JBoss Application Server decided to introduce it's own JMX. Starting from that time it became tricky to connect to JBoss JMX MBeanServer from normal JConsole. Jagger agents faced same problem. 
 
-Below is example how to monitor application running with JBoss AS 7.1 by Jagger agent. 
+Below is example how to monitor application running with JBoss EAP 6.0.0 by Jagger agent. 
 
-1.First your project will require new dependencies in pom.xml file:
+1.First your project will require new dependencies in pom.xml file. Dependencies below are for JBoss 6.0. Other JBoss versions will require other versions of libraries. Smile
 ```
 <dependency>
   <groupId>org.jboss.remotingjmx</groupId>
