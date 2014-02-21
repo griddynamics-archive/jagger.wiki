@@ -40,7 +40,7 @@ Sigar doesn't need any configuration. It analyzes whole localhost resources (irr
 
 ## JMX monitoring configuration.
 
-1. To enable *SUT* monitoring via *JMX* set `jmx.enabled=true` and add opened jmx service (services) to `jmx.services` with *-D* option while launching monitoring agent.
+1.To enable *SUT* monitoring via *JMX* set `jmx.enabled=true` and add opened jmx service (services) to `jmx.services` with *-D* option while launching monitoring agent.
 ```bash
 ./start_agent.sh -Dchassis.coordination.http.url=http://192.168.56.1:8089 
     -Djmx.enabled=true -Djmx.services=localhost:9885,localhost:9875 -Dagent.name=someAgentOnSUT
@@ -57,13 +57,13 @@ Sigar doesn't need any configuration. It analyzes whole localhost resources (irr
 
  >> -Djmx.services=localhost:9885{tomcat},localhost:9875{jetty}
 
-2. To open *JMX* port during *SUT* start add properties to application server start script:
+2.To open *JMX* port during *SUT* start add properties to application server start script:
 ```bash
 -Dcom.sun.management.jmxremote.port=9870 -Dcom.sun.management.jmxremote.ssl=false
     -Dcom.sun.management.jmxremote.authenticate=false
 ```
 
-3. Since Jagger 1.2.1 is possible to define custom jmx metrics:
+3.Since Jagger 1.2.1 is possible to define custom jmx metrics:
 
 ``` xml
 <configuration ...>
@@ -85,7 +85,41 @@ Sigar doesn't need any configuration. It analyzes whole localhost resources (irr
 
 With this configuration in the report will be created plot for group 'OperatingSystemGroup' with values of attributes 'MaxFileDescriptorCount' and 'OpenFileDescriptorCount' from MBean object 'java.lang:type=OperatingSystem'  
 
+## JMX monitoring configuration for JBoss 7.
 
+Following section is important if you want to monitor application running with JBoss AS 7 server. Section is describing feature available starting from **Jagger 1.2.4**
+
+Some day JBoss Application Server decided to introduce it's own JMX. Starting from that time it became tricky to connect to JBoss JMX MBeanServer from normal JConsole. Jagger agents faced same problem. 
+
+Below is example how to monitor application running with JBoss AS 7.1 by Jagger agent. 
+
+1.First your project will require new dependencies in pom.xml file:
+```
+<dependency>
+  <groupId>org.jboss.remotingjmx</groupId>
+  <artifactId>remoting-jmx</artifactId>
+  <version>1.0.3.Final</version>
+</dependency>
+<dependency>
+  <groupId>org.jboss.remoting3</groupId>
+  <artifactId>jboss-remoting</artifactId>
+  <version>3.2.8.GA</version>
+</dependency>
+```
+
+2.Second during agent start you will require to set new property to specify JBoss specific JMX service URL
+```bash
+./start_agent.sh -Dchassis.coordination.http.url=http://192.168.56.1:8089 
+    -Djmx.enabled=true -Djmx.url.format=service:jmx:remoting-jmx://%s 
+    -Djmx.services=localhost:9885 -Dagent.name=someAgentOnSUT
+```
+`jmx.url.format` - new property available since Jagger **1.2.4** - JMX service URL format for JBoss
+
+More reading:
+
+[JBoss Using jconsole to connect to JMX on AS7](https://community.jboss.org/wiki/UsingJconsoleToConnectToJMXOnAS7)
+
+[JBoss JMX subsystem configuration](https://docs.jboss.org/author/display/AS71/JMX+subsystem+configuration)
 
 ## Add monitoring to tests.
 You can monitor `test-group` components. Just add attribute value `monitoringEnabled`=true. Example - 
