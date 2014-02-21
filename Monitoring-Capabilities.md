@@ -45,6 +45,14 @@ Sigar doesn't need any configuration. It analyzes whole localhost resources (irr
 ./start_agent.sh -Dchassis.coordination.http.url=http://192.168.56.1:8089 
     -Djmx.enabled=true -Djmx.services=localhost:9885,localhost:9875 -Dagent.name=someAgentOnSUT
 ```
+`chassis.coordination.http.url` - URL of Jagger **COORDINATION_SERVER** node
+
+`jmx.enabled` - flag to enable JMX monitoring
+
+`jmx.services` - host:port of JMX service
+
+`agent.name` - name of agent. Will be displayed in all reports
+
  >> Also you can define name for every service, like:
 
  >> -Djmx.services=localhost:9885{tomcat},localhost:9875{jetty}
