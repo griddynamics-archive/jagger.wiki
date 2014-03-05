@@ -106,7 +106,7 @@ chassis.storage.hibernate.batch_size=50
 
 ###### Conditions
 
-*chassis.conditions.monitoring.enable* - switch for manage agent count control , aggregeting information from monitoring. *true* value means, that Master Node awaits agents in count of *chassis.conditions.min.agents.count* property value.
+*chassis.conditions.monitoring.enable* - switch for manage agent count control , aggregating information from monitoring. *true* value means, that Master Node awaits agents in count of *chassis.conditions.min.agents.count* property value.
 
 *chassis.conditions.min.kernels.count* - number of Kernels required for configuration.
 
