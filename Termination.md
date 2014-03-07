@@ -1,7 +1,7 @@
 # Termination
 
 Termination describes how long load will be executed. Termination can be configured by element `termination`.
-Thera are some types of termination - 
+There are some types of termination - 
 
 * `termination-duration` 
 Use this termination, when you would like to execute your load within a certain time.
