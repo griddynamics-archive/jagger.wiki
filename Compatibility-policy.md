@@ -10,4 +10,4 @@ Example of minor change: change in interface from `public interface MetricAggr
 Example of major change: termination of support of some configuration for our instrument
 
 ## Forward compatibility
-While we are trying to keep forward compatibility as well we don't guaranty it at all. That means f.e. old versions of our Web client will be not able to show metrics data produced by new version of Jagger.
+While we are trying to keep forward compatibility as well, we don't guaranty it at all. That means f.e. old versions of our Web client will be not able to show metrics data produced by new version of Jagger.
