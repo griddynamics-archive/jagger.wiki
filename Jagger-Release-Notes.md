@@ -1,4 +1,6 @@
 # Jagger release notes
+[Our compatibility policy](Compatibility policy)
+
 ## Jagger 1.2.3 Release Notes
 22nd January 2014
 
