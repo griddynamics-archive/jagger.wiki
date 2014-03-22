@@ -7,7 +7,7 @@ However we keep our right to introduce incompatible changes and move forward. If
 
 Example of minor change: change in interface from `public interface MetricAggregator` to `public interface MetricAggregator <C extends Number>` that occured between versions 1.2.1 and 1.2.2.
 
-Example of major change: termination of support of some configuration of our instrument
+Example of major change: termination of support of some configuration for our instrument
 
 ## Forward compatibility
 While we are trying to keep forward compatibility as well we don't guaranty it at all. That means f.e. old versions of our Web client will be not able to show metrics data produced by new version of Jagger.
