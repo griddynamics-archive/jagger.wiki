@@ -38,7 +38,7 @@
 * [Jagger webclient](https://github.com/griddynamics/jagger/wiki/Jagger-webclient-summary)
 
 ### Custom components
-* [Custom component](http://griddynamics.github.io/jagger/doc/index.html)
+* [Custom component](http://griddynamics.github.io/jagger/doc/group__Main__Custom__Components__group.html)
 * [Custom invoker](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeInvokers__group.html)
 * [Custom endpoint and query providers](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeProviders__group.html)
 * [Custom query-distributors](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeDistributors__group.html)
