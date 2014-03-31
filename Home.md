@@ -35,7 +35,7 @@
 
 ### Reporting
 * [[Generated reports]]
-* [Jagger webclient](https://github.com/griddynamics/jagger/wiki/Jagger-webclient-summary)
+* [Jagger webclient](http://griddynamics.github.io/jagger/doc/WebUiMain.html)
 
 ### Custom components
 * [Custom component](http://griddynamics.github.io/jagger/doc/group__Main__Custom__Components__group.html)
