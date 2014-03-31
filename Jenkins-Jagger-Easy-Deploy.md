@@ -37,7 +37,7 @@ Not filled field means that default properties will be used.
 
 ![additional properties](https://lh3.googleusercontent.com/-N77gHFPXIKs/UUMPbn-p43I/AAAAAAAAAEY/DKveFbw3Zfs/s873/11111_additionalPropertiesExample.png)
 
-`Additional Environment Properties` can be determined. Some [[Configuration properties]] could be overwritten here.
+`Additional Environment Properties` can be determined. Some [configuration properties](http://griddynamics.github.io/jagger/doc/group__Main__Properties__group.html) could be overwritten here.
 
 KEY=VALUE structure 
 
