@@ -44,6 +44,7 @@
 * [Custom query-distributors](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeDistributors__group.html)
 * [Custom information collectors](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeCollectors__group.html)
 * [Custom listeners](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeListeners__group.html)
+* [Custom aggregators](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeAggregators__group.html)
 
 
 ### Profiling
