@@ -28,7 +28,7 @@ The structure of your test-suite must looks like this -
 
 ![project structure](http://img-fotki.yandex.ru/get/6433/54759517.0/0_afa2f_d5ada1ad_L.png)
 
-There are [jagger properties](Configuration-properties) in folder `profiles/basic`, [[configuration files]] in folder `suite` and [custom components](Custom component) in package `com.griddynamics.jagger`.
+There are [jagger properties](http://griddynamics.github.io/jagger/doc/group__Main__Properties__group.html) in folder `profiles/basic`, [[configuration files]] in folder `suite` and [custom components](Custom component) in package `com.griddynamics.jagger`.
 
 ## Run jagger test-suite 
 
