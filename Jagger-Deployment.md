@@ -117,7 +117,7 @@ Typical `environment.properties` file for **MASTER** role:
     chassis.conditions.min.kernels.count=2
     
 Make your own profiles, and launch Jagger with it.
-> [more about configuration properties](https://github.com/griddynamics/jagger/wiki/Configuration-properties)
+> [more about configuration properties](http://griddynamics.github.io/jagger/doc/group__Main__Properties__group.html)
 
 Typical scenario of launching Jagger in a distributed mode:
 
