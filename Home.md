@@ -21,7 +21,7 @@
 
 ## User Documentation
 ### Configuration
-* [Properties](https://github.com/griddynamics/jagger/wiki/Configuration-properties)
+* [Properties](http://griddynamics.github.io/jagger/doc/group__Main__Properties__group.html)
 * [[Configuration files]]
 
 ### Workload
