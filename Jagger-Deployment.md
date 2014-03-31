@@ -44,7 +44,7 @@ Local profile location is `JAGGER_HOME/profiles/local`. That directory contains 
 
 ### External RDBMS for Storing Test Results
 
-Jagger can store final results in its own embedded database or in external database. The last alternative slightly complicates deployment (you need to deploy and configure standalone RDBMS like mentioned below), but gives you possibility to browse test results with [Jagger Web Client](Jagger webclient summary).
+Jagger can store final results in its own embedded database or in external database. The last alternative slightly complicates deployment (you need to deploy and configure standalone RDBMS like mentioned below), but gives you possibility to browse test results with [Jagger Web Client](http://griddynamics.github.io/jagger/doc/WebUiMain.html).
 
 To make Jagger use external database the next properties should be overridden in profile's `environment.properties` file:
 
