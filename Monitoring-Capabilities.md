@@ -22,11 +22,18 @@ Current implementation uses [Sigar](http://www.hyperic.com/products/sigar) for s
 6. goto 2.
 
 ## Monitoring configuration
-To start Agent `chassis.coordination.http.url` should be set with *-D* option while launching monitoring agent. *chassis.coordination.http.url* points to **HTTP_COORDINATION_SERVER**. You can set name of agent in  property `agent.name` (that name will be shown in the report)
+To start **AGENT** run:
 ```bash
-chassis.coordination.http.url=http://192.168.56.1:8089
-agent.name=someAgentOnSUT    
+./start_agent.sh -Dchassis.coordination.http.url=http://192.168.56.1:8089 -Djmx.enabled=false 
+-Dagent.name=someAgentOnSUT
 ```
+`chassis.coordination.http.url` - URL of Jagger **COORDINATION_SERVER** node
+
+`jmx.enabled` - flag to enable JMX monitoring
+
+`agent.name` - name of agent. Will be displayed in all reports
+
+[all agent properties](http://griddynamics.github.io/jagger/doc/AgentProperties.html)
 
 To make **MASTER** wait for agent(s) set properties in corresponding `environment.properties`
 ```bash
@@ -35,33 +42,38 @@ chassis.conditions.min.agents.count=2
 ```
 Polling interval (how often **KERNEL** sends commands to monitoring agent) could be configured with property `chassis.monitoring.pollinginterval`. Default value (value defined in `default.environment.properties`) is 2000 milliseconds.
 
+[all master properties](http://griddynamics.github.io/jagger/doc/group__Main__Properties__group.html)
+
 ## Sigar configuration.
-Sigar doesn't need any configuration. It analyzes whole localhost resources (irrespective how many processes except SUT are launched there).
+Sigar library is used by agents to monitor SUT resources utilization (CPU, network, disk io, etc). Sigar doesn't need any configuration. It analyzes whole localhost resources (irrespective how many processes except SUT are launched there).
 
 ## JMX monitoring configuration.
+JMX connection is used by agent to monitor SUP JVM resources (heap memory, garbage collection, custom parameters).
 
 1.To enable *SUT* monitoring via *JMX* set `jmx.enabled=true` and add opened jmx service (services) to `jmx.services` with *-D* option while launching monitoring agent.
 ```bash
 ./start_agent.sh -Dchassis.coordination.http.url=http://192.168.56.1:8089 
     -Djmx.enabled=true -Djmx.services=localhost:9885,localhost:9875 -Dagent.name=someAgentOnSUT
 ```
-`chassis.coordination.http.url` - URL of Jagger **COORDINATION_SERVER** node
-
 `jmx.enabled` - flag to enable JMX monitoring
 
 `jmx.services` - host:port of JMX service
-
-`agent.name` - name of agent. Will be displayed in all reports
 
  >> Also you can define name for every service, like:
 
  >> -Djmx.services=localhost:9885{tomcat},localhost:9875{jetty}
 
+[all agent properties](http://griddynamics.github.io/jagger/doc/AgentProperties.html)
+
 2.To open *JMX* port during *SUT* start add properties to application server start script:
 ```bash
--Dcom.sun.management.jmxremote.port=9870 -Dcom.sun.management.jmxremote.ssl=false
-    -Dcom.sun.management.jmxremote.authenticate=false
+-Dcom.sun.management.jmxremote
+-Dcom.sun.management.jmxremote.port=9870
+-Dcom.sun.management.jmxremote.ssl=false
+-Dcom.sun.management.jmxremote.authenticate=false
+-Djava.rmi.server.hostname=192.168.1.1
 ```
+last property - IP of SUT host
 
 3.Since Jagger 1.2.1 is possible to define custom jmx metrics:
 
