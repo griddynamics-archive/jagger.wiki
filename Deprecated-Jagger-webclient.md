@@ -1,5 +1,7 @@
 # Jagger web client
 
+[Actual documentation version](http://griddynamics.github.io/jagger/doc/WebUiMain.html)
+
 To see jagger results you can use jagger webclient.
 
 ![Webclient face](http://img-fotki.yandex.ru/get/5625/54759517.0/0_b30a4_40bf714f_XL.png)
