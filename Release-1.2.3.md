@@ -42,3 +42,9 @@
  + JFG-406 - Long comments are not shown correctly in pdf report
  + JFG-576 - Jenking plugin docu and download links are out of date
  + JFG-581 - Unordered list of metrics in the Details of Summary of Webclient
+
+# Previous releases
++ [Release 1.2.2](https://github.com/griddynamics/jagger/wiki/Release-1.2.2)
++ [Release 1.2.1](https://github.com/griddynamics/jagger/wiki/Release-1.2.1)
++ [Release 1.2.0](https://github.com/griddynamics/jagger/wiki/Release-1.2.0)
++ [Release 1.1.3](https://github.com/griddynamics/jagger/wiki/Release-1.1.3)
