@@ -1,50 +1,41 @@
 # Jagger release notes
 [Our compatibility policy](Compatibility policy)
 
-## Jagger 1.2.3 Release Notes
-22nd January 2014
+## Jagger 1.2.4 Release Notes
+7th April 2014
 
-[Release 1.2.3 presentation](https://drive.google.com/file/d/0Bx47TRb7Nm4DaFdnRzYzZ1lRWUU/edit?usp=sharing)
+[Release 1.2.4 presentation](https://drive.google.com/file/d/0Bx47TRb7Nm4DRmYwQi1vSGdXcUU/edit?usp=sharing)
 ![](https://drive.google.com/uc?export=download&id=0Bx47TRb7Nm4Da0ZFMlEtV2Z2VFE)
 
 ### What's new:
- + JFG-397 - New session comment which can be assigned during the testing or after it
- + JFG-423 - After test metrics collector with MetricService
- + JFG-510 - Merge Tests & Metric fields to single tree in WebUI
- + JFG-522 - Insert "Duration" column to log message
- + JFG-535 - Implement test group listner
- + JFG-536 - Implement test suite listener
- + JFG-540 - Implement MetricService
- + JFG-544 - Possibility to execute user code during Jagger launching to verify correct setup
- + JFG-569 - Implement test listener
- + JFG-563 - Add a property to turn off the profiler
- + JFG-571 - Create docu for listners (test-listners, test-group-listners, test-suite-listeners)
- + JFG-583 - New load type to provide periodic load
- + JFG-587 - New setup to aggregate points for plots (by interval)
+ + JFG-518 - Display not matched tests in Web UI
+ + JFG-575 - Display information about jagger nodes environment (OS, CPU core number, Java version, etc)
+ + JFG-577 - Possibility to mark sessions invalid in WebUI
+ + JFG-579 - Filter sessions by tags in WebUI
+ + JFG-632 - JMX connection for JBoss 6
+ + JFG-634 - Support metrics for test groups
+ + JFG-658 - Add CPU wait time to CPU utilization plot
 
 ### Improvements:
- + JFG-307 - Adopt jagger to work on Windows OS
- + JFG-385 - Should be possible to select servers to display monitored parameters
- + JFG-435 - In case of timeout exception - display name of the property responsible for timing setup that failed
- + JFG-484 - Allow to access endpoint in random order
- + JFG-487 - Remove ID's list from each graph title in trends
- + JFG-511 - Delete JAGGER field, delete Main tab, display WebUI version number in page title
- + JFG-512 - Create "Select All / Deselect all" button in tree view in WebUI
- + JFG-514 - Delete old PDF view from Summary page. Always display in table format
- + JFG-516 - Add possibility to control summary and plots separately, but from same tree view
- + JFG-525 - Remove total duration from summary in WebUI
- + JFG-530 - Improve docu for custom distributors, providers
- + JFG-543 - Remove all temporary data (f.e. metric aggregators binary data) from result DB
- + JFG-550 - Remove non-existing repository from Jagger pom.xml
- + JFG-565 - Clean xsd schema
- + JFG-570 - Add inheritance to test element
- + JFG-572 - Session-comparators baselineId attribute is overriding environment property chassis.engine.e1.reporting.session.comparison.baseline.session.id
- + JFG-580 - Remove unused indexs in MonitoringStatistics table in DB
+ + JFG-383 - user comment for each session from Web UI
+ + JFG-470 - Improve documentation of Jagger properties file
+ + JFG-578 - Invocation listener with JaggerServices(MetricService, SessionInfoService) support
+ + JFG-582 - Test data aggregation and writing to DB takes too much time
+ + JFG-584 - When opened by hyperlink session tree shows first sessions instead of selected sessions
+ + JFG-598 - Do not use explicit Maven repositories in POM
+ + JFG-600 - Move aggregated value to the center of time interval where it was aggregated for all plots
+ + JFG-604 - Create test case for Jagger WebUI performance
+ + JFG-605 - Save all monitored parameters as metrics
+ + JFG-672 - Improve fetching of monitoring plot data
 
 ### Bug fixes:
- + JFG-406 - Long comments are not shown correctly in pdf report
- + JFG-576 - Jenking plugin docu and download links are out of date
- + JFG-581 - Unordered list of metrics in the Details of Summary of Webclient
+ + JFG-542 - Strange behavior Jagger if nodes monitored by JMX have long GC
+ + JFG-545 - Infinite Sleep Loop During Report Creation
+ + JFG-602 - WebUI is loading tree view very long time - several minutes
+ + JFG-609 - Improvement of Web Ui performance
+ + JFG-647 - ${report.session.comment} must be a default session comment value( in SessionMetaDataStorage)
+ + JFG-666 - report size increased dramatically with changing version from 1.2.2 to 1.2.4-m4
+
 
 # Previous releases
 + [Release 1.2.2](https://github.com/griddynamics/jagger/wiki/Release-1.2.2)
