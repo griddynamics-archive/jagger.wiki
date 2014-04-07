@@ -1,3 +1,6 @@
+[Actual documentation version](http://griddynamics.github.io/jagger/doc/WebUiMain.html)
+
+
 This is an example of launching Web Client with stand alone properties file using [Apache Tomcat](http://tomcat.apache.org/).
 We recommend to use stand alone property file to store setup of DB connection. It will simplify updating of Web Client to new versions.
 
@@ -48,5 +51,4 @@ __________________
 
 [[Jagger webclient]]
    
-
 
