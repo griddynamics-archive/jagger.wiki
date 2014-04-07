@@ -38,6 +38,7 @@
 
 
 # Previous releases
++ [Release 1.2.3](https://github.com/griddynamics/jagger/wiki/Release-1.2.3)
 + [Release 1.2.2](https://github.com/griddynamics/jagger/wiki/Release-1.2.2)
 + [Release 1.2.1](https://github.com/griddynamics/jagger/wiki/Release-1.2.1)
 + [Release 1.2.0](https://github.com/griddynamics/jagger/wiki/Release-1.2.0)
