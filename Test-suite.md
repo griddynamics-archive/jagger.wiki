@@ -51,7 +51,7 @@ Every `test` component can be configured by [[load]], [[termination]] and [[test
 You can turn on or off [[monitoring]] for certain `test-group` component.
 
 ### Starting from Jagger version 1.2.3
-it is possible to add listeners to `test suite` and some of its components like in example below. Listeners will be triggered by some events like (start/run/stop). More detailed information you can find here: [listeners](http://griddynamics.github.io/jagger/doc/group__Main__Listeners__General__group.html.html)
+it is possible to add listeners to `test suite` and some of its components like in example below. Listeners will be triggered by some events like (start/run/stop). More detailed information you can find here: [listeners](http://griddynamics.github.io/jagger/doc/group__Main__Listeners__General__group.html)
 
 ```
 <test-suite>
