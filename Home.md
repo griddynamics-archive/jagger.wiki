@@ -31,7 +31,7 @@
 * [[Test description]]
 
 ### Monitoring
-* [[Monitoring Capabilities]]
+* [Monitoring capabilities](http://griddynamics.github.io/jagger/doc/MonitoringMain.html)
 
 ### Reporting
 * [[Generated reports]]
