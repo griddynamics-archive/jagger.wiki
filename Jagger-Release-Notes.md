@@ -1,43 +1,46 @@
 # Jagger release notes
 [Our compatibility policy](Compatibility policy)
 
-## Jagger 1.2.4 Release Notes
-7th April 2014
+## Jagger 1.2.5 Release Notes
+9th July 2014
 
-[Release 1.2.4 presentation](https://drive.google.com/file/d/0Bx47TRb7Nm4DRmYwQi1vSGdXcUU/edit?usp=sharing)
+[Release 1.2.5 presentation](https://drive.google.com/file/d/0Bx47TRb7Nm4DNUNGa0Q1UkNwaWs/edit?usp=sharing)
 ![](https://drive.google.com/uc?export=download&id=0Bx47TRb7Nm4Da0ZFMlEtV2Z2VFE)
 
 ### What's new:
- + JFG-518 - Display not matched tests in Web UI
- + JFG-575 - Display information about jagger nodes environment (OS, CPU core number, Java version, etc)
- + JFG-577 - Possibility to mark sessions invalid in WebUI
- + JFG-579 - Filter sessions by tags in WebUI
- + JFG-632 - JMX connection for JBoss 6
- + JFG-634 - Support metrics for test groups
- + JFG-658 - Add CPU wait time to CPU utilization plot
+    * [JFG-235] - Zoom/pan through all common plots in WebUI
+    * [JFG-236] - Add facility to return to original scale and pan for plots in WebUI
+    * [JFG-238] - Turn on/off separate plots in WebUI
+    * [JFG-244] - One color for same metrics in WebUI throughout all user interaction
+    * [JFG-335] - Create "Save to * " button in WebUI
+    * [JFG-497] - Universal way to make decision based on limits per metric
+    * [JFG-524] - New features for metrics: normalization vs time, define number of points per metric
+    * [JFG-592] - New DataService to access measurement results from custome code
+    * [JFG-764] - Implement timeout for JMX connection for agent
+    * [JFG-767] - Create package for CSV export. Implement exporting of plots to CSV in Web UI
+    * [JFG-769] - Connect scroll bar for different plots in WebUI
+    * [JFG-784] - Display plots legend as tree and add possibility to collapse it
+    * [JFG-788] - Jagger Agent should expose JVM Thread-count metric
 
 ### Improvements:
- + JFG-383 - user comment for each session from Web UI
- + JFG-470 - Improve documentation of Jagger properties file
- + JFG-578 - Invocation listener with JaggerServices(MetricService, SessionInfoService) support
- + JFG-582 - Test data aggregation and writing to DB takes too much time
- + JFG-584 - When opened by hyperlink session tree shows first sessions instead of selected sessions
- + JFG-598 - Do not use explicit Maven repositories in POM
- + JFG-600 - Move aggregated value to the center of time interval where it was aggregated for all plots
- + JFG-604 - Create test case for Jagger WebUI performance
- + JFG-605 - Save all monitored parameters as metrics
- + JFG-672 - Improve fetching of monitoring plot data
+    * [JFG-419] - Separate Jagger properties and test properties
+    * [JFG-685] - Make more readable exception message when custom validator returns false
+    * [JFG-708] - Add delay parameter for load type "load-user-group"
 
 ### Bug fixes:
- + JFG-542 - Strange behavior Jagger if nodes monitored by JMX have long GC
- + JFG-545 - Infinite Sleep Loop During Report Creation
- + JFG-602 - WebUI is loading tree view very long time - several minutes
- + JFG-609 - Improvement of Web Ui performance
- + JFG-647 - ${report.session.comment} must be a default session comment value( in SessionMetaDataStorage)
- + JFG-666 - report size increased dramatically with changing version from 1.2.2 to 1.2.4-m4
+    * [JFG-306] - Division by zero while calculating delay
+    * [JFG-436] - Can't find webUI logs
+    * [JFG-523] - Strange time scale in WebUI
+    * [JFG-644] - Part of graph is closed by legend 
+    * [JFG-656] - A few instances of Jagger can't use one database
+    * [JFG-668] - Jagger crashed with execption java.lang.ArithmeticException: Non-terminating decimal expansion
+    * [JFG-669] - NPE when not all config params specified
+    * [JFG-748] - start_agent.bat incorrect quote position
+    * [JFG-772] - Plots in WebUI are not showing negative values. Y minimum is set to 0
 
 
 # Previous releases
++ [Release 1.2.4](https://github.com/griddynamics/jagger/wiki/Release-1.2.4)
 + [Release 1.2.3](https://github.com/griddynamics/jagger/wiki/Release-1.2.3)
 + [Release 1.2.2](https://github.com/griddynamics/jagger/wiki/Release-1.2.2)
 + [Release 1.2.1](https://github.com/griddynamics/jagger/wiki/Release-1.2.1)
