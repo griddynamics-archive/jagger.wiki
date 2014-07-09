@@ -34,6 +34,7 @@
 * [Monitoring capabilities](http://griddynamics.github.io/jagger/doc/MonitoringMain.html)
 
 ### Reporting
+* [Decision making](http://griddynamics.github.io/jagger/doc/group__Main__Decision__Maker__General__group.html)
 * [[Generated reports]]
 * [Jagger webclient](http://griddynamics.github.io/jagger/doc/WebUiMain.html)
 
