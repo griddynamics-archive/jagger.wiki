@@ -23,7 +23,9 @@ Requirements for jagger-servers:
 
 ## Jagger Session Comparison
 
-During test run Jagger is controlling if session is running without errors and providing status on session end. It is also possible to compare session results with baseline and take decision if results are acceptable. Both session status and decision of comparison are saved in XML file. Jagger Session Comparison step can process XML file and
+During test run Jagger is controlling if session is running without errors and providing status on session end. It is also possible to compare session results with baseline and take decision if results are acceptable. You can read more about [decision making](http://griddynamics.github.io/jagger/doc/group__Main__Decision__Maker__General__group.html)
+
+Both session status and decision of comparison are saved in XML file. Jagger Session Comparison step can process XML file and
 * Check session status. 
 * Check comparison decision.
 
