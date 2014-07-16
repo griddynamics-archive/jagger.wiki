@@ -5,7 +5,6 @@
 * [Jagger Business Presentation](https://jagger.griddynamics.net/resources/jagger-2013-business_v_1.1.3.pptx)
 * [Jagger Site](https://jagger.griddynamics.net)
 * [[Jagger Mission]]
-* [Jagger RoadMap](https://docs.google.com/spreadsheet/ccc?key=0Ah47TRb7Nm4DdGhVVlFhTjRqQkk5QTBWUVptMW9Rcmc&usp=sharing)
 * [[License]]
 * [[Thanks to]]
 
