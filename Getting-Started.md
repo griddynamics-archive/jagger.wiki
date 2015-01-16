@@ -47,7 +47,7 @@ If your build was succesful, go to the folder - `/target/{artifactdId}-{version}
 
 > **!Note** - don't forget to change permissions for .sh script.
 
-Where `start.sh` is a launch script and `profiles/basic/environment.properties` is a [[configuration properties]] how to launch jagger.
+Where `start.sh` is a launch script and `profiles/basic/environment.properties` is a file with [jagger properties](http://griddynamics.github.io/jagger/doc/group__Main__Properties__group.html).
 
 ### 3 Step - Jagger results
 All results jagger write to [database](Jagger-Databases) and to [report](Reporting), which you can find in current folder.
