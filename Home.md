@@ -1,5 +1,7 @@
 # Documentation 
 
+Jagger is a free application suite for continuous performance testing. And we are alive :)
+
 ## Common Information
 * [[Jagger Release Notes]]
 * [Jagger Business Presentation](https://jagger.griddynamics.net/resources/jagger-2013-business_v_1.1.3.pptx)
