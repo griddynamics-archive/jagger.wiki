@@ -52,6 +52,9 @@ Jagger is a free application suite for continuous performance testing. And we ar
 ### Profiling
 
 ## Jagger Development
+### Design Overview
+* [[Structure, Test flow overview]]
+
 ### Database
 * [[DB schema]]
 * HDFS
