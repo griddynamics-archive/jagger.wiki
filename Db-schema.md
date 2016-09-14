@@ -18,11 +18,11 @@ Below you can find diagram with entities which are used to store test data into 
 
 DB API, implemented with **DatabaseService** provides ability to fetch all information about test execution.
 
-### Dto objects contains all information
+### Dto objects contain all information
 
 ![DTO objects](http://gdurl.com/KAbN)
 
-### Node objects adds additional relations
+### Node objects add additional relations
 
 ![Node objects](http://gdurl.com/Cq13)
 
