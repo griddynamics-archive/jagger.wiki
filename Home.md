@@ -59,6 +59,12 @@ Jagger is a free application suite for continuous performance testing. And we ar
 * [[DB schema]]
 * HDFS
 
+### Plugins
+* Findbugs
+* PMD
+* Checkstyle
+
+
 ### Extensibility
 
 
