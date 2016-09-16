@@ -1,5 +1,3 @@
-# Checkstyle plugin
-
 ### Enabling
 To enable checkstyle for module add following code to pom.xml in section `<plugins></plugins>`:   
 >`<plugin>`   
