@@ -4,9 +4,6 @@ To enable findbugs for module add following code to pom.xml in section `<plugins
 <plugin>
     <groupId>org.codehaus.mojo</groupId>
     <artifactId>findbugs-maven-plugin</artifactId>
-    <configuration>
-        <failOnError>false</failOnError>
-    </configuration>
 </plugin>
 ```
 
