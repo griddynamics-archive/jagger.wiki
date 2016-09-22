@@ -61,7 +61,7 @@ Jagger is a free application suite for continuous performance testing. And we ar
 
 ### Plugins
 * [Findbugs](https://github.com/griddynamics/jagger/wiki/Findbugs-plugin)
-* PMD
+* [PMD](https://github.com/griddynamics/jagger/wiki/PMD-plugin)
 * [Checkstyle](https://github.com/griddynamics/jagger/wiki/Checkstyle-plugin)
 
 
