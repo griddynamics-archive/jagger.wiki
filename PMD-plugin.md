@@ -19,7 +19,7 @@ If you need report being generated without failing a build add:
 ```
 
 ### Report
-PMD generates a report which can be found in the `./your_module_name/target/pmd` directory.
+PMD generates a report which can be found in the `./your_module_name/target/pmd` directory.   
 
 ### Rulesets
 Rulesets for PMD stored in `/pmd-rulesets.xml`
