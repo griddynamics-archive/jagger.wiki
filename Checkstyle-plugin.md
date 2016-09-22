@@ -23,4 +23,4 @@ If you need report being generated without failing a build add:
 Checkstyle generates a report which can be found in the `./your_module_name/target/checkstyle` directory.
 
 ### Checkstyle checker
-Checkstyle checker stored in /checkstyle-checker.xml
+Checkstyle checker stored in `/checkstyle-checker.xml`
