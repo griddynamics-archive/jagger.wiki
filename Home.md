@@ -19,6 +19,7 @@ Jagger is a free application suite for continuous performance testing. And we ar
 ## Jagger Deployment
 * [Jenkins plug-in](https://github.com/griddynamics/jagger/wiki/Jagger-Jenkins-Plug-in)
 * [Detailed deployment](https://github.com/griddynamics/jagger/wiki/Jagger-Deployment)
+* [[Distributed mode]]
 
 ## User Documentation
 ### Configuration
