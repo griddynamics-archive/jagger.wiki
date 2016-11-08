@@ -2,7 +2,7 @@
 [Our compatibility policy](Compatibility policy)
 
 ## Jagger 1.2.6 Release Notes
-7th November 2016
+8th November 2016
 
 [Release 1.2.6 presentation](https://drive.google.com/file/d/0Bx47TRb7Nm4DNUNGa0Q1UkNwaWs/edit?usp=sharing)
 ![](https://drive.google.com/uc?export=download&id=0Bx47TRb7Nm4Da0ZFMlEtV2Z2VFE)
