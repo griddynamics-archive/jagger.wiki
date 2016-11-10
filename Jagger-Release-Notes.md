@@ -11,10 +11,10 @@ In Jagger 2.0 all components, available as docker images, will simplify performa
 
 
 Before major release, we finalize our work on the previous version and today we are releasing 1.2.6. While there are no large features introduced in this release, we are bringing multiple enhancements:
-Performance of the test results aggregation, write and read access is significantly improved
-New algorithm with active feedback for Requests per Second (RPS) load strategy fast and accurately adjusts load for the system with variable response times
-Jagger WebUI test results representation is improved
-Defects are fixed
+- Performance of the test results aggregation, write and read access is significantly improved
+- New algorithm with active feedback for Requests per Second (RPS) load strategy fast and accurately adjusts load for the system with variable response times
+- Jagger WebUI test results representation is improved
+- Defects are fixed
 
 
 ### What's new:
