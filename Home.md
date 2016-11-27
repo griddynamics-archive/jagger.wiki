@@ -9,4 +9,4 @@ Easy deployment, simple configuration and rich set of the features available out
 * [User manual](http://griddynamics.github.io/jagger/doc/index.html)
 
 ## Old documentation
-[[Documentation previous versions]]
+[[Documentation for previous versions]]
