@@ -1,6 +1,6 @@
 # Documentation 
 
-Jagger is a free application suite for continuous performance testing. And we are alive :)
+Jagger is a free application suite for continuous performance testing
 
 ## Common Information
 * [[Jagger Release Notes]]
