@@ -1,1 +1,0 @@
-Please see: [Monitoring capabilities](http://griddynamics.github.io/jagger/doc/MonitoringMain.html)
