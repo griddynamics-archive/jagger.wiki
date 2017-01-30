@@ -22,7 +22,6 @@ Jagger is a free application suite for continuous performance testing
 
 ## User Documentation
 ### Configuration
-* [Properties](http://griddynamics.github.io/jagger/doc/group__Main__Properties__group.html)
 * [[Configuration files]]
 
 ### Workload
@@ -35,19 +34,7 @@ Jagger is a free application suite for continuous performance testing
 * [Monitoring capabilities](http://griddynamics.github.io/jagger/doc/MonitoringMain.html)
 
 ### Reporting
-* [Decision making](http://griddynamics.github.io/jagger/doc/group__Main__Decision__Maker__General__group.html)
 * [[Generated reports]]
-* [Jagger webclient](http://griddynamics.github.io/jagger/doc/WebUiMain.html)
-
-### Custom components
-* [Custom component](http://griddynamics.github.io/jagger/doc/group__Main__Custom__Components__group.html)
-   * [Custom invoker](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeInvokers__group.html)
-   * [Custom endpoint and query providers](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeProviders__group.html)
-   * [Custom query-distributors](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeDistributors__group.html)
-   * [Custom information collectors](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeCollectors__group.html)
-   * [Custom listeners](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeListeners__group.html)
-   * [Custom aggregators](http://griddynamics.github.io/jagger/doc/group__Main__HowToCustomizeAggregators__group.html)
-
 
 ### Profiling
 
