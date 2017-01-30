@@ -11,7 +11,6 @@ Jagger is a free application suite for continuous performance testing
 * [[Thanks to]]
 
 ## Quick Start
-* [[Requirements]]
 * [[Getting Started]]
 * [[Samples]]
 * [[Jagger Instrument Structure]]
