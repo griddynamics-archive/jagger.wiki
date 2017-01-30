@@ -1,2 +1,0 @@
-* [[File provider]]
-* [[CSV provider]]
