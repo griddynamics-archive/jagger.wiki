@@ -8,7 +8,7 @@ January 13, 2017
 ![](https://drive.google.com/uc?export=download&id=0Bx47TRb7Nm4Da0ZFMlEtV2Z2VFE)
 
 [Video: main features overview (RUS)](https://youtu.be/hfikNsdna2w)
-![](https://drive.google.com/uc?export=download&id=0Bx47TRb7Nm4DVkM0eE1fTEliQVk)
+![](https://drive.google.com/uc?export=download&id=0Bx47TRb7Nm4DY01sOE5sbEhxQlU)
 
 We are pleased to announce the release of Jagger 2.0, an open source framework for Continuous Performance Testing developed by Grid Dynamics. 
 
